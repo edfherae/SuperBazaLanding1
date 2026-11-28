@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUPERBAZA</title>
+
+    <style>
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        src: url("src/assets/fonts/inter-var-cyrillic.woff2") format("woff2");
+      }
+
+      :root {
+        --bg: #0b131e;
+        --navy: #0b1522;
+        --surface: #132334;
+        --orange: #f5a623;
+        --hover: #ffb943;
+        --ink: #14202a;
+        --white: #ffffff;
+        --muted: #d6e0ea;
+        --btn-secondary-border: #34485a;
+
+        --header-h: 60px;
+        --container-p: 24px;
+
+        --text-min: 12px;
+        --text-btn: 15px;
+        --fs-btn: "Meduim";
+        --text-small: 16px;
+        --text-h1: 40px;
+        --text-h2: 18px;
+        --text-heading-sm: 34px;
+        --fw-thin: 400;
+        --fw-normal: 500;
+        --text-font: "Inter";
+      }
+
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      body {
+        margin: 0;
+        font-family: var(--text-font);
+        font-weight: var(--fw-normal);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      button {
+        border: none;
+      }
+    </style>
+
+    <style>
+      .container {
+        width: 100%;
+        padding-left: var(--container-p);
+        padding-right: var(--container-p);
+      }
+      .section {
+        padding: 48px 0 48px 0;
+      }
+
+      /* ---------- Header ---------- */
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        background-color: var(--bg);
+      }
+
+      .site-header::after {
+        content: "";
+        position: absolute;
+        left: var(--container-p);
+        right: var(--container-p);
+        bottom: 0;
+        height: 1px;
+        background-color: #51657644;
+      }
+      .site-header__inner {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 20px 0 20px;
+        min-height: var(--header-h);
+      }
+
+      /* ---------- Секция Hero ---------- */
+
+      .section--hero {
+        color: var(--white);
+        /* background-image: url("src/assets/placeholders/hero-house.jpg"); */
+        /* background-size: cover; */
+        background-color: var(--bg);
+      }
+      .hero__text {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        font-weight: var(--fw-thin);
+        margin-bottom: 24px;
+      }
+      .hero__text-eyebrow {
+        font-size: var(--text-min);
+        color: var(--orange);
+      }
+      .hero__text-heading {
+        font-weight: var(--fw-thin);
+        font-size: var(--text-h1);
+        line-height: 46px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .hero__text-heading--orange {
+        color: var(--orange);
+      }
+      .hero__text-description {
+        line-height: 24px;
+      }
+      .hero__cards-container {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .hero__card-container {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-bottom: 24px;
+      }
+
+      .btn {
+        font-family: var(--text-font);
+        font-weight: var(--fw-normal);
+        font-size: var(--text-btn);
+        justify-content: center;
+        width: 342px;
+        height: 52px;
+        border-radius: 12px;
+        margin-bottom: 24px;
+      }
+
+      .btn--cta {
+        color: var(--ink);
+        background-color: var(--orange);
+      }
+
+      .btn--secondary {
+        color: var(--white);
+        background-color: var(--surface);
+        border: 1px var(--btn-secondary-border) solid;
+      }
+      .hero__house {
+        width: 342px;
+        height: 220px;
+      }
+
+      .card {
+        color: var(--white);
+        display: flex;
+        flex-direction: column;
+        background-color: var(--surface);
+        padding: 16px;
+        gap: 8px;
+      }
+      .card__eyebrow {
+        font-size: var(--text-min);
+        color: var(--muted);
+      }
+      .card__title {
+        color: inherit;
+        font-size: var(--text-h2);
+        font-weight: var(--fw-normal);
+      }
+      .card__description {
+        color: var(--muted);
+        font-size: var(--text-min);
+        font-weight: var(--fw-thin);
+      }
+      .card__description--orange {
+        color: var(--orange);
+      }
+
+      /* ---------- Секция Brand-bridge ---------- */
+
+      .section--brand-bridge {
+        color: var(--ink);
+        font-weight: var(--fw-thin);
+        background-color: var(--orange);
+      }
+      .brand-bridge__inner {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .brand-bridge__breadcrumbs {
+        font-size: var(--text-min);
+      }
+      .brand-bridge__text {
+        font-size: var(--text-heading-sm);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <svg class="hidden">
+      <symbol id="burger-menu" viewBox="0 0 24 24">
+        <path
+          d="M0.900024 0.900024H16.9M0.900024 5.90002H16.9M0.900024 10.9H16.9"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke="white"
+        />
+      </symbol>
+    </svg> -->
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
+        <img src="src/assets/icons/burger-menu.svg" alt="" />
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section section--hero">
+        <div class="container">
+          <div class="hero__text">
+            <span class="hero__text-eyebrow"
+              >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
+            >
+            <h1 class="hero__text-heading">
+              <span>Покажи свой объект.</span>
+              <span class="hero__text-heading--orange">Не свой номер.</span>
+            </h1>
+            <span class="hero__text-description"
+              >Покупатели видят объект. Твой личный номер — нет.</span
+            >
+          </div>
+          <button class="btn btn--cta">Разместить объявление →</button>
+          <button class="btn btn--secondary">Смотреть видео · 12 сек</button>
+
+          <div class="hero__card-container">
+            <img
+              class="hero__house"
+              src="src/assets/placeholders/hero-house.jpg"
+              alt=""
+            />
+            <div class="card">
+              <p class="card__eyebrow">МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ</p>
+              <h2 class="card__title">Квартира с панорамными окнами</h2>
+              <h2 class="card__title">18 900 000 ₽ · 72 м²</h2>
+              <p class="card__description card__description--orange">
+                Контакт через SUPERBAZA
+              </p>
+            </div>
+          </div>
+
+          <div class="hero__cards-container">
+            <div class="card">
+              <h2 class="card__title">Контакт защищён</h2>
+              <p class="card__description">
+                Личный номер не показывается публично
+              </p>
+            </div>
+            <div class="card">
+              <h2 class="card__title">Объявление без лишнего</h2>
+              <p class="card__description">
+                Фото, характеристики, цена и описание
+              </p>
+            </div>
+            <div class="card">
+              <h2 class="card__title">Все под контролем</h2>
+              <p class="card__description">
+                Объекты и обращения в одном интерфейсе
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="brand-bridge section section--brand-bridge">
+        <div class="container brand-bridge__inner">
+          <span class="brand-bridge__breadcrumbs"
+            >01 / ПУБЛИКАЦИЯ БЕЗ ЛИШНЕГО</span
+          >
+          <span class="brand-bridge__text">ОБЪЕКТ ПУБЛИЧНЫЙ.</span>
+          <span class="brand-bridge__text">КОНТАКТ ЛИЧНЫЙ.</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
