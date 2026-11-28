@@ -1,0 +1,269 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  src: url("../fonts/inter-var-cyrillic.woff2") format("woff2");
+}
+
+:root {
+  --bg: #0b131e;
+  --navy: #0b1522;
+  --surface: #132334;
+  --orange: #f5a623;
+  --hover: #ffb943;
+  --ink: #14202a;
+  --white: #ffffff;
+  --muted: #d6e0ea;
+  --light-muted: #667987;
+  --btn-secondary-border: #34485a;
+  --light: #f7f7f3;
+
+  --header-h: 60px;
+  --container-p: 24px;
+
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --text-btn: 15px;
+  --fs-16: 16px;
+  --fs-17: 17px;
+  --text-h1: 40px;
+  --text-h2: 18px;
+  --text-heading-sm: 34px;
+  --fw-thin: 400;
+  --fw-normal: 500;
+  --text-font: "Inter";
+}
+
+h1,
+h2,
+h3,
+p {
+  font-weight: var(--fw-normal);
+  margin: 0;
+}
+body {
+  margin: 0;
+  font-family: var(--text-font);
+  font-weight: var(--fw-normal);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  border: none;
+}
+
+/* -------------------------- */
+
+.container {
+  width: 100%;
+  padding-left: var(--container-p);
+  padding-right: var(--container-p);
+}
+.section {
+  padding: 48px 0 48px 0;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  background-color: var(--bg);
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: var(--container-p);
+  right: var(--container-p);
+  bottom: 0;
+  height: 1px;
+  background-color: #51657644;
+}
+.site-header__inner {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px 0 20px;
+  min-height: var(--header-h);
+}
+
+/* ---------- Секция Hero ---------- */
+
+.section--hero {
+  color: var(--white);
+  /* background-image: url("src/assets/placeholders/hero-house.jpg"); */
+  /* background-size: cover; */
+  background-color: var(--bg);
+}
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-weight: var(--fw-thin);
+  margin-bottom: 24px;
+}
+.hero__text-eyebrow {
+  font-size: var(--fs-12);
+  color: var(--orange);
+}
+.hero__text-heading {
+  font-weight: var(--fw-thin);
+  font-size: var(--text-h1);
+  line-height: 46px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.hero__text-heading--orange {
+  color: var(--orange);
+}
+.hero__text-description {
+  line-height: 24px;
+}
+.hero__cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.hero__card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  font-family: var(--text-font);
+  font-weight: var(--fw-normal);
+  font-size: var(--text-btn);
+  justify-content: center;
+  width: 342px;
+  height: 52px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.btn--cta {
+  color: var(--ink);
+  background-color: var(--orange);
+}
+
+.btn--secondary {
+  color: var(--white);
+  background-color: var(--surface);
+  border: 1px var(--btn-secondary-border) solid;
+}
+.hero__house {
+  width: 342px;
+  height: 220px;
+}
+
+.card {
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  padding: 16px;
+  gap: 8px;
+}
+.card__eyebrow {
+  font-size: var(--fs-12);
+  color: var(--muted);
+}
+.card__title {
+  color: inherit;
+  font-size: var(--text-h2);
+  font-weight: var(--fw-normal);
+}
+.card__description {
+  color: var(--muted);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-thin);
+}
+.card__description--orange {
+  color: var(--orange);
+}
+
+/* ---------- Секция Brand-bridge ---------- */
+
+.section--brand-bridge {
+  color: var(--ink);
+  font-weight: var(--fw-thin);
+  background-color: var(--orange);
+}
+.brand-bridge__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.brand-bridge__breadcrumbs {
+  font-size: var(--fs-12);
+}
+.brand-bridge__text {
+  font-size: var(--text-heading-sm);
+}
+
+/* ---------- Секция Advantage ---------- */
+
+.section--advantage {
+  color: var(--ink);
+  font-weight: var(--fw-thin);
+  background-color: var(--light);
+}
+.advantage__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.advantage__breadcrumbs {
+  color: var(--light-muted);
+  font-size: var(--fs-13);
+}
+.advantage__text {
+  font-size: var(--text-heading-sm);
+}
+.advantage__description {
+  font-size: var(--fs-16);
+  font-weight: var(--fw-thin);
+}
+.advantage__portrait {
+  width: 342px;
+  height: 418px;
+}
+.advantage__text-light-muted {
+  color: var(--light-muted);
+  font-weight: var(--fw-thin);
+  font-size: var(--fs-12);
+}
+
+.advantage__card {
+  width: 342px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white);
+  padding: 18px 20px 6px;
+  border-radius: 12px;
+}
+.advantage__card-accent {
+  width: 40px;
+  height: 3px;
+  background-color: var(--orange);
+  margin-bottom: 18px;
+  border-radius: 1px;
+}
+.advantage__card-title {
+  color: var(--ink);
+  font-size: var(--fs-17);
+  margin-bottom: 4px;
+}
+.advantage__card-description {
+  font-size: var(--fs-14);
+  color: var(--light-muted);
+}

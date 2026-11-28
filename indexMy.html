@@ -5,212 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SUPERBAZA</title>
 
-    <style>
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 100 900;
-        src: url("src/assets/fonts/inter-var-cyrillic.woff2") format("woff2");
-      }
-
-      :root {
-        --bg: #0b131e;
-        --navy: #0b1522;
-        --surface: #132334;
-        --orange: #f5a623;
-        --hover: #ffb943;
-        --ink: #14202a;
-        --white: #ffffff;
-        --muted: #d6e0ea;
-        --btn-secondary-border: #34485a;
-
-        --header-h: 60px;
-        --container-p: 24px;
-
-        --text-min: 12px;
-        --text-btn: 15px;
-        --fs-btn: "Meduim";
-        --text-small: 16px;
-        --text-h1: 40px;
-        --text-h2: 18px;
-        --text-heading-sm: 34px;
-        --fw-thin: 400;
-        --fw-normal: 500;
-        --text-font: "Inter";
-      }
-
-      h1,
-      h2,
-      p {
-        margin: 0;
-      }
-      body {
-        margin: 0;
-        font-family: var(--text-font);
-        font-weight: var(--fw-normal);
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      button {
-        border: none;
-      }
-    </style>
-
-    <style>
-      .container {
-        width: 100%;
-        padding-left: var(--container-p);
-        padding-right: var(--container-p);
-      }
-      .section {
-        padding: 48px 0 48px 0;
-      }
-
-      /* ---------- Header ---------- */
-
-      .site-header {
-        position: sticky;
-        top: 0;
-        background-color: var(--bg);
-      }
-
-      .site-header::after {
-        content: "";
-        position: absolute;
-        left: var(--container-p);
-        right: var(--container-p);
-        bottom: 0;
-        height: 1px;
-        background-color: #51657644;
-      }
-      .site-header__inner {
-        display: grid;
-        grid-template-columns: auto auto;
-        justify-content: space-between;
-        align-items: center;
-        padding: 0 20px 0 20px;
-        min-height: var(--header-h);
-      }
-
-      /* ---------- Секция Hero ---------- */
-
-      .section--hero {
-        color: var(--white);
-        /* background-image: url("src/assets/placeholders/hero-house.jpg"); */
-        /* background-size: cover; */
-        background-color: var(--bg);
-      }
-      .hero__text {
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
-        font-weight: var(--fw-thin);
-        margin-bottom: 24px;
-      }
-      .hero__text-eyebrow {
-        font-size: var(--text-min);
-        color: var(--orange);
-      }
-      .hero__text-heading {
-        font-weight: var(--fw-thin);
-        font-size: var(--text-h1);
-        line-height: 46px;
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
-      }
-      .hero__text-heading--orange {
-        color: var(--orange);
-      }
-      .hero__text-description {
-        line-height: 24px;
-      }
-      .hero__cards-container {
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
-      }
-      .hero__card-container {
-        display: flex;
-        flex-direction: column;
-        gap: 24px;
-        margin-bottom: 24px;
-      }
-
-      .btn {
-        font-family: var(--text-font);
-        font-weight: var(--fw-normal);
-        font-size: var(--text-btn);
-        justify-content: center;
-        width: 342px;
-        height: 52px;
-        border-radius: 12px;
-        margin-bottom: 24px;
-      }
-
-      .btn--cta {
-        color: var(--ink);
-        background-color: var(--orange);
-      }
-
-      .btn--secondary {
-        color: var(--white);
-        background-color: var(--surface);
-        border: 1px var(--btn-secondary-border) solid;
-      }
-      .hero__house {
-        width: 342px;
-        height: 220px;
-      }
-
-      .card {
-        color: var(--white);
-        display: flex;
-        flex-direction: column;
-        background-color: var(--surface);
-        padding: 16px;
-        gap: 8px;
-      }
-      .card__eyebrow {
-        font-size: var(--text-min);
-        color: var(--muted);
-      }
-      .card__title {
-        color: inherit;
-        font-size: var(--text-h2);
-        font-weight: var(--fw-normal);
-      }
-      .card__description {
-        color: var(--muted);
-        font-size: var(--text-min);
-        font-weight: var(--fw-thin);
-      }
-      .card__description--orange {
-        color: var(--orange);
-      }
-
-      /* ---------- Секция Brand-bridge ---------- */
-
-      .section--brand-bridge {
-        color: var(--ink);
-        font-weight: var(--fw-thin);
-        background-color: var(--orange);
-      }
-      .brand-bridge__inner {
-        display: flex;
-        flex-direction: column;
-        gap: 24px;
-      }
-      .brand-bridge__breadcrumbs {
-        font-size: var(--text-min);
-      }
-      .brand-bridge__text {
-        font-size: var(--text-heading-sm);
-      }
-    </style>
+    <link rel="stylesheet" href="src/assets/css/styles.css" />
   </head>
   <body>
     <!-- <svg class="hidden">
@@ -234,7 +29,7 @@
     <main>
       <section id="hero" class="hero section section--hero">
         <div class="container">
-          <div class="hero__text">
+          <div class="hero__text f">
             <span class="hero__text-eyebrow"
               >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
             >
@@ -295,6 +90,43 @@
           >
           <span class="brand-bridge__text">ОБЪЕКТ ПУБЛИЧНЫЙ.</span>
           <span class="brand-bridge__text">КОНТАКТ ЛИЧНЫЙ.</span>
+        </div>
+      </section>
+
+      <section class="section section--advantage">
+        <div class="container advantage__inner">
+          <span class="advantage__breadcrumbs">01 / В ЧЁМ РАЗНИЦА</span>
+          <span class="advantage__text"
+            >Нужен интерес к объекту. Не к номеру.</span
+          >
+          <span class="advantage__description"
+            >Показывай недвижимость. Контакт оставь под защитой SUPERBAZA.</span
+          >
+          <img
+            class="advantage__portrait"
+            src="src/assets/placeholders/advantage-portrait.png"
+            alt=""
+          />
+
+          <span class="advantage__text-light-muted"
+            >ТВОЯ НЕДВИЖИМОСТЬ — ТВОИ РЕШЕНИЯ</span
+          >
+
+          <article class="advantage__card">
+            <div class="advantage__card-accent"></div>
+            <h3 class="advantage__card-title">Объект на виду</h3>
+            <p class="advantage__card-description">
+              Покупатель изучает фотографии, характеристики и цену.
+            </p>
+          </article>
+
+          <article class="advantage__card">
+            <div class="advantage__card-accent"></div>
+            <h3 class="advantage__card-title">Номер — не на виду</h3>
+            <p class="advantage__card-description">
+              Контакт с собственником организован через платформу.
+            </p>
+          </article>
         </div>
       </section>
     </main>
