@@ -27,6 +27,7 @@
   --text-btn: 15px;
   --fs-16: 16px;
   --fs-17: 17px;
+  --fs-18: 18px;
   --text-h1: 40px;
   --text-h2: 18px;
   --text-heading-sm: 34px;
@@ -197,6 +198,15 @@ button {
   color: var(--orange);
 }
 
+.card--contact-protection .card__eyebrow {
+  font-size: var(--fs-18);
+  color: var(--orange);
+}
+
+.card--contact-protection .card__description {
+  font-size: var(--fs-16);
+}
+
 /* ---------- Секция Brand-bridge ---------- */
 
 .section--brand-bridge {
@@ -273,4 +283,58 @@ button {
 .advantage__card-description {
   font-size: var(--fs-14);
   color: var(--light-muted);
+}
+
+/* ---------- Секция Contact-protection ---------- */
+
+.section--contact-protection {
+  color: var(--white);
+  font-weight: var(--fw-thin);
+  background-color: var(--bg);
+}
+.contact-protection__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact-protection__breadcrumbs {
+  color: var(--orange);
+  font-size: var(--fs-13);
+}
+.contact-protection__title {
+  font-size: var(--text-heading-sm);
+  font-weight: var(--fw-thin);
+}
+.contact-protection__description {
+  font-size: var(--fs-16);
+  font-weight: var(--fw-thin);
+  color: var(--muted);
+}
+.property-card {
+  background-color: var(--light);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  color: var(--ink);
+}
+.property-card__img {
+  width: 310px;
+  height: 168px;
+}
+.property-card__eyebrow {
+  font-size: var(--fs-12);
+  color: var(--light-muted);
+}
+.property-card__title {
+  font-size: var(--fs-18);
+}
+.property-card__price {
+  font-size: var(--text-heading-sm);
+}
+.property-card__description {
+  font-size: var(--fs-12);
+}
+.property-card__btn {
+  margin-bottom: 0;
 }
