@@ -202,8 +202,19 @@ button {
   font-size: var(--fs-18);
   color: var(--orange);
 }
-
 .card--contact-protection .card__description {
+  font-size: var(--fs-16);
+}
+
+.card--contact-flow {
+  background-color: var(--bg);
+}
+.card--contact-flow .card__eyebrow {
+  font-size: var(--fs-12);
+  font-weight: var(--fw-thin);
+  color: var(--orange);
+}
+.card--contact-flow .card__description {
   font-size: var(--fs-16);
 }
 
@@ -291,11 +302,13 @@ button {
   color: var(--white);
   font-weight: var(--fw-thin);
   background-color: var(--bg);
+  padding: 0;
 }
 .contact-protection__inner {
   display: flex;
   flex-direction: column;
   gap: 24px;
+  padding-block: 48px;
 }
 .contact-protection__breadcrumbs {
   color: var(--orange);
@@ -337,4 +350,21 @@ button {
 }
 .property-card__btn {
   margin-bottom: 0;
+}
+
+.contact-protection__contact-flow {
+  background-color: var(--surface);
+}
+.contact-protection__contact-flow-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-block: 48px;
+}
+.contact-protection__contact-flow-breadcrumbs {
+  font-size: var(--fs-13);
+  color: var(--muted);
+}
+.contact-protection__contact-flow-title {
+  font-size: var(--fs-18);
 }
