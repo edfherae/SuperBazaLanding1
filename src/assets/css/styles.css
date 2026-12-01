@@ -1,52 +1,105 @@
 @font-face {
   font-family: "Inter";
   font-style: normal;
-  font-weight: 100 900;
-  src: url("../fonts/inter-var-cyrillic.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/Inter-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/Inter-Medium.woff2") format("woff2");
 }
 
 :root {
+  /* ---------- Colors ---------- */
+
   --bg: #0b131e;
-  --navy: #0b1522;
   --surface: #132334;
+  --navy: #0b1522;
   --orange: #f5a623;
   --hover: #ffb943;
   --ink: #14202a;
   --white: #ffffff;
-  --muted: #d6e0ea;
+  --muted: #b8c4cd;
   --light-muted: #667987;
-  --btn-secondary-border: #34485a;
+  --border: #34485a;
   --light: #f7f7f3;
-
+  --header-bottom-line: #51657644;
   --header-h: 60px;
   --container-p: 24px;
 
-  --fs-12: 12px;
-  --fs-13: 13px;
-  --fs-14: 14px;
-  --text-btn: 15px;
-  --fs-16: 16px;
-  --fs-17: 17px;
-  --fs-18: 18px;
-  --text-h1: 40px;
-  --text-h2: 18px;
-  --text-heading-sm: 34px;
-  --fw-thin: 400;
-  --fw-normal: 500;
-  --text-font: "Inter";
+  /* ---------- Typography ---------- */
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+
+  --font-family:
+    "Inter", "Arial"; /* Arial в качестве fallback, т.к. системный и на 80% процентов схож с Inter */
+
+  --font-button: var(--fw-medium) 15px/20px var(--font-family);
+  --font-caption: var(--fw-regular) 12px/18px var(--font-family);
+  --font-kicker: var(--fw-regular) 13px/18px var(--font-family);
+  --font-display-desktop: var(--fw-regular) 64px/72px var(--font-family);
+  --font-display-mobile: var(--fw-regular) 40px/46px var(--font-family);
+  --font-heading-desktop: var(--fw-regular) 48px/56px var(--font-family);
+  --font-heading-mobile: var(--fw-regular) 34px/40px var(--font-family);
+  --font-card-desktop: var(--fw-medium) 22px/28px var(--font-family); /* В макете fw заголовков карточек 500, в UI KIT указано, что 500 только для кнопок и для важных подписей*/
+  --font-card-mobile: var(--fw-medium) 18px/24px var(--font-family);
+  --font-body-desktop: var(--fw-regular) 18px/27px var(--font-family);
+  --font-body-mobile: var(--fw-regular) 16px/24px var(--font-family);
+  /* --fs-14: 14px;
+  --fs-17: 17px; */
 }
+
+.text-white {
+  color: var(--white);
+}
+.text-muted {
+  color: var(--muted);
+}
+.text-light-muted {
+  color: var(--light-muted);
+}
+.text-orange {
+  color: var(--orange);
+}
+.text-ink {
+  color: var(--ink);
+}
+
+.text-kicker {
+  font: var(--font-kicker);
+}
+.text-caption {
+  font: var(--font-caption);
+}
+.text-display {
+  font: var(--font-display-mobile);
+}
+.text-heading {
+  font: var(--font-heading-mobile);
+}
+.text-card {
+  font: var(--font-card-mobile);
+}
+.text-body {
+  font: var(--font-body-mobile);
+}
+
+/* ---------- Layout ---------- */
 
 h1,
 h2,
 h3,
 p {
-  font-weight: var(--fw-normal);
   margin: 0;
 }
 body {
   margin: 0;
-  font-family: var(--text-font);
-  font-weight: var(--fw-normal);
+  font-family: var(--font-family);
 }
 
 * {
@@ -57,7 +110,7 @@ button {
   border: none;
 }
 
-/* -------------------------- */
+/* ---------- Layout ---------- */
 
 .container {
   width: 100%;
@@ -66,6 +119,44 @@ button {
 }
 .section {
   padding: 48px 0 48px 0;
+}
+.section__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ---------- Components ---------- */
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font: var(--font-button);
+  width: 100%;
+  height: 52px;
+  border-radius: 12px;
+}
+.btn--cta {
+  color: var(--ink);
+  background-color: var(--orange);
+}
+.btn--secondary {
+  color: var(--white);
+  background-color: var(--surface);
+  border: 1px var(--border) solid;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--surface);
+  padding: 16px;
+}
+.card--dark {
+  background-color: var(--bg);
 }
 
 /* ---------- Header ---------- */
@@ -83,7 +174,7 @@ button {
   right: var(--container-p);
   bottom: 0;
   height: 1px;
-  background-color: #51657644;
+  background-color: var(--header-bottom-line);
 }
 .site-header__inner {
   display: grid;
@@ -97,37 +188,15 @@ button {
 /* ---------- Секция Hero ---------- */
 
 .section--hero {
-  color: var(--white);
-  /* background-image: url("src/assets/placeholders/hero-house.jpg"); */
-  /* background-size: cover; */
   background-color: var(--bg);
+  padding-top: 24px;
 }
 .hero__text {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  font-weight: var(--fw-thin);
-  margin-bottom: 24px;
 }
-.hero__text-eyebrow {
-  font-size: var(--fs-12);
-  color: var(--orange);
-}
-.hero__text-heading {
-  font-weight: var(--fw-thin);
-  font-size: var(--text-h1);
-  line-height: 46px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-.hero__text-heading--orange {
-  color: var(--orange);
-}
-.hero__text-description {
-  line-height: 24px;
-}
-.hero__cards-container {
+.hero__title-container {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -136,143 +205,34 @@ button {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  margin-bottom: 24px;
 }
-
-.btn {
+.hero__cards-container {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-family: var(--text-font);
-  font-weight: var(--fw-normal);
-  font-size: var(--text-btn);
-  width: 100%;
-  height: 52px;
-  border-radius: 12px;
-}
-
-.btn--cta {
-  color: var(--ink);
-  background-color: var(--orange);
-  margin-bottom: 24px;
-}
-
-.btn--secondary {
-  color: var(--white);
-  background-color: var(--surface);
-  border: 1px var(--btn-secondary-border) solid;
-  margin-bottom: 24px;
+  flex-direction: column;
+  gap: 16px;
 }
 .hero__house {
   width: 342px;
   height: 220px;
 }
 
-.card {
-  color: var(--white);
-  display: flex;
-  flex-direction: column;
-  background-color: var(--surface);
-  padding: 16px;
-  gap: 8px;
-}
-.card__eyebrow {
-  font-size: var(--fs-12);
-  color: var(--orange);
-}
-.card__eyebrow--muted {
-  color: var(--muted);
-}
-.card__title {
-  color: inherit;
-  font-size: var(--text-h2);
-  font-weight: var(--fw-normal);
-}
-.card__description {
-  color: var(--muted);
-  font-size: var(--fs-12);
-  font-weight: var(--fw-thin);
-}
-.card__description--orange {
-  color: var(--orange);
-}
-
-.card--contact-protection .card__eyebrow {
-  font-size: var(--fs-18);
-  color: var(--orange);
-}
-.card--contact-protection .card__description {
-  font-size: var(--fs-16);
-}
-
-.card--contact-flow {
-  background-color: var(--bg);
-}
-.card--contact-flow .card__eyebrow {
-  font-size: var(--fs-12);
-  font-weight: var(--fw-thin);
-  color: var(--orange);
-}
-.card--contact-flow .card__description {
-  font-size: var(--fs-16);
-}
-
 /* ---------- Секция Brand-bridge ---------- */
 
 .section--brand-bridge {
-  color: var(--ink);
-  font-weight: var(--fw-thin);
   background-color: var(--orange);
-}
-.brand-bridge__inner {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-.brand-bridge__breadcrumbs {
-  font-size: var(--fs-12);
-}
-.brand-bridge__text {
-  font-size: var(--text-heading-sm);
 }
 
 /* ---------- Секция Advantage ---------- */
 
 .section--advantage {
-  color: var(--ink);
-  font-weight: var(--fw-thin);
   background-color: var(--light);
-}
-.advantage__inner {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-.advantage__breadcrumbs {
-  color: var(--light-muted);
-  font-size: var(--fs-13);
-}
-.advantage__text {
-  font-size: var(--text-heading-sm);
-}
-.advantage__description {
-  font-size: var(--fs-16);
-  font-weight: var(--fw-thin);
 }
 .advantage__portrait {
   width: 342px;
   height: 418px;
 }
-.advantage__text-light-muted {
-  color: var(--light-muted);
-  font-weight: var(--fw-thin);
-  font-size: var(--fs-12);
-}
-
 .advantage__card {
-  width: 342px;
-  height: 120px;
+  width: 100%;
   display: flex;
   flex-direction: column;
   background-color: var(--white);
@@ -287,84 +247,31 @@ button {
   border-radius: 1px;
 }
 .advantage__card-title {
-  color: var(--ink);
-  font-size: var(--fs-17);
   margin-bottom: 4px;
-}
-.advantage__card-description {
-  font-size: var(--fs-14);
-  color: var(--light-muted);
 }
 
 /* ---------- Секция Contact-protection ---------- */
 
 .section--contact-protection {
-  color: var(--white);
-  font-weight: var(--fw-thin);
   background-color: var(--bg);
-  padding: 0;
+  padding-bottom: 0;
 }
-.contact-protection__inner {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
+.contact-protection__steps {
+  padding-bottom: 48px;
+}
+.contact-protection__contact-flow {
+  background-color: var(--surface);
   padding-block: 48px;
 }
-.contact-protection__breadcrumbs {
-  color: var(--orange);
-  font-size: var(--fs-13);
-}
-.contact-protection__title {
-  font-size: var(--text-heading-sm);
-  font-weight: var(--fw-thin);
-}
-.contact-protection__description {
-  font-size: var(--fs-16);
-  font-weight: var(--fw-thin);
-  color: var(--muted);
-}
+
 .property-card {
   background-color: var(--light);
   display: flex;
   flex-direction: column;
   gap: 12px;
   padding: 16px;
-  color: var(--ink);
 }
 .property-card__img {
   width: 310px;
   height: 168px;
-}
-.property-card__eyebrow {
-  font-size: var(--fs-12);
-  color: var(--light-muted);
-}
-.property-card__title {
-  font-size: var(--fs-18);
-}
-.property-card__price {
-  font-size: var(--text-heading-sm);
-}
-.property-card__description {
-  font-size: var(--fs-12);
-}
-.property-card__btn {
-  margin-bottom: 0;
-}
-
-.contact-protection__contact-flow {
-  background-color: var(--surface);
-}
-.contact-protection__contact-flow-inner {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  padding-block: 48px;
-}
-.contact-protection__contact-flow-breadcrumbs {
-  font-size: var(--fs-13);
-  color: var(--muted);
-}
-.contact-protection__contact-flow-title {
-  font-size: var(--fs-18);
 }
