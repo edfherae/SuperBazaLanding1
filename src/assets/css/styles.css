@@ -25,6 +25,8 @@
   --white: #ffffff;
   --muted: #b8c4cd;
   --light-muted: #667987;
+  --disabled: #647282;
+  --disabled-text: #d3d9de;
   --border: #34485a;
   --light: #f7f7f3;
   --header-bottom-line: #51657644;
@@ -63,6 +65,9 @@
 .text-light-muted {
   color: var(--light-muted);
 }
+.text-disabled {
+  color: var(--disabled);
+}
 .text-orange {
   color: var(--orange);
 }
@@ -94,6 +99,7 @@
 h1,
 h2,
 h3,
+h4,
 p {
   margin: 0;
 }
@@ -163,6 +169,7 @@ button {
 
 .site-header {
   position: sticky;
+  z-index: 999;
   top: 0;
   background-color: var(--bg);
 }
@@ -274,4 +281,82 @@ button {
 .property-card__img {
   width: 310px;
   height: 168px;
+}
+
+/* ---------- Секция Object-story ---------- */
+
+.section--object-story {
+  background-color: var(--bg);
+}
+.object-story__img {
+  border-radius: 12px;
+}
+.card--object-story {
+  gap: 16px;
+}
+
+/* ---------- Секция Reels ---------- */
+
+.section--reels {
+  background-color: var(--light);
+}
+.video-card {
+  width: 100%;
+  border: 1.29px solid var(--disabled-text);
+  border-radius: 25.81px;
+  padding: 11.62px 11.62px 34.59px;
+}
+.video-card__header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border: 1.29px solid var(--disabled);
+  padding: 5.81px 1.29px 12.26px 9.03px;
+}
+.video-player {
+  position: relative;
+  margin-bottom: 30.46px;
+}
+.video-player__card-toggle {
+  position: absolute;
+  top: 14.2px;
+  right: 14.2px;
+  width: 51.62px;
+  height: 51.62px;
+  border: 1.29px solid var(--white);
+  border-radius: 50%;
+  background-color: var(--bg);
+}
+.video-player__video {
+  border-radius: 15.49px;
+  width: 100%;
+}
+.video-card__text {
+  padding-left: 6.45px;
+}
+.video-player__hud {
+  position: absolute;
+  bottom: 32.26px;
+  left: 15.49px;
+  border: 1.29px solid var(--white);
+  border-radius: 11.62px;
+  padding: 14.2px 15.49px 12.91px;
+}
+.video-player__hud-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.video-player__hud-underline {
+  background-color: var(--white);
+  border-radius: 11.62px;
+  width: 256.56px;
+  height: 3.87px;
+}
+.reels__chapters {
+  background-color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
 }
