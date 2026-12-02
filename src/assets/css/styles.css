@@ -282,6 +282,15 @@ button {
   width: 310px;
   height: 168px;
 }
+.property-card__card {
+  background-color: var(--surface);
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  border-radius: 12px;
+  padding: 16px 12px 28px 14px;
+}
 
 /* ---------- Секция Object-story ---------- */
 
@@ -374,4 +383,10 @@ button {
   flex-direction: column;
   gap: 16px;
   padding: 16px;
+}
+
+/* ---------- Секция Interactive-story ---------- */
+
+.section--interactive-story {
+  background-color: var(--bg);
 }
