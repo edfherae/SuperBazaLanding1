@@ -317,10 +317,25 @@ button {
   position: relative;
   margin-bottom: 30.46px;
 }
+.video-player__card-featured {
+  position: absolute;
+  top: 9.03px;
+  left: 9.03px;
+  z-index: 2;
+  width: 258.5px;
+  height: 34.85px;
+  color: var(--ink);
+  background-color: var(--orange);
+  display: flex;
+  align-items: center;
+  padding: 7.74px 10.32px 1.29px;
+  border-radius: 7.74px;
+}
 .video-player__card-toggle {
   position: absolute;
   top: 14.2px;
   right: 14.2px;
+  z-index: 1;
   width: 51.62px;
   height: 51.62px;
   border: 1.29px solid var(--white);
