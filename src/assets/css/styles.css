@@ -436,3 +436,20 @@ button {
   height: 50px;
   padding: 0 12px;
 }
+
+/* ---------- Секция listing-preview ---------- */
+
+.section--listing-preview {
+  background-color: var(--bg);
+  color: var(--white);
+}
+.listing-preview__img {
+  width: 100%;
+}
+.listing-preview__card {
+  background-color: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
