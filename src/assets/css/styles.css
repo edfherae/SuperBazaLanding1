@@ -96,7 +96,7 @@
   font: var(--font-body-mobile);
 }
 
-/* ---------- Layout ---------- */
+/* ---------- Reset ---------- */
 
 h1,
 h2,
@@ -127,7 +127,9 @@ body {
   box-sizing: border-box;
 }
 
-button {
+button,
+input,
+select {
   border: none;
 }
 
@@ -180,6 +182,9 @@ button {
   color: var(--white);
   padding: 16px;
 }
+.card--large {
+  gap: 16px;
+}
 .card--dark {
   background-color: var(--bg);
 }
@@ -191,6 +196,9 @@ button {
   flex-direction: column;
   gap: 12px;
   padding: 16px;
+}
+.property-card--white {
+  background-color: var(--white);
 }
 .property-card__img {
   width: 310px;
@@ -451,5 +459,66 @@ button {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  padding: 16px;
+}
+
+/* ---------- Секция publish ---------- */
+
+.section--publish {
+  background-color: var(--light);
+  color: var(--ink);
+}
+.publish__card {
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+.publish__card-title {
+  position: relative;
+  width: 100%;
+  height: 128px;
+}
+.publish__card-title .publish__card-title-number {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  height: 60px;
+  top: 12px;
+  left: 14px;
+  font: 400 36px var(--font-family);
+}
+.publish__card-title .publish__card-title-caption {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  height: 58px;
+  top: 31px;
+  left: 88px;
+  font: 500 19px var(--font-family);
+}
+.publish__img {
+  width: 100%;
+}
+.publish__form {
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+.publish__form-input {
+  font: var(--font-body-mobile);
+  background-color: var(--light);
+  width: 100%;
+  height: 56px;
+  padding: 16px;
+}
+.publish__form-select {
+  font: var(--font-body-mobile);
+  background-color: var(--light);
+  width: 100%;
+  height: 56px;
   padding: 16px;
 }
