@@ -411,16 +411,15 @@ button {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  flex: 0 0 165px;
+  width: 165px;
 }
 .category-card__media {
+  background-color: var(--surface);
   display: grid;
   grid-template-rows: 1fr 50px;
-
   height: 210px;
   overflow: hidden;
   border-radius: 12px;
-  background-color: var(--surface);
 }
 .category-card__media-image {
   display: block;
