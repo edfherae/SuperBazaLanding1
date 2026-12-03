@@ -32,6 +32,8 @@
   --header-bottom-line: #51657644;
   --header-h: 60px;
   --container-p: 24px;
+  --stack-gap-regular: 24px;
+  --stack-gap-small: 16px;
 
   /* ---------- Typography ---------- */
 
@@ -103,6 +105,17 @@ h4,
 p {
   margin: 0;
 }
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+li {
+  list-style: none;
+}
+
 body {
   margin: 0;
   font-family: var(--font-family);
@@ -126,10 +139,13 @@ button {
 .section {
   padding: 48px 0 48px 0;
 }
-.section__inner {
+.stack {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: var(--stack-gap-regular);
+}
+.stack--compact {
+  gap: var(--stack-gap-small);
 }
 
 /* ---------- Components ---------- */
@@ -159,6 +175,7 @@ button {
   flex-direction: column;
   gap: 8px;
   background-color: var(--surface);
+  color: var(--white);
   padding: 16px;
 }
 .card--dark {
@@ -167,6 +184,7 @@ button {
 
 .property-card {
   background-color: var(--light);
+  color: var(--ink);
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -217,27 +235,8 @@ button {
 
 .section--hero {
   background-color: var(--bg);
+  color: var(--white);
   padding-top: 24px;
-}
-.hero__text {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-.hero__title-container {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-.hero__card-container {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-.hero__cards-container {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
 }
 .hero__house {
   width: 342px;
@@ -248,12 +247,14 @@ button {
 
 .section--brand-bridge {
   background-color: var(--orange);
+  color: var(--ink);
 }
 
 /* ---------- Секция Advantage ---------- */
 
 .section--advantage {
   background-color: var(--light);
+  color: var(--ink);
 }
 .advantage__portrait {
   width: 342px;
@@ -282,6 +283,7 @@ button {
 
 .section--contact-protection {
   background-color: var(--bg);
+  color: var(--white);
   padding-bottom: 0;
 }
 .contact-protection__steps {
@@ -296,6 +298,7 @@ button {
 
 .section--object-story {
   background-color: var(--bg);
+  color: var(--white);
 }
 .object-story__img {
   border-radius: 12px;
@@ -308,6 +311,7 @@ button {
 
 .section--reels {
   background-color: var(--light);
+  color: var(--ink);
 }
 .video-card {
   width: 100%;
@@ -379,9 +383,7 @@ button {
 }
 .reels__chapters {
   background-color: var(--bg);
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+  color: var(--white);
   padding: 16px;
 }
 
@@ -389,4 +391,5 @@ button {
 
 .section--interactive-story {
   background-color: var(--bg);
+  color: var(--white);
 }

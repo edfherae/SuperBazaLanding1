@@ -28,23 +28,27 @@
 
     <main>
       <section id="hero" class="section section--hero hero">
-        <div class="container section__inner">
-          <div class="hero__text">
+        <div class="container stack">
+          <div class="stack stack--compact">
             <span class="text-caption text-orange"
               >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
             >
-            <h1 class="hero__title-container">
-              <div class="text-display text-white">Покажи свой объект.</div>
-              <div class="text-display text-orange">Не свой номер.</div>
+            <h1 class="stack stack--compact">
+              <span class="text-display">Покажи свой объект.</span>
+              <span class="text-display text-orange">Не свой номер.</span>
             </h1>
-            <span class="text-body text-white"
+            <span class="text-body"
               >Покупатели видят объект. Твой личный номер — нет.</span
             >
           </div>
-          <button class="btn btn--cta">Разместить объявление →</button>
-          <button class="btn btn--secondary">Смотреть видео · 12 сек</button>
+          <a href="https://super-baza.ru/login-user" class="btn btn--cta"
+            >Разместить объявление →</a
+          >
+          <a href="#reels" class="btn btn--secondary"
+            >Смотреть видео · 12 сек</a
+          >
 
-          <div class="hero__card-container">
+          <div class="stack">
             <img
               class="hero__house"
               src="src/assets/placeholders/hero-house.jpg"
@@ -54,118 +58,116 @@
               <p class="text-caption text-muted">
                 МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ
               </p>
-              <h2 class="text-card text-white">
-                Квартира с панорамными окнами
-              </h2>
-              <h2 class="text-card text-white">18 900 000 ₽ · 72 м²</h2>
+              <h2 class="text-card">Квартира с панорамными окнами</h2>
+              <p class="text-card">18 900 000 ₽ · 72 м²</p>
               <p class="text-caption text-orange">Контакт через SUPERBAZA</p>
             </div>
           </div>
 
-          <div class="hero__cards-container">
-            <div class="card">
-              <h2 class="text-card text-white">Контакт защищён</h2>
+          <ul class="stack stack--compact">
+            <li class="card">
+              <h2 class="text-card">Контакт защищён</h2>
               <p class="text-body text-muted">
                 Личный номер не показывается публично
               </p>
-            </div>
-            <div class="card">
-              <h2 class="text-card text-white">Объявление без лишнего</h2>
+            </li>
+            <li class="card">
+              <h2 class="text-card">Объявление без лишнего</h2>
               <p class="text-body text-muted">
                 Фото, характеристики, цена и описание
               </p>
-            </div>
-            <div class="card">
-              <h2 class="text-card text-white">Все под контролем</h2>
+            </li>
+            <li class="card">
+              <h2 class="text-card">Все под контролем</h2>
               <p class="text-body text-muted">
                 Объекты и обращения в одном интерфейсе
               </p>
-            </div>
-          </div>
+            </li>
+          </ul>
         </div>
       </section>
 
       <section class="section section--brand-bridge brand-bridge">
-        <div class="container section__inner">
+        <div class="container stack">
           <span class="text-caption">01 / ПУБЛИКАЦИЯ БЕЗ ЛИШНЕГО</span>
-          <span class="text-heading">ОБЪЕКТ ПУБЛИЧНЫЙ.</span>
-          <span class="text-heading">КОНТАКТ ЛИЧНЫЙ.</span>
+          <h2 class="stack stack--compact">
+            <span class="text-heading">ОБЪЕКТ ПУБЛИЧНЫЙ.</span>
+            <span class="text-heading">КОНТАКТ ЛИЧНЫЙ.</span>
+          </h2>
         </div>
       </section>
 
       <section class="section section--advantage advantage">
-        <div class="container section__inner">
+        <div class="container stack">
           <span class="text-kicker text-light-muted">01 / В ЧЁМ РАЗНИЦА</span>
-          <span class="text-heading"
-            >Нужен интерес к объекту. Не к номеру.</span
-          >
-          <span class="text-body"
-            >Показывай недвижимость. Контакт оставь под защитой SUPERBAZA.</span
-          >
+          <h2 class="text-heading">Нужен интерес к объекту. Не к номеру.</h2>
+          <p class="text-body">
+            Показывай недвижимость. Контакт оставь под защитой SUPERBAZA.
+          </p>
           <img
             class="advantage__portrait"
             src="src/assets/placeholders/advantage-portrait.png"
             alt=""
           />
-
           <span class="text-caption text-light-muted"
             >ТВОЯ НЕДВИЖИМОСТЬ — ТВОИ РЕШЕНИЯ</span
           >
 
-          <article class="advantage__card">
-            <div class="advantage__card-accent"></div>
-            <h3 class="advantage__card-title text-card">Объект на виду</h3>
-            <p class="text-body text-light-muted">
-              Покупатель изучает фотографии, характеристики и цену.
-            </p>
-          </article>
-
           <!-- Несоответствие шрифта с макетом по причине п. 6 UI Kit -->
-          <article class="advantage__card">
-            <div class="advantage__card-accent"></div>
-            <h3 class="advantage__card-title text-card text-ink">
-              Номер — не на виду
-            </h3>
-            <p class="text-body text-light-muted">
-              Контакт с собственником организован через платформу.
-            </p>
-          </article>
+          <ul class="stack">
+            <li class="advantage__card">
+              <div class="advantage__card-accent"></div>
+              <h3 class="advantage__card-title text-card">Объект на виду</h3>
+              <p class="text-body text-light-muted">
+                Покупатель изучает фотографии, характеристики и цену.
+              </p>
+            </li>
+            <li class="advantage__card">
+              <div class="advantage__card-accent"></div>
+              <h3 class="advantage__card-title text-card text-ink">
+                Номер — не на виду
+              </h3>
+              <p class="text-body text-light-muted">
+                Контакт с собственником организован через платформу.
+              </p>
+            </li>
+          </ul>
         </div>
       </section>
 
       <section class="section section--contact-protection contact-protection">
         <div class="contact-protection__steps">
-          <div class="container section__inner">
+          <div class="container stack">
             <span class="text-kicker text-orange">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
-            <h2 class="text-heading text-white">
-              Как видят объявление. И чего не видят.
-            </h2>
+            <h2 class="text-heading">Как видят объявление. И чего не видят.</h2>
             <p class="text-body text-muted">
               Объект виден. Личный номер — нет.
             </p>
 
-            <article class="card card--contact-protection">
-              <div class="text-card text-orange">01</div>
-              <h3 class="text-card text-white">Покупатель находит объект</h3>
-              <p class="text-body text-muted">
-                Видит фото, цену, описание и важные характеристики.
-              </p>
-            </article>
-            <article class="card card--contact-protection">
-              <div class="text-card text-orange">02</div>
-              <h3 class="text-card text-white">Связывается через SUPERBAZA</h3>
-              <p class="text-body text-muted">
-                Использует предусмотренную платформой связь, а не публичный
-                номер.
-              </p>
-            </article>
-            <article class="card card--contact-protection">
-              <div class="text-card text-orange">03</div>
-              <h3 class="text-card text-white">Ты получаешь обращение</h3>
-              <p class="text-body text-muted">
-                Обсуждаешь сделку, сохраняя личный контакт вне карточки.
-              </p>
-            </article>
+            <ol class="stack">
+              <li class="card card--contact-protection">
+                <span class="text-card text-orange">01</span>
+                <h3 class="text-card">Покупатель находит объект</h3>
+                <p class="text-body text-muted">
+                  Видит фото, цену, описание и важные характеристики.
+                </p>
+              </li>
+              <li class="card card--contact-protection">
+                <span class="text-card text-orange">02</span>
+                <h3 class="text-card">Связывается через SUPERBAZA</h3>
+                <p class="text-body text-muted">
+                  Использует предусмотренную платформой связь, а не публичный
+                  номер.
+                </p>
+              </li>
+              <li class="card card--contact-protection">
+                <span class="text-card text-orange">03</span>
+                <h3 class="text-card">Ты получаешь обращение</h3>
+                <p class="text-body text-muted">
+                  Обсуждаешь сделку, сохраняя личный контакт вне карточки.
+                </p>
+              </li>
+            </ol>
 
             <article class="property-card">
               <img
@@ -179,47 +181,49 @@
               <h3 class="text-card">Квартира с панорамными окнами</h3>
               <p class="text-heading">18 900 000 ₽</p>
               <p class="text-caption">Личный номер не опубликован</p>
-              <a href="#" class="btn btn--cta">Написать продавцу →</a>
+              <a href="https://super-baza.ru/login-user" class="btn btn--cta"
+                >Написать продавцу →</a
+              >
             </article>
           </div>
         </div>
 
         <div class="contact-protection__contact-flow">
-          <div class="container section__inner">
+          <div class="container stack">
             <span class="text-kicker text-muted">SUPERBAZA / CONTACT FLOW</span>
-            <h2 class="text-card text-white">СЦЕНАРИЙ В ДЕЙСТВИИ</h2>
+            <h3 class="text-card">СЦЕНАРИЙ В ДЕЙСТВИИ</h3>
 
-            <article class="card card--dark">
-              <div class="text-caption text-orange">01 — ОБЪЕКТ</div>
-              <h3 class="text-card text-white">ОБЪЯВЛЕНИЕ</h3>
-              <p class="text-body text-muted">Виден объект</p>
-            </article>
-            <article class="card card--dark">
-              <div class="text-caption text-orange">02 — ПРИВАТНОСТЬ</div>
-              <h3 class="text-card text-white">SUPERBAZA</h3>
-              <p class="text-body text-muted">Контакт под защитой</p>
-            </article>
-            <article class="card card--dark">
-              <div class="text-caption text-orange">03 — ОБРАЩЕНИЕ</div>
-              <h3 class="text-card text-white">ОБРАЩЕНИЕ</h3>
-              <p class="text-body text-muted">В личном кабинете</p>
-            </article>
+            <ol class="stack">
+              <li class="card card--dark">
+                <div class="text-caption text-orange">01 — ОБЪЕКТ</div>
+                <h4 class="text-card">ОБЪЯВЛЕНИЕ</h4>
+                <p class="text-body text-muted">Виден объект</p>
+              </li>
+              <li class="card card--dark">
+                <div class="text-caption text-orange">02 — ПРИВАТНОСТЬ</div>
+                <h4 class="text-card">SUPERBAZA</h4>
+                <p class="text-body text-muted">Контакт под защитой</p>
+              </li>
+              <li class="card card--dark">
+                <div class="text-caption text-orange">03 — ОБРАЩЕНИЕ</div>
+                <h4 class="text-card">ОБРАЩЕНИЕ</h4>
+                <p class="text-body text-muted">В личном кабинете</p>
+              </li>
+            </ol>
           </div>
         </div>
       </section>
 
       <section class="section section--object-story object-story">
-        <div class="container section__inner">
+        <div class="container stack">
           <span class="text-kicker text-orange">SUPERBAZA / OBJECT STORY</span>
           <span class="text-caption text-muted">01 / КИНОКАДР</span>
-          <h2 class="text-heading text-white">Из видео — в карточку.</h2>
+          <h2 class="text-heading">Из видео — в карточку.</h2>
           <p class="text-body text-muted">
             Недвижимость становится объявлением. Личный номер остаётся скрыт.
           </p>
           <div class="card">
-            <span class="text-caption text-white"
-              >01 Видео 02 Объявление 03 Запрос</span
-            >
+            <span class="text-caption">01 Видео 02 Объявление 03 Запрос</span>
           </div>
           <img
             class="object-story__img"
@@ -231,12 +235,10 @@
             >ОБЪЯВЛЕНИЕ / КОНТАКТ ЗАЩИЩЁН</span
           >
           <span class="text-caption text-orange">01 / ОТ ВИДЕО К ДЕЙСТВИЮ</span>
-          <p class="text-body text-white">
-            Смотри, как выглядит путь покупателя
-          </p>
+          <p class="text-body">Смотри, как выглядит путь покупателя</p>
           <div class="card card--object-story">
             <span class="text-caption text-orange">ОБЪЕКТ / НА ВИДУ</span>
-            <p class="text-card text-white">
+            <p class="text-card">
               Привлекайте внимание к недвижимости. Не к личному номеру.
             </p>
             <a href="https://super-baza.ru/login-user" class="btn btn--cta"
@@ -246,13 +248,13 @@
         </div>
       </section>
 
-      <section class="section section--reels reels">
-        <div class="container section__inner">
+      <section id="reels" class="section section--reels reels">
+        <div class="container stack">
           <span class="text-kicker text-light-muted"
             >03 / КАК ЭТО РАБОТАЕТ</span
           >
-          <h2 class="text-heading text-ink">Показать. Не объяснять.</h2>
-          <p class="text-body text-ink">
+          <h2 class="text-heading">Показать. Не объяснять.</h2>
+          <p class="text-body">
             Публикация, защита номера и путь обращения. Коротко — в трёх
             роликах.
           </p>
@@ -261,121 +263,135 @@
             подробный ролик
           </p>
 
-          <div class="video-card">
-            <div class="video-card__header">
-              <span class="text-body text-disabled">01 / ПУБЛИКАЦИЯ</span>
-              <span class="text-body text-orange">00:12</span>
-            </div>
-            <div class="video-player">
-              <div class="video-player__card-toggle"></div>
-              <video
-                class="video-player__video"
-                src="#"
-                poster="src/assets/placeholders/reels.jpg"
-              >
-                Ваш браузер не поддерживает проигрывание видео
-              </video>
-              <div class="video-player__hud">
-                <div class="video-player__hud-text">
-                  <span class="text-body text-orange">LIVE / 01</span>
-                  <span class="text-body text-white">ТИП ОБЪЕКТА</span>
+          <ol class="stack">
+            <li>
+              <article class="video-card">
+                <div class="video-card__header">
+                  <span class="text-body text-disabled">01 / ПУБЛИКАЦИЯ</span>
+                  <time class="text-body text-orange" datetime="PT12S"
+                    >00:12</time
+                  >
                 </div>
-                <div class="video-player__hud-underline"></div>
-              </div>
-            </div>
-            <div class="video-card__text">
-              <div class="text-body text-orange">СЦЕНАРИЙ 01</div>
-              <div class="text-card text-ink">Как добавить объявление</div>
-            </div>
-          </div>
-
-          <div class="video-card">
-            <div class="video-card__header">
-              <span class="text-body text-disabled">02 / ПРИВАТНОСТЬ</span>
-              <span class="text-body text-orange">00:12</span>
-            </div>
-            <div class="video-player">
-              <div class="video-player__card-toggle"></div>
-              <video
-                class="video-player__video"
-                src="#"
-                poster="src/assets/placeholders/reels.jpg"
-              >
-                Ваш браузер не поддерживает проигрывание видео
-              </video>
-              <div class="video-player__hud">
-                <div class="video-player__hud-text">
-                  <span class="text-body text-orange">LIVE / 01</span>
-                  <span class="text-body text-white">ОБЪЯВЛЕНИЕ</span>
+                <div class="video-player">
+                  <div class="video-player__card-toggle"></div>
+                  <video
+                    class="video-player__video"
+                    src="#"
+                    poster="src/assets/placeholders/reels.jpg"
+                  >
+                    Ваш браузер не поддерживает проигрывание видео
+                  </video>
+                  <div class="video-player__hud">
+                    <div class="video-player__hud-text">
+                      <span class="text-body text-orange">LIVE / 01</span>
+                      <span class="text-body text-white">ТИП ОБЪЕКТА</span>
+                    </div>
+                    <div class="video-player__hud-underline"></div>
+                  </div>
                 </div>
-                <div class="video-player__hud-underline"></div>
-              </div>
-            </div>
-            <div class="video-card__text">
-              <div class="text-body text-orange">СЦЕНАРИЙ 02</div>
-              <div class="text-card text-ink">Как защитить номер</div>
-            </div>
-          </div>
-
-          <div class="video-card">
-            <div class="video-card__header">
-              <span class="text-body text-disabled">03 / ВЕСЬ ПУТЬ</span>
-              <span class="text-body text-orange">00:18</span>
-            </div>
-            <div class="video-player">
-              <div class="video-player__card-featured">
-                НОВОЕ · ПОЛНАЯ ИСТОРИЯ
-              </div>
-              <div class="video-player__card-toggle"></div>
-              <video
-                class="video-player__video"
-                src="#"
-                poster="src/assets/placeholders/reels.jpg"
-              >
-                Ваш браузер не поддерживает проигрывание видео
-              </video>
-              <div class="video-player__hud">
-                <div class="video-player__hud-text">
-                  <span class="text-body text-orange">LIVE / 01</span>
-                  <span class="text-body text-white">ОБЪЕКТ</span>
+                <div class="video-card__text">
+                  <span class="text-body text-orange">СЦЕНАРИЙ 01</span>
+                  <h3 class="text-card">Как добавить объявление</h3>
                 </div>
-                <div class="video-player__hud-underline"></div>
-              </div>
-            </div>
-            <div class="video-card__text">
-              <div class="text-body text-orange">СЦЕНАРИЙ 03</div>
-              <div class="text-card text-ink">Всё за 18 секунд</div>
-            </div>
-          </div>
+              </article>
+            </li>
+            <li>
+              <article class="video-card">
+                <div class="video-card__header">
+                  <span class="text-body text-disabled">02 / ПРИВАТНОСТЬ</span>
+                  <time class="text-body text-orange" datetime="PT12S"
+                    >00:12</time
+                  >
+                </div>
+                <div class="video-player">
+                  <div class="video-player__card-toggle"></div>
+                  <video
+                    class="video-player__video"
+                    src="#"
+                    poster="src/assets/placeholders/reels.jpg"
+                  >
+                    Ваш браузер не поддерживает проигрывание видео
+                  </video>
+                  <div class="video-player__hud">
+                    <div class="video-player__hud-text">
+                      <span class="text-body text-orange">LIVE / 01</span>
+                      <span class="text-body text-white">ОБЪЯВЛЕНИЕ</span>
+                    </div>
+                    <div class="video-player__hud-underline"></div>
+                  </div>
+                </div>
+                <div class="video-card__text">
+                  <span class="text-body text-orange">СЦЕНАРИЙ 02</span>
+                  <h3 class="text-card">Как защитить номер</h3>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="video-card">
+                <div class="video-card__header">
+                  <span class="text-body text-disabled">03 / ВЕСЬ ПУТЬ</span>
+                  <time class="text-body text-orange" datetime="PT18S"
+                    >00:18</time
+                  >
+                </div>
+                <div class="video-player">
+                  <span class="video-player__card-featured">
+                    НОВОЕ · ПОЛНАЯ ИСТОРИЯ
+                  </span>
+                  <div class="video-player__card-toggle"></div>
+                  <video
+                    class="video-player__video"
+                    src="#"
+                    poster="src/assets/placeholders/reels.jpg"
+                  >
+                    Ваш браузер не поддерживает проигрывание видео
+                  </video>
+                  <div class="video-player__hud">
+                    <div class="video-player__hud-text">
+                      <span class="text-body text-orange">LIVE / 01</span>
+                      <span class="text-body text-white">ОБЪЕКТ</span>
+                    </div>
+                    <div class="video-player__hud-underline"></div>
+                  </div>
+                </div>
+                <div class="video-card__text">
+                  <span class="text-body text-orange">СЦЕНАРИЙ 03</span>
+                  <h3 class="text-card">Всё за 18 секунд</h3>
+                </div>
+              </article>
+            </li>
+          </ol>
 
-          <div class="reels__chapters">
+          <div class="stack stack--compact reels__chapters">
             <div class="text-caption text-orange">SUPERBAZA / ВИДЕОИСТОРИЯ</div>
-            <h3 class="text-card text-white">Смотрим видео. Видим процесс.</h3>
+            <h3 class="text-card">Смотрим видео. Видим процесс.</h3>
             <div class="text-caption text-muted">НА ПАУЗЕ 00:00 / 00:18</div>
-            <div class="card">
-              <h4 class="text-card text-white">01 ОБЪЕКТ</h4>
-              <p class="text-caption text-muted">Смотреть этап</p>
-            </div>
-            <div class="card">
-              <h4 class="text-card text-white">02 ЗАЩИТА</h4>
-              <p class="text-caption text-muted">Смотреть этап</p>
-            </div>
-            <div class="card">
-              <h4 class="text-card text-white">03 ЗАПРОС</h4>
-              <p class="text-caption text-muted">Смотреть этап</p>
-            </div>
-            <p class="text-body text-white">Ваш объект — в центре внимания.</p>
-            <a href="#" class="btn btn--secondary">Смотреть ролик ↗</a>
+            <ol class="stack stack--compact">
+              <li class="card">
+                <h4 class="text-card">01 ОБЪЕКТ</h4>
+                <p class="text-caption text-muted">Смотреть этап</p>
+              </li>
+              <li class="card">
+                <h4 class="text-card">02 ЗАЩИТА</h4>
+                <p class="text-caption text-muted">Смотреть этап</p>
+              </li>
+              <li class="card">
+                <h4 class="text-card">03 ЗАПРОС</h4>
+                <p class="text-caption text-muted">Смотреть этап</p>
+              </li>
+            </ol>
+            <p class="text-body">Ваш объект — в центре внимания.</p>
+            <a href="#reels" class="btn btn--secondary">Смотреть ролик ↗</a>
           </div>
         </div>
       </section>
 
-      <section class="section section--interactive-story">
-        <div class="container section__inner">
+      <section class="section section--interactive-story interactive-story">
+        <div class="container stack">
           <span class="text-caption text-orange"
             >SUPERBAZA / ИНТЕРАКТИВНАЯ ИСТОРИЯ</span
           >
-          <h2 class="text-heading text-white">Один объект. Три момента.</h2>
+          <h2 class="text-heading">Один объект. Три момента.</h2>
           <p class="text-body text-muted">
             Видеосценарий — в деталях. Прокручивай или выбери этап.
           </p>
@@ -383,17 +399,13 @@
             >ОТ ОБЪЯВЛЕНИЯ ДО ОБРАЩЕНИЯ</span
           >
           <span class="text-kicker text-orange">ШАГ 01 / ОБЪЯВЛЕНИЕ</span>
-          <h2 class="text-heading text-white">
-            В центре внимания недвижимость.
-          </h2>
+          <h3 class="text-heading">В центре внимания недвижимость.</h3>
           <p class="text-body text-muted">
             Фотографии, цена и характеристики помогают покупателю узнать объект.
             Номер остаётся скрытым.
           </p>
           <div class="card">
-            <span class="text-caption text-white"
-              >01 Объект 02 Запрос 03 Кабинет</span
-            >
+            <span class="text-caption">01 Объект 02 Запрос 03 Кабинет</span>
           </div>
           <article class="property-card">
             <img
@@ -403,9 +415,9 @@
             />
             <span class="text-caption text-light-muted">МОСКВА · КВАРТИРА</span>
             <div class="property-card__card">
-              <h3 class="text-body text-white">
+              <h4 class="text-body text-white">
                 Квартира с панорамными окнами
-              </h3>
+              </h4>
               <p class="text-card text-orange">18 900 000 ₽</p>
             </div>
             <p class="text-caption text-ink">72 м² 2 комнаты 15 этаж</p>
@@ -414,14 +426,12 @@
               >Написать продавцу ↗</a
             >
           </article>
-          <span class="text-card text-white">Карточка открыта</span>
+          <span class="text-card">Карточка открыта</span>
           <span class="text-body text-muted"
             >Контактные данные — под защитой</span
           >
           <div class="card">
-            <p class="text-card text-white">
-              Покажи объект. Сохрани личный контакт.
-            </p>
+            <p class="text-card">Покажи объект. Сохрани личный контакт.</p>
             <a href="https://super-baza.ru/login-user" class="btn btn--cta"
               >Разместить объявление →</a
             >
