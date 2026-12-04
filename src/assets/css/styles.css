@@ -205,8 +205,8 @@ select {
   background-color: var(--white);
 }
 .property-card__img {
-  width: 310px;
-  height: 168px;
+  width: 100%;
+  height: 100%;
 }
 .property-card__card {
   background-color: var(--surface);
@@ -253,8 +253,8 @@ select {
   padding-top: 24px;
 }
 .hero__house {
-  width: 342px;
-  height: 220px;
+  width: 100%;
+  height: 100%;
 }
 
 /* ---------- Секция Brand-bridge ---------- */
@@ -271,8 +271,8 @@ select {
   color: var(--ink);
 }
 .advantage__portrait {
-  width: 342px;
-  height: 418px;
+  width: 100%;
+  height: 100%;
 }
 .advantage__card {
   width: 100%;
@@ -349,7 +349,7 @@ select {
   top: 9.03px;
   left: 9.03px;
   z-index: 2;
-  width: 258.5px;
+  width: fit-content;
   height: 34.85px;
   color: var(--ink);
   background-color: var(--orange);
@@ -358,6 +358,7 @@ select {
   padding: 7.74px 10.32px 1.29px;
   border-radius: 7.74px;
 }
+
 .video-player__card-toggle {
   position: absolute;
   top: 14.2px;
@@ -378,6 +379,7 @@ select {
 }
 .video-player__hud {
   position: absolute;
+  width: calc(100% - 15.49px * 2);
   bottom: 32.26px;
   left: 15.49px;
   border: 1.29px solid var(--white);
@@ -392,7 +394,7 @@ select {
 .video-player__hud-underline {
   background-color: var(--white);
   border-radius: 11.62px;
-  width: 256.56px;
+  width: 100%;
   height: 3.87px;
 }
 .reels__chapters {
@@ -415,20 +417,19 @@ select {
   color: var(--ink);
 }
 .category-row {
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 .category-card {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  width: 165px;
 }
 .category-card__media {
   background-color: var(--surface);
   display: grid;
-  grid-template-rows: 1fr 50px;
+  grid-template-rows: minmax(0, 1fr) 50px;
   height: 210px;
   overflow: hidden;
   border-radius: 12px;
@@ -600,7 +601,7 @@ select {
   color: var(--white);
 }
 .final__img {
-  width: 342px;
+  width: 100%;
   height: 100%;
   object-fit: cover;
   opacity: 36%;
@@ -609,4 +610,16 @@ select {
   width: 62px;
   height: 62px;
   object-fit: fill;
+}
+
+/* ---------- Media queries ---------- */
+
+@media (max-width: 335px) {
+  .video-player__card-featured {
+    font: var(--font-caption);
+    width: calc(100% - 9.03px * 2);
+  }
+  .category-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
