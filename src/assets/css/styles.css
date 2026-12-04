@@ -592,3 +592,21 @@ select {
   background-color: var(--orange);
   color: var(--ink);
 }
+
+/* ---------- Секция Final ---------- */
+
+.section--final {
+  background-color: var(--bg);
+  color: var(--white);
+}
+.final__img {
+  width: 342px;
+  height: 100%;
+  object-fit: cover;
+  opacity: 36%;
+}
+.footer__icon {
+  width: 62px;
+  height: 62px;
+  object-fit: fill;
+}
