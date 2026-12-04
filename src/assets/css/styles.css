@@ -29,6 +29,7 @@
   --disabled-text: #d3d9de;
   --border: #34485a;
   --light: #f7f7f3;
+  --green: #93e1be;
   --header-bottom-line: #51657644;
   --header-h: 60px;
   --container-p: 24px;
@@ -75,6 +76,9 @@
 }
 .text-ink {
   color: var(--ink);
+}
+.text-green {
+  color: var(--green);
 }
 
 .text-kicker {
@@ -521,4 +525,33 @@ select {
   width: 100%;
   height: 56px;
   padding: 16px;
+}
+
+/* ---------- Секция Dashboard ---------- */
+
+.section--dashboard {
+  background-color: var(--bg);
+  color: var(--white);
+}
+.dashboard-preview {
+  background-color: var(--surface);
+  padding: 16px;
+}
+.dashboard-preview__ad {
+  background-color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+.dashboard-preview__ad-img {
+  width: 100%;
+  height: 146px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.dashboard-preview__ad-row {
+  background-color: var(--surface);
+  padding: 19px 3px 17px 12px;
+  border-radius: 10px;
 }
