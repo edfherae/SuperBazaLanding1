@@ -327,8 +327,18 @@ select {
   background-color: var(--light);
   color: var(--ink);
 }
+.reels-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 100%);
+  gap: 16px;
+  overflow-x: scroll;
+}
+.reels-gallery > li {
+  display: flex;
+  justify-content: center;
+}
 .video-card {
-  width: 100%;
+  width: min(500px, 100%);
   border: 1.29px solid var(--disabled-text);
   border-radius: 25.81px;
   padding: 11.62px 11.62px 34.59px;
