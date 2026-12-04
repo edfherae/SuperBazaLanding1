@@ -555,3 +555,33 @@ select {
   padding: 19px 3px 17px 12px;
   border-radius: 10px;
 }
+
+/* ---------- Секция Questions ---------- */
+
+.section--questions {
+  background-color: var(--light);
+  color: var(--ink);
+}
+.questions-card {
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+.questions-card__header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.questions-card__header-toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 36px;
+  font: 400 26px var(--font-family);
+  color: var(--orange);
+}
