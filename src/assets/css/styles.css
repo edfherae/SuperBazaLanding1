@@ -585,3 +585,10 @@ select {
   font: 400 26px var(--font-family);
   color: var(--orange);
 }
+
+/* ---------- Секция Brand-ribbon ---------- */
+
+.section--brand-ribbon {
+  background-color: var(--orange);
+  color: var(--ink);
+}
