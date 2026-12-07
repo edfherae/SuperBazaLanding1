@@ -22,49 +22,90 @@
     <header class="site-header">
       <div class="container site-header__inner">
         <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
+        <!-- <nav>
+          <a href="">Преимущества</a>
+          <a href="">Защита номера</a>
+          <a href="">Недвижимость</a>
+          <a href="">Пример объявления</a>
+          <a href="">Вопросы</a>
+          <a href="">Личный кабинет</a>
+        </nav> -->
         <img src="src/assets/icons/burger-menu.svg" alt="" />
       </div>
     </header>
 
     <main>
       <section id="hero" class="section section--hero hero">
-        <div class="container stack">
-          <div class="stack stack--compact">
-            <span class="text-caption text-orange"
-              >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
-            >
-            <h1 class="stack stack--compact">
-              <span class="text-display">Покажи свой объект.</span>
-              <span class="text-display text-orange">Не свой номер.</span>
-            </h1>
-            <span class="text-body"
-              >Покупатели видят объект. Твой личный номер — нет.</span
-            >
-          </div>
-          <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-            >Разместить объявление →</a
-          >
-          <a href="#reels" class="btn btn--secondary"
-            >Смотреть видео · 12 сек</a
-          >
+        <div class="container">
+          <div class="hero__main">
+            <div class="hero__content">
+              <div class="stack stack--compact">
+                <span class="text-caption text-orange"
+                  >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
+                >
+                <h1 class="stack stack--compact">
+                  <span class="text-display">Покажи свой объект.</span>
+                  <span class="text-display text-orange">Не свой номер.</span>
+                </h1>
+                <span class="text-body"
+                  >Покупатели видят объект. Твой личный номер — нет.</span
+                >
+              </div>
+              <div class="hero__actions">
+                <a href="https://super-baza.ru/login-user" class="btn btn--cta"
+                  >Разместить объявление →</a
+                >
+                <a href="#reels" class="btn btn--secondary"
+                  >Смотреть видео · 12 сек</a
+                >
+              </div>
+            </div>
 
-          <div class="stack">
-            <img
-              class="hero__house"
-              src="src/assets/placeholders/hero-house.jpg"
-              alt=""
-            />
-            <div class="card">
-              <p class="text-caption text-muted">
-                МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ
-              </p>
-              <h2 class="text-card">Квартира с панорамными окнами</h2>
-              <p class="text-card">18 900 000 ₽ · 72 м²</p>
-              <p class="text-caption text-orange">Контакт через SUPERBAZA</p>
+            <div class="hero__visual">
+              <div class="hero__visual-card hero__visual-card--contact">
+                <span class="orange-dot"></span>
+                <span>ЗАЩИЩЁННЫЙ КОНТАКТ</span>
+              </div>
+              <div class="hero__visual-card hero__visual-card--number">
+                <div class="hero__visual-card-icon">
+                  <img src="src/assets/icons/shield-with-mark.svg" alt="" />
+                </div>
+                <div>
+                  <div>Твой номер скрыт</div>
+                  <div>Не отображается</div>
+                  <div>в объявлении</div>
+                </div>
+              </div>
+              <div class="hero__visual-card hero__visual-card--order">
+                <div>
+                  <span class="green-dot"></span>
+                  <span>Новое обращение</span>
+                </div>
+                <div>
+                  <div>Заинтересованный покупатель связался по объявлению</div>
+                </div>
+              </div>
+              <div class="hero__property-card">
+                <img
+                  class="hero__property-card-img"
+                  src="src/assets/placeholders/hero-house.jpg"
+                  alt=""
+                />
+                <div class="hero__property-card-body">
+                  <p class="text-caption text-muted">
+                    МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ
+                  </p>
+                  <h2 class="text-card">Квартира с панорамными окнами</h2>
+                  <p class="text-card">18 900 000 ₽ · 72 м²</p>
+                  <p class="text-caption text-orange">
+                    Контакт через SUPERBAZA
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 
-          <ul class="stack stack--compact">
+          <ul class="hero__benefits">
             <li class="card">
               <h2 class="text-card">Контакт защищён</h2>
               <p class="text-body text-muted">
@@ -88,12 +129,23 @@
       </section>
 
       <section class="section section--brand-bridge brand-bridge">
-        <div class="container stack">
-          <span class="text-caption">01 / ПУБЛИКАЦИЯ БЕЗ ЛИШНЕГО</span>
-          <h2 class="stack stack--compact">
-            <span class="text-heading">ОБЪЕКТ ПУБЛИЧНЫЙ.</span>
-            <span class="text-heading">КОНТАКТ ЛИЧНЫЙ.</span>
-          </h2>
+        <div class="container brand-bridge__inner">
+          <div class="stack">
+            <span class="text-caption">01 / ПУБЛИКАЦИЯ БЕЗ ЛИШНЕГО</span>
+            <h2 class="stack stack--compact">
+              <span class="text-heading">ОБЪЕКТ ПУБЛИЧНЫЙ.</span>
+              <span class="text-heading">КОНТАКТ ЛИЧНЫЙ.</span>
+            </h2>
+          </div>
+          <div class="brand-bridge__sign">
+            <span class="brand-bridge__sign-text">REAL ESTATE</span>
+            <span class="brand-bridge__sign-text">MADE SIMPLE</span>
+            <img
+              class="brand-bridge__sign-icon"
+              src="src/assets/icons/bridge-arrow.svg"
+              alt=""
+            />
+          </div>
         </div>
       </section>
 

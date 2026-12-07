@@ -1,0 +1,24 @@
+<svg
+  width="15"
+  height="16"
+  viewBox="0 0 15 16"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Щит -->
+  <path
+    d="M7.01249 0.984863L13.125 3.70153V7.77653C13.125 11.8515 10.4083 14.1607 7.01249 15.2474C3.61666 14.1607 0.899994 11.8515 0.899994 7.77653V3.70153L7.01249 0.984863Z"
+    stroke-width="1.8"
+    stroke="#19906A"
+  />
+
+  <!-- Галочка -->
+  <path
+    d="M0.899994 2.93752L2.59791 4.70336L6.33333 0.900024"
+    transform="translate(3.9 5.1)"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke="#19906A"
+  />
+</svg>

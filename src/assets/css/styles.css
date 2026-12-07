@@ -31,10 +31,15 @@
   --light: #f7f7f3;
   --green: #93e1be;
   --header-bottom-line: #51657644;
-  --header-h: 60px;
+
+  /* ---------- Layout vars ---------- */
+
+  --header-h-mobile: 60px;
+  --header-h-desktop: 88px;
   --container-p: 24px;
   --stack-gap-regular: 24px;
   --stack-gap-small: 16px;
+  --video-min-width: 400px;
 
   /* ---------- Typography ---------- */
 
@@ -57,6 +62,19 @@
   --font-body-mobile: var(--fw-regular) 16px/24px var(--font-family);
   /* --fs-14: 14px;
   --fs-17: 17px; */
+
+  /* --font-button: var(--fw-medium) 15px/20px var(--font-family);
+  --font-caption: var(--fw-regular) 12px/18px var(--font-family);
+  --font-kicker: var(--fw-regular) 13px/18px var(--font-family);
+  --font-display-desktop: var(--fw-regular) 64px/72px var(--font-family);
+  --font-display-mobile: var(--fw-regular) 40px/46px var(--font-family);
+  --font-heading-desktop: var(--fw-regular) 48px/56px var(--font-family);
+  --font-heading-mobile: var(--fw-regular) 34px/40px var(--font-family);
+  --font-card-desktop: var(--fw-medium) 22px/28px var(--font-family);
+  --font-card-mobile: var(--fw-medium) 18px/24px var(--font-family);
+  --font-body-desktop: var(--fw-regular) 18px/27px var(--font-family);
+  --font-body-mobile: var(--fw-regular) 16px/24px var(--font-family); 
+  */
 }
 
 .text-white {
@@ -140,9 +158,11 @@ select {
 /* ---------- Layout ---------- */
 
 .container {
-  width: 100%;
+  width: min(100%, 1264px);
+  height: 100%;
   padding-left: var(--container-p);
   padding-right: var(--container-p);
+  margin: auto;
 }
 .section {
   padding: 48px 0 48px 0;
@@ -221,12 +241,13 @@ select {
 /* ---------- Header ---------- */
 
 .site-header {
-  position: sticky;
+  position: fixed;
+  inset: 0 0 var(--header-h-mobile) 0;
   z-index: 999;
   top: 0;
   background-color: var(--bg);
+  height: var(--header-h-mobile);
 }
-
 .site-header::after {
   content: "";
   position: absolute;
@@ -242,19 +263,198 @@ select {
   justify-content: space-between;
   align-items: center;
   padding: 0 20px 0 20px;
-  min-height: var(--header-h);
+  height: 100%;
 }
 
 /* ---------- Секция Hero ---------- */
 
 .section--hero {
-  background-color: var(--bg);
   color: var(--white);
-  padding-top: 24px;
+  padding-top: calc(var(--header-h-mobile) + 24px);
 }
-.hero__house {
+.hero {
+  background-color: var(--bg);
+  position: relative;
+  /* isolation: isolate; */
+  min-height: 100vh;
+}
+.hero__main {
+  display: flex;
+  flex-direction: column;
+}
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  margin-bottom: 24px;
+}
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.hero__visual {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.hero__visual-card {
+  display: none;
+}
+.hero__visual-card--contact {
+}
+.hero__visual-card--number {
+}
+.hero__visual-card--order {
+}
+.hero__property-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: var(--white);
+}
+.hero__property-card-img {
   width: 100%;
   height: 100%;
+}
+.hero__property-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--surface);
+  color: var(--white);
+  padding: 16px;
+}
+.hero__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.orange-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #f5a623;
+}
+.green-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #78e9b6;
+}
+@media (min-width: 600px) {
+  .site-header {
+    background-color: transparent;
+  }
+  .section--hero {
+    background-color: transparent;
+  }
+  .hero::before {
+    position: absolute;
+    content: "";
+    inset: 0;
+    z-index: -1;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(8, 19, 33, 0.98) 0%,
+        rgba(8, 19, 33, 0.75) 67%,
+        rgba(8, 19, 33, 0) 100%
+      ),
+      url("../placeholders/hero-house.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .hero__main {
+    flex-direction: row;
+  }
+  .hero__actions {
+    flex-direction: row;
+    width: 460px;
+    gap: 11px;
+  }
+  .hero__visual {
+    position: relative;
+    width: 604px;
+    height: 434px;
+  }
+  .hero__visual-card {
+    display: block;
+    position: absolute;
+    width: fit-content;
+  }
+  .hero__visual-card--contact {
+    top: 0;
+    border: 1px solid #f5a62344;
+    background-color: #0d1c2ad9;
+    border-radius: 5px;
+    padding: 8px 16px;
+  }
+  .hero__visual-card--number {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    background-color: #fbfcfe;
+    border-radius: 12px;
+    top: 33px;
+    right: 0;
+    width: 220px;
+    color: var(--ink);
+    padding: 16px;
+  }
+  .hero__visual-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #d9f8ea;
+    border-radius: 9px;
+    width: 39px;
+    height: 39px;
+  }
+  .hero__visual-card-icon > img {
+    width: 20px;
+    height: 20px;
+  }
+  .hero__visual-card--order {
+    background-color: #173044f4;
+    border-radius: 10px;
+    right: 0;
+    bottom: 57px;
+    width: 190px;
+    padding: 16px;
+  }
+  .hero__property-card {
+    background-color: var(--white);
+    width: 300px;
+    padding: 8px;
+    border-radius: 14px;
+    gap: 0;
+    overflow: hidden;
+    position: absolute;
+    bottom: 0;
+    left: 40px;
+  }
+  .hero__property-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 9px;
+    background-color: var(--white);
+    color: var(--ink);
+  }
+  .hero__benefits {
+    flex-direction: row;
+    gap: 0;
+  }
+  .hero__benefits > li {
+    border: 1px solid var(--white);
+  }
 }
 
 /* ---------- Секция Brand-bridge ---------- */
@@ -262,6 +462,25 @@ select {
 .section--brand-bridge {
   background-color: var(--orange);
   color: var(--ink);
+}
+.brand-bridge__inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+.brand-bridge__sign {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+}
+.brand-bridge__sign-text {
+  font: 500 12px/15px var(--font-family);
+  letter-spacing: 1.4px;
+  margin-bottom: 3px;
+}
+.brand-bridge__sign-icon {
+  height: 42px;
+  margin-top: 10px;
+  align-self: flex-start;
 }
 
 /* ---------- Секция Advantage ---------- */
@@ -271,8 +490,9 @@ select {
   color: var(--ink);
 }
 .advantage__portrait {
-  width: 100%;
+  width: min(100%, 350px);
   height: 100%;
+  align-self: center;
 }
 .advantage__card {
   width: 100%;
@@ -315,6 +535,9 @@ select {
   color: var(--white);
 }
 .object-story__img {
+  aspect-ratio: 9/16;
+  width: min(100%, var(--video-min-width));
+  align-self: center;
   border-radius: 12px;
 }
 .card--object-story {
@@ -338,7 +561,7 @@ select {
   justify-content: center;
 }
 .video-card {
-  width: min(500px, 100%);
+  width: min(100%, var(--video-min-width));
   border: 1.29px solid var(--disabled-text);
   border-radius: 25.81px;
   padding: 11.62px 11.62px 34.59px;
@@ -631,5 +854,26 @@ select {
   }
   .category-row {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 600px) {
+  .text-display {
+    font: var(--font-display-desktop);
+  }
+  .text-heading {
+    font: var(--font-heading-desktop);
+  }
+  .text-card {
+    font: var(--font-card-desktop);
+  }
+  .text-body {
+    font: var(--font-body-desktop);
+  }
+}
+
+@media (min-width: 768px) {
+  .brand-bridge__sign {
+    display: flex;
   }
 }
