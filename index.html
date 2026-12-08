@@ -39,21 +39,24 @@
         <div class="container">
           <div class="hero__main">
             <div class="hero__content">
-              <div class="stack stack--compact">
-                <span class="text-caption text-orange"
+              <div class="stack stack--compact hero__copy">
+                <span class="text-caption text-orange hero__kicker"
                   >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
                 >
-                <h1 class="stack stack--compact">
-                  <span class="text-display">Покажи свой объект.</span>
+                <h1 class="stack stack--compact hero__title">
+                  <span class="text-display"
+                    >Покажи <br class="hero__title-break" />свой объект.</span
+                  >
                   <span class="text-display text-orange">Не свой номер.</span>
                 </h1>
-                <span class="text-body"
+                <span class="text-body hero__desc"
                   >Покупатели видят объект. Твой личный номер — нет.</span
                 >
               </div>
               <div class="hero__actions">
                 <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-                  >Разместить объявление →</a
+                  >Разместить объявление
+                  <span class="hero__cta-arrow">→</span></a
                 >
                 <a href="#reels" class="btn btn--secondary"
                   >Смотреть видео · 12 сек</a
@@ -64,41 +67,56 @@
             <div class="hero__visual">
               <div class="hero__visual-card hero__visual-card--contact">
                 <span class="orange-dot"></span>
-                <span>ЗАЩИЩЁННЫЙ КОНТАКТ</span>
+                <span class="hero__visual-card-label">ЗАЩИЩЁННЫЙ КОНТАКТ</span>
               </div>
               <div class="hero__visual-card hero__visual-card--number">
                 <div class="hero__visual-card-icon">
-                  <img src="src/assets/icons/shield-with-mark.svg" alt="" />
+                  <img src="src/assets/icons/i-shield-muted.svg" alt="" />
                 </div>
-                <div>
-                  <div>Твой номер скрыт</div>
-                  <div>Не отображается</div>
-                  <div>в объявлении</div>
+                <div class="hero__visual-card-body">
+                  <div class="hero__visual-card-title">Твой номер скрыт</div>
+                  <div class="hero__visual-card-text">Не отображается</div>
+                  <div class="hero__visual-card-text">в объявлении</div>
                 </div>
               </div>
               <div class="hero__visual-card hero__visual-card--order">
-                <div>
+                <div class="hero__visual-card-head">
                   <span class="green-dot"></span>
-                  <span>Новое обращение</span>
+                  <span class="hero__visual-card-title">Новое обращение</span>
                 </div>
-                <div>
-                  <div>Заинтересованный покупатель связался по объявлению</div>
+                <div class="hero__visual-card-text">
+                  Заинтересованный покупатель связался по объявлению
                 </div>
               </div>
               <div class="hero__property-card">
-                <img
-                  class="hero__property-card-img"
-                  src="src/assets/placeholders/hero-house.jpg"
-                  alt=""
-                />
+                <div class="hero__property-card-media">
+                  <img
+                    class="hero__property-card-img"
+                    src="src/assets/placeholders/hero-small-house.jpg"
+                    alt=""
+                  />
+                  <span class="hero__photo-count">1 / 8 фотографий</span>
+                </div>
                 <div class="hero__property-card-body">
-                  <p class="text-caption text-muted">
+                  <p
+                    class="text-caption text-muted hero__property-card-eyebrow"
+                  >
                     МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ
                   </p>
-                  <h2 class="text-card">Квартира с панорамными окнами</h2>
-                  <p class="text-card">18 900 000 ₽ · 72 м²</p>
-                  <p class="text-caption text-orange">
-                    Контакт через SUPERBAZA
+                  <h2 class="text-card hero__property-card-title">
+                    Квартира с панорамными окнами
+                  </h2>
+                  <p class="text-card hero__property-card-price">
+                    18 900 000 ₽<span class="hero__property-card-area">
+                      · 72 м²</span
+                    >
+                  </p>
+                  <p class="text-caption text-orange hero__listing-line">
+                    <img
+                      class="hero__listing-icon"
+                      src="src/assets/icons/shield-with-mark.svg"
+                      alt=""
+                    />Контакт через SUPERBAZA
                   </p>
                 </div>
               </div>
@@ -106,23 +124,46 @@
           </div>
 
           <ul class="hero__benefits">
-            <li class="card">
-              <h2 class="text-card">Контакт защищён</h2>
-              <p class="text-body text-muted">
-                Личный номер не показывается публично
-              </p>
+            <li class="card hero__benefit">
+              <img
+                class="hero__benefit-icon"
+                src="src/assets/icons/i-shield.svg"
+                alt=""
+              />
+              <div class="hero__benefit-body">
+                <h2 class="text-card hero__benefit-title">Контакт защищён</h2>
+                <p class="text-body text-muted hero__benefit-text">
+                  Личный номер не показывается публично
+                </p>
+              </div>
             </li>
-            <li class="card">
-              <h2 class="text-card">Объявление без лишнего</h2>
-              <p class="text-body text-muted">
-                Фото, характеристики, цена и описание
-              </p>
+            <li class="card hero__benefit">
+              <img
+                class="hero__benefit-icon"
+                src="src/assets/icons/i-bolt.svg"
+                alt=""
+              />
+              <div class="hero__benefit-body">
+                <h2 class="text-card hero__benefit-title">
+                  Объявление без лишнего
+                </h2>
+                <p class="text-body text-muted hero__benefit-text">
+                  Фото, характеристики, цена и описание
+                </p>
+              </div>
             </li>
-            <li class="card">
-              <h2 class="text-card">Все под контролем</h2>
-              <p class="text-body text-muted">
-                Объекты и обращения в одном интерфейсе
-              </p>
+            <li class="card hero__benefit">
+              <img
+                class="hero__benefit-icon"
+                src="src/assets/icons/chart.svg"
+                alt=""
+              />
+              <div class="hero__benefit-body">
+                <h2 class="text-card hero__benefit-title">Все под контролем</h2>
+                <p class="text-body text-muted hero__benefit-text">
+                  Объекты и обращения в одном интерфейсе
+                </p>
+              </div>
             </li>
           </ul>
         </div>
