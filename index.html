@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SUPERBAZA</title>
 
-    <link rel="stylesheet" href="src/assets/css/styles.css" />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <script src="src/scripts/main.js" defer></script>
   </head>
   <body>
     <!-- <svg class="hidden">
@@ -20,17 +21,47 @@
     </svg> -->
 
     <header class="site-header">
-      <div class="container site-header__inner">
-        <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
-        <!-- <nav>
-          <a href="">Преимущества</a>
-          <a href="">Защита номера</a>
-          <a href="">Недвижимость</a>
-          <a href="">Пример объявления</a>
-          <a href="">Вопросы</a>
-          <a href="">Личный кабинет</a>
-        </nav> -->
-        <img src="src/assets/icons/burger-menu.svg" alt="" />
+      <div class="site-header__inner">
+        <a class="site-header__hero-link" href="#hero">
+          <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
+        </a>
+        <img
+          class="site-header__burger"
+          src="src/assets/icons/burger-menu.svg"
+          alt=""
+        />
+        <div class="site-header__panel">
+          <nav class="site-header__navbar">
+            <ul>
+              <li class="site-header__navbar-link">
+                <a href="#advantage">Преимущества</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#contact-protection">Защита номера</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#category">Недвижимость</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#listing-preview">Пример объявления</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#questions">Вопросы</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="https://super-baza.ru/login-user" data-keep-menu-open
+                  >Личный кабинет</a
+                >
+              </li>
+            </ul>
+            <a
+              class="btn btn--cta"
+              href="https://super-baza.ru/login-user"
+              data-keep-menu-open
+              >Разместить объявление →</a
+            >
+          </nav>
+        </div>
       </div>
     </header>
 
@@ -190,7 +221,7 @@
         </div>
       </section>
 
-      <section class="section section--advantage advantage">
+      <section id="advantage" class="section section--advantage advantage">
         <div class="container stack">
           <span class="text-kicker text-light-muted">01 / В ЧЁМ РАЗНИЦА</span>
           <h2 class="text-heading">Нужен интерес к объекту. Не к номеру.</h2>
@@ -228,7 +259,10 @@
         </div>
       </section>
 
-      <section class="section section--contact-protection contact-protection">
+      <section
+        id="contact-protection"
+        class="section section--contact-protection contact-protection"
+      >
         <div class="contact-protection__steps">
           <div class="container stack">
             <span class="text-kicker text-orange">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
@@ -532,7 +566,7 @@
         </div>
       </section>
 
-      <section class="section section--category category">
+      <section id="category" class="section section--category category">
         <div class="container stack">
           <span class="text-kicker text-light-muted"
             >04 / ДЛЯ ЛЮБОЙ НЕДВИЖИМОСТИ</span
@@ -616,7 +650,10 @@
           </p>
         </div>
       </section>
-      <section class="section section--listing-preview listing-preview">
+      <section
+        id="listing-preview"
+        class="section section--listing-preview listing-preview"
+      >
         <div class="container stack">
           <span class="text-kicker text-orange"
             >05 / ОТ ФОТОГРАФИИ — К ИНТЕРЕСУ</span
@@ -850,7 +887,7 @@
           </div>
         </div>
       </section>
-      <section class="section section--questions questions">
+      <section id="questions" class="section section--questions questions">
         <div class="container stack">
           <span class="text-kicker text-light-muted"
             >08 / ВОПРОСЫ И ОТВЕТЫ</span
