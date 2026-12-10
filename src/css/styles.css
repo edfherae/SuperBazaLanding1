@@ -285,6 +285,9 @@ select {
   padding: 0 clamp(20px, 5vw, 60px);
   height: 100%;
 }
+.site-header__burger {
+  background-color: transparent;
+}
 .site-header__navbar-link > a {
   color: #d6e0ea;
   font: 400 12px/15.6px var(--font-family);
@@ -314,6 +317,7 @@ select {
   background-color: var(--bg);
   opacity: 0;
   visibility: hidden;
+  transition: all 200ms ease;
 }
 
 .site-header.is-menu-open {
@@ -1240,26 +1244,4 @@ select {
   .site-header__burger {
     display: none;
   }
-  /* .site-header .btn {
-    display: flex;
-    width: 234px;
-  }
-  .site-header__inner {
-    grid-template-columns: auto 1fr auto;
-     padding: 0px 60px 0px 60px; 
-  }
-  .site-header__navbar {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-  }
-
-   .site-header__navbar a {
-    color: #d6e0ea;
-    font: 400 12px/15.6px var(--font-family);
-  } 
-
-   .site-header {
-    background-color: var(--bg);
-  }  */
 }
