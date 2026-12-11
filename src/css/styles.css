@@ -38,7 +38,8 @@
   --header-h-mobile: 60px;
   --header-h-desktop: 88px;
   --header-h: clamp(var(--header-h-mobile), 10vh, var(--header-h-desktop));
-  --container-p: 24px;
+  --hero-padding-top: 77px;
+  --container-p: clamp(24px, 2.5vw, 88px);
   --stack-gap-regular: 24px;
   --stack-gap-small: 16px;
   --video-min-width: 400px;
@@ -331,8 +332,6 @@ select {
 .hero {
   background-color: var(--bg);
   position: relative;
-  /* isolation: isolate; */
-  min-height: min(100vh, 1080px);
 }
 .hero__main {
   display: flex;
@@ -419,22 +418,32 @@ select {
 }
 .brand-bridge__inner {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+.brand-bridge__media-icon {
+  display: none;
+}
+.brand-bridge__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 .brand-bridge__sign {
   display: none;
-  flex-direction: column;
-  justify-content: center;
 }
 .brand-bridge__sign-text {
   font: 500 12px/15px var(--font-family);
   letter-spacing: 1.4px;
+}
+.brand-bridge__sign-text:first-child {
   margin-bottom: 3px;
 }
 .brand-bridge__sign-icon {
-  height: 42px;
+  font: 400 42px/44px var(--font-family);
+  width: fit-content;
+  height: 56px;
   margin-top: 10px;
-  align-self: flex-start;
 }
 
 /* ---------- Секция Advantage ---------- */
@@ -865,11 +874,35 @@ select {
     font: 500 25px/31px var(--font-family);
     letter-spacing: -1px;
   }
+
+  .brand-bridge__heading {
+    gap: 0;
+  }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1200px) {
+  .section--brand-bridge {
+    padding: 12px 0px;
+  }
+  .brand-bridge__inner {
+    grid-template-columns: auto 1fr auto;
+    gap: 68px;
+  }
+  .brand-bridge__media {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 5px;
+  }
+  .brand-bridge__media-icon {
+    display: block;
+    width: 94px;
+    height: 94px;
+  }
   .brand-bridge__sign {
     display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 }
 
@@ -884,8 +917,7 @@ select {
   }
   .section--hero {
     background-color: transparent;
-    /* padding-top: 164.9px; */
-    padding-top: 120px;
+    padding-top: calc(var(--header-h) + var(--hero-padding-top));
     padding-bottom: 34px;
   }
   .hero::before {
