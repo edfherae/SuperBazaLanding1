@@ -52,31 +52,19 @@
     "Inter", "Arial"; /* Arial в качестве fallback, т.к. системный и на 80% процентов схож с Inter */
 
   --font-button: var(--fw-medium) 15px/20px var(--font-family);
-  --font-caption: var(--fw-regular) 12px/18px var(--font-family);
-  --font-kicker: var(--fw-regular) 13px/18px var(--font-family);
-  --font-display-desktop: var(--fw-regular) 64px/72px var(--font-family);
-  --font-display-mobile: var(--fw-regular) 40px/46px var(--font-family);
-  --font-heading-desktop: var(--fw-regular) 48px/56px var(--font-family);
-  --font-heading-mobile: var(--fw-regular) 34px/40px var(--font-family);
-  --font-card-desktop: var(--fw-medium) 22px/28px var(--font-family); /* В макете fw заголовков карточек 500, в UI KIT указано, что 500 только для кнопок и для важных подписей*/
+  --font-caption-mobile: var(--fw-regular) 12px/18px var(--font-family);
+  --font-caption-desktop: var(--fw-regular) 12px/15px var(--font-family);
+  --font-kicker: var(--fw-medium) 13px/18px var(--font-family);
+  --font-display-desktop: var(--fw-medium) 64px/72px var(--font-family);
+  --font-display-mobile: var(--fw-medium) 40px/46px var(--font-family);
+  --font-heading-desktop: var(--fw-medium) 61px/64px var(--font-family);
+  --font-heading-xl-desktop: var(--fw-medium) 68px/71px var(--font-family);
+  --font-heading-xxl-desktop: var(--fw-medium) 90px/94px var(--font-family);
+  --font-heading-mobile: var(--fw-medium) 34px/40px var(--font-family);
+  --font-card-desktop: var(--fw-medium) 24px/28px var(--font-family); /* Вес 500 подтверждён макетом V5 */
   --font-card-mobile: var(--fw-medium) 18px/24px var(--font-family);
-  --font-body-desktop: var(--fw-regular) 18px/27px var(--font-family);
+  --font-body-desktop: var(--fw-regular) 16px/26px var(--font-family);
   --font-body-mobile: var(--fw-regular) 16px/24px var(--font-family);
-  /* --fs-14: 14px;
-  --fs-17: 17px; */
-
-  /* --font-button: var(--fw-medium) 15px/20px var(--font-family);
-  --font-caption: var(--fw-regular) 12px/18px var(--font-family);
-  --font-kicker: var(--fw-regular) 13px/18px var(--font-family);
-  --font-display-desktop: var(--fw-regular) 64px/72px var(--font-family);
-  --font-display-mobile: var(--fw-regular) 40px/46px var(--font-family);
-  --font-heading-desktop: var(--fw-regular) 48px/56px var(--font-family);
-  --font-heading-mobile: var(--fw-regular) 34px/40px var(--font-family);
-  --font-card-desktop: var(--fw-medium) 22px/28px var(--font-family);
-  --font-card-mobile: var(--fw-medium) 18px/24px var(--font-family);
-  --font-body-desktop: var(--fw-regular) 18px/27px var(--font-family);
-  --font-body-mobile: var(--fw-regular) 16px/24px var(--font-family); 
-  */
 }
 
 .text-white {
@@ -105,7 +93,7 @@
   font: var(--font-kicker);
 }
 .text-caption {
-  font: var(--font-caption);
+  font: var(--font-caption-mobile);
 }
 .text-display {
   font: var(--font-display-mobile);
@@ -118,6 +106,12 @@
 }
 .text-body {
   font: var(--font-body-mobile);
+}
+.text-price {
+  font: var(--font-heading-mobile);
+}
+.text-price--story {
+  font: var(--font-card-mobile);
 }
 
 /* ---------- Base ---------- */
@@ -823,18 +817,53 @@ select {
   }
 }
 
-@media (min-width: 600px) {
+@media (min-width: 900px) {
   .text-display {
     font: var(--font-display-desktop);
+    letter-spacing: -4px;
   }
   .text-heading {
     font: var(--font-heading-desktop);
   }
+  .text-heading--xl {
+    font: var(--font-heading-xl-desktop);
+    letter-spacing: -4px;
+  }
+  .text-heading--xxl {
+    font: var(--font-heading-xxl-desktop);
+    letter-spacing: -4px;
+  }
+  .text-heading--story {
+    font: 500 50px/53px var(--font-family);
+    letter-spacing: -3.229px;
+  }
+  .text-caption {
+    font: var(--font-caption-desktop);
+    letter-spacing: -0.21px;
+  }
   .text-card {
     font: var(--font-card-desktop);
+    letter-spacing: -1.008px;
   }
   .text-body {
     font: var(--font-body-desktop);
+    letter-spacing: -0.21px;
+  }
+  .text-kicker {
+    font: 500 12px/15px var(--font-family);
+    letter-spacing: 1.44px;
+  }
+  .text-price {
+    font: 500 23px/29px var(--font-family);
+    letter-spacing: -0.8px;
+  }
+  .text-price--xl {
+    font: 500 35px/44px var(--font-family);
+    letter-spacing: -1.75px;
+  }
+  .text-price--story {
+    font: 500 25px/31px var(--font-family);
+    letter-spacing: -1px;
   }
 }
 
