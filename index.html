@@ -9,16 +9,22 @@
     <script src="src/scripts/main.js" defer></script>
   </head>
   <body>
-    <!-- <svg class="hidden">
-      <symbol id="burger-menu" viewBox="0 0 24 24">
+    <svg class="visually-hidden" aria-hidden="true" focusable="false">
+      <symbol id="icon-shield" viewBox="0 0 24 24" fill="none">
         <path
-          d="M0.900024 0.900024H16.9M0.900024 5.90002H16.9M0.900024 10.9H16.9"
+          d="M12 2L21 6V12C21 18 17 21.4 12 23C7 21.4 3 18 3 12V6L12 2Z"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <path
+          d="M8 12L10.5 14.6L16 9"
+          stroke="currentColor"
           stroke-width="1.8"
           stroke-linecap="round"
-          stroke="white"
+          stroke-linejoin="round"
         />
       </symbol>
-    </svg> -->
+    </svg>
 
     <header class="site-header">
       <div class="site-header__inner">
@@ -104,7 +110,13 @@
               </div>
               <div class="hero__visual-card hero__visual-card--number">
                 <div class="hero__visual-card-icon">
-                  <img src="src/assets/icons/i-shield-muted.svg" alt="" />
+                  <svg
+                    class="hero__visual-card-icon-svg"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-shield" />
+                  </svg>
                 </div>
                 <div class="hero__visual-card-body">
                   <div class="hero__visual-card-title">Твой номер скрыт</div>
@@ -145,11 +157,13 @@
                     >
                   </p>
                   <p class="text-caption text-orange hero__listing-line">
-                    <img
+                    <svg
                       class="hero__listing-icon"
-                      src="src/assets/icons/shield-with-mark.svg"
-                      alt=""
-                    />Контакт через SUPERBAZA
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <use href="#icon-shield" />
+                    </svg>Контакт через SUPERBAZA
                   </p>
                 </div>
               </div>
@@ -158,11 +172,13 @@
 
           <ul class="hero__benefits">
             <li class="card hero__benefit">
-              <img
+              <svg
                 class="hero__benefit-icon"
-                src="src/assets/icons/i-shield.svg"
-                alt=""
-              />
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <use href="#icon-shield" />
+              </svg>
               <div class="hero__benefit-body">
                 <h2 class="text-card hero__benefit-title">Контакт защищён</h2>
                 <p class="text-body text-muted hero__benefit-text">
@@ -205,7 +221,7 @@
       <section class="section section--brand-bridge brand-bridge">
         <div class="container brand-bridge__inner">
           <div class="brand-bridge__media">
-            <img class="brand-bridge__media-icon" src="src//assets/icons/logo-superbaza-original.svg" alt="">
+            <img class="brand-bridge__media-icon" src="src/assets/icons/logo-superbaza-original.svg" alt="">
             <span class="text-caption">01 / ПУБЛИКАЦИЯ БЕЗ ЛИШНЕГО</span>
           </div>
           <h2 class="brand-bridge__heading">
@@ -221,32 +237,65 @@
       </section>
 
       <section id="advantage" class="section section--advantage advantage">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted">01 / В ЧЁМ РАЗНИЦА</span>
-          <h2 class="text-heading text-heading--xl">Нужен интерес к объекту. Не к номеру.</h2>
-          <p class="text-body">
-            Показывай недвижимость. Контакт оставь под защитой SUPERBAZA.
-          </p>
-          <img
-            class="advantage__portrait"
-            src="src/assets/placeholders/advantage-portrait.png"
-            alt=""
-          />
-          <span class="text-caption text-light-muted"
-            >ТВОЯ НЕДВИЖИМОСТЬ — ТВОИ РЕШЕНИЯ</span
-          >
+        <div class="container advantage__layout">
+          <div class="advantage__text">
+            <span class="text-kicker text-light-muted">01 / В ЧЁМ РАЗНИЦА</span>
+            <h2 class="text-heading text-heading--xl advantage__title">
+              Нужен интерес <span class="advantage__accent">к объекту.</span>
+              <span class="advantage__title-tail">Не к номеру.</span>
+            </h2>
+            <p class="text-body">
+              Показывай недвижимость. Контакт оставь под защитой SUPERBAZA.
+            </p>
+          </div>
+          <div class="advantage__media">
+            <img
+              class="advantage__media-portrait"
+              src="src/assets/placeholders/advantage-portrait.png"
+              alt=""
+            />
+            <div class="advantage__media-card">
+              <span class="advantage__media-card-icon">
+                <img src="src/assets/icons/i-lock.svg" alt="" />
+              </span>
+              <span class="advantage__media-card-body">
+                <span class="advantage__media-card-title"
+                  >Личное остаётся личным</span
+                >
+                <span class="advantage__media-card-text"
+                  >Объявление открыто, номер — под защитой</span
+                >
+              </span>
+            </div>
+            <span class="advantage__media-text text-caption text-light-muted"
+              >ТВОЯ НЕДВИЖИМОСТЬ — ТВОИ РЕШЕНИЯ</span
+            >
+          </div>
 
-          <!-- Несоответствие шрифта с макетом по причине п. 6 UI Kit -->
-          <ul class="stack">
+          <ul class="advantage__cards">
             <li class="advantage__card">
-              <div class="advantage__card-accent"></div>
+              <div class="advantage__card-accent">
+                <img
+                  class="advantage__card-icon"
+                  src="src/assets/icons/i-eye.svg"
+                  alt=""
+                />
+              </div>
               <h3 class="advantage__card-title text-card">Объект на виду</h3>
               <p class="text-body text-light-muted">
                 Покупатель изучает фотографии, характеристики и цену.
               </p>
             </li>
             <li class="advantage__card">
-              <div class="advantage__card-accent"></div>
+              <div class="advantage__card-accent">
+                <svg
+                  class="advantage__card-icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <use href="#icon-shield" />
+                </svg>
+              </div>
               <h3 class="advantage__card-title text-card text-ink">
                 Номер — не на виду
               </h3>
