@@ -155,6 +155,13 @@ body {
   box-sizing: border-box;
 }
 
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: none;
+}
+
 button,
 input,
 select {
@@ -530,9 +537,20 @@ select {
 .contact-protection__steps {
   padding-bottom: 48px;
 }
+.contact-protection__steps-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
 .contact-protection__contact-flow {
   background-color: var(--surface);
   padding-block: 48px;
+}
+.contact-flow__steps-btn {
+  display: none;
+}
+.contact-flow__stages {
+  display: none;
 }
 
 /* ---------- Секция Object-story ---------- */
@@ -1377,6 +1395,133 @@ select {
     font: var(--font-caption-mobile);
     letter-spacing: -0.21px;
     color: #68717a;
+  }
+
+  /* ---------- Contact protection ---------- */
+
+  .contact-protection__steps-text {
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+  .contact-protection__steps-text-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .contact-protection__steps-text-accent {
+    display: block;
+    color: var(--orange-on-dark);
+  }
+  .contact-protection__steps-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  .contact-protection__steps-cards {
+    gap: 0;
+  }
+  .contact-protection__steps-visual {
+    display: grid;
+    grid-template-areas: 
+      "header header" 
+      "card stage"
+      "footer footer";
+    padding: 16px;
+    background-color: #1D2C3E;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+  }
+  .contact-protection__steps-visual-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    grid-area: header;
+  }
+  .contact-protection__steps-visual-card {
+    grid-area: card;
+  }
+  .contact-protection__steps-visual-stage {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    background-color: var(--light);
+    color: var(--ink);
+    grid-area: stage;
+  }
+  .contact-protection__steps-visual-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    grid-area: footer;
+  }
+  .contact-protection__steps-visual-footer-indicators {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .contact-protection__steps-visual-footer-indicator {
+    width: 21px;
+    height: 4px;
+    background-color: #708494;
+    transition: width 200ms ease;
+  }
+  .contact-protection[data-active-step="1"] [data-progress-step="1"],
+  .contact-protection[data-active-step="2"] [data-progress-step="2"],
+  .contact-protection[data-active-step="3"] [data-progress-step="3"] {
+    background-color: var(--orange-on-dark);
+    width: 37px;
+  }
+  .contact-protection[data-active-step] .contact-protection__steps [aria-current="step"] {
+    border: 2px solid var(--orange-on-dark); 
+  }
+  .contact-protection[data-active-step] .contact-protection__contact-flow [aria-current="step"] {
+    background-color: var(--orange-on-dark);
+    border: 1px solid var(--orange-on-dark); 
+  }
+
+  .contact-flow__layout {
+    border: 1px solid rgba(255, 255, 255, 0.17);
+    border-radius: 22px;
+    overflow: hidden;
+    padding: 24px 32px;
+  }
+  .contact-flow__header {
+    flex-direction: row;
+    justify-content: space-between;
+
+    span {
+      color: var(--orange-on-dark);
+    }
+  }
+  .contact-flow__steps {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+  .contact-flow__steps > li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: transparent;
+  }
+  .contact-flow__steps-eyebrow {
+    display: none;
+  }
+  .contact-flow__steps-btn {
+    display: block;
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background-color: color-mix(in srgb, var(--white) 3.53%, transparent );
+    border: 1px solid color-mix(in srgb, var(--white) 21.53%, transparent );
+  }
+  .contact-flow__stages {
+    display: flex;
+    justify-content: space-between;
   }
 }
 

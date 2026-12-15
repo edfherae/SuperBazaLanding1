@@ -310,81 +310,136 @@
       <section
         id="contact-protection"
         class="section section--contact-protection contact-protection"
+        data-active-step="1"
       >
-        <div class="contact-protection__steps">
+        <div 
+          class="contact-protection__steps">
           <div class="container stack">
-            <span class="text-kicker text-orange">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
-            <h2 class="text-heading">Как видят объявление. И чего не видят.</h2>
-            <p class="text-body text-muted">
-              Объект виден. Личный номер — нет.
-            </p>
+            <div class="contact-protection__steps-text">
+              <span class="text-kicker text-orange">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
+              <h2 class="contact-protection__steps-text-title text-heading">
+                <span>Как видят объявление.</span>
+                <span class="contact-protection__steps-text-accent">И чего не видят.</span></h2>
+              <p class="text-body text-muted">
+                Объект виден. Личный номер — нет.
+              </p>
+            </div>
 
-            <ol class="stack">
-              <li class="card card--contact-protection">
-                <span class="text-card text-orange">01</span>
-                <h3 class="text-card">Покупатель находит объект</h3>
-                <p class="text-body text-muted">
-                  Видит фото, цену, описание и важные характеристики.
-                </p>
-              </li>
-              <li class="card card--contact-protection">
-                <span class="text-card text-orange">02</span>
-                <h3 class="text-card">Связывается через SUPERBAZA</h3>
-                <p class="text-body text-muted">
-                  Использует предусмотренную платформой связь, а не публичный
-                  номер.
-                </p>
-              </li>
-              <li class="card card--contact-protection">
-                <span class="text-card text-orange">03</span>
-                <h3 class="text-card">Ты получаешь обращение</h3>
-                <p class="text-body text-muted">
-                  Обсуждаешь сделку, сохраняя личный контакт вне карточки.
-                </p>
-              </li>
-            </ol>
-
-            <article class="property-card">
-              <img
-                class="property-card__img"
-                src="src/assets/placeholders/contact-protection-house.jpg"
-                alt=""
-              />
-              <span class="text-caption text-light-muted"
-                >МОСКВА · 72 М² ПРОДАЖА</span
-              >
-              <h3 class="text-card">Квартира с панорамными окнами</h3>
-              <p class="text-price">18 900 000 ₽</p>
-              <p class="text-caption">Личный номер не опубликован</p>
-              <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-                >Написать продавцу →</a
-              >
-            </article>
+            <div class="contact-protection__steps-content">
+              <ol class="contact-protection__steps-cards stack">
+                <li>
+                  <button 
+                    class="card card--contact-protection"
+                    data-step="1"
+                    aria-current="step">
+                  <span class="text-card text-orange">01</span>
+                  <h3 class="text-card">Покупатель находит объект</h3>
+                  <p class="text-body text-muted">
+                    Видит фото, цену, описание и важные характеристики.
+                  </p>
+                </button>
+                </li>
+                <li>
+                  <button 
+                    class="card card--contact-protection"
+                    data-step="2">
+                    <span class="text-card text-orange">02</span>
+                    <h3 class="text-card">Связывается через SUPERBAZA</h3>
+                    <p class="text-body text-muted">
+                      Использует предусмотренную платформой связь, а не публичный
+                      номер.
+                    </p>
+                  </button>
+                </li>
+                <li>
+                  <button 
+                    class="card card--contact-protection"
+                    data-step="3">
+                    <span class="text-card text-orange">03</span>
+                    <h3 class="text-card">Ты получаешь обращение</h3>
+                    <p class="text-body text-muted">
+                      Обсуждаешь сделку, сохраняя личный контакт вне карточки.
+                    </p>
+                  </button>
+                </li>
+              </ol>
+              
+              <div class="contact-protection__steps-visual">
+                <div class="contact-protection__steps-visual-header">
+                  <span>SUPERBAZA / CONTACT FLOW</span>
+                  <span class="contact-protection__steps-visual-header-step">01 — 03</span>
+                </div>
+                <article class="property-card contact-protection__steps-visual-card">
+                  <img
+                    class="property-card__img"
+                    src="src/assets/placeholders/contact-protection-house.jpg"
+                    alt=""
+                  />
+                  <span class="text-caption text-light-muted"
+                    >МОСКВА · 72 М² ПРОДАЖА</span
+                  >
+                  <h3 class="text-card">Квартира с панорамными окнами</h3>
+                  <p class="text-price">18 900 000 ₽</p>
+                  <p class="text-caption">Личный номер не опубликован</p>
+                  <a href="https://super-baza.ru/login-user" class="btn btn--cta"
+                    >Написать продавцу →</a
+                  >
+                </article>
+                <div class="contact-protection__steps-visual-stage">
+                  <span class="contact-protection__steps-visual-stage-eyebrow"></span>
+                  <span class="contact-protection__steps-visual-stage-number"></span>
+                  <span class="contact-protection__steps-visual-stage-title"></span>
+                  <span class="contact-protection__steps-visual-stage-body"></span>
+                </div>
+                <div class="contact-protection__steps-visual-footer">
+                  <span>ЗАЩИТА КОНТАКТОВ</span>
+                  <div class="contact-protection__steps-visual-footer-indicators">
+                    <button class="contact-protection__steps-visual-footer-indicator" data-progress-step="1"></button>
+                    <button class="contact-protection__steps-visual-footer-indicator" data-progress-step="2"></button>
+                    <button class="contact-protection__steps-visual-footer-indicator" data-progress-step="3"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="contact-protection__contact-flow">
           <div class="container stack">
-            <span class="text-kicker text-muted">SUPERBAZA / CONTACT FLOW</span>
-            <h3 class="text-card">СЦЕНАРИЙ В ДЕЙСТВИИ</h3>
+            <div class="contact-flow__layout stack">
+              <div class="contact-flow__header stack">
+                <span class="text-kicker text-muted">SUPERBAZA / CONTACT FLOW</span>
+                <h3 class="text-card">СЦЕНАРИЙ В ДЕЙСТВИИ</h3>
+              </div>
 
-            <ol class="stack">
-              <li class="card card--dark">
-                <div class="text-caption text-orange">01 — ОБЪЕКТ</div>
-                <h4 class="text-card">ОБЪЯВЛЕНИЕ</h4>
-                <p class="text-body text-muted">Виден объект</p>
-              </li>
-              <li class="card card--dark">
-                <div class="text-caption text-orange">02 — ПРИВАТНОСТЬ</div>
-                <h4 class="text-card">SUPERBAZA</h4>
-                <p class="text-body text-muted">Контакт под защитой</p>
-              </li>
-              <li class="card card--dark">
-                <div class="text-caption text-orange">03 — ОБРАЩЕНИЕ</div>
-                <h4 class="text-card">ОБРАЩЕНИЕ</h4>
-                <p class="text-body text-muted">В личном кабинете</p>
-              </li>
-            </ol>
+              <ol class="contact-flow__steps stack">
+                <li class="card card--dark">
+                  <div class="contact-flow__steps-eyebrow text-caption text-orange">01 — ОБЪЕКТ</div>
+                  <button class="contact-flow__steps-btn" aria-current="step" data-step="1"></button>
+                  <h4 class="text-card">ОБЪЯВЛЕНИЕ</h4>
+                  <p class="text-body text-muted">Виден объект</p>
+                </li>
+                <li class="card card--dark">
+                  <div class="contact-flow__steps-eyebrow text-caption text-orange">02 — ПРИВАТНОСТЬ</div>
+                  <button class="contact-flow__steps-btn" data-step="2"></button>
+                  <h4 class="text-card">SUPERBAZA</h4>
+                  <p class="text-body text-muted">Контакт под защитой</p>
+                </li>
+                <li class="card card--dark">
+                  <div class="contact-flow__steps-eyebrow text-caption text-orange">03 — ОБРАЩЕНИЕ</div>
+                  <button class="contact-flow__steps-btn" data-step="3"></button>
+                  <h4 class="text-card">ОБРАЩЕНИЕ</h4>
+                  <p class="text-body text-muted">В личном кабинете</p>
+                </li>
+              </ol>
+
+              <div class="contact-flow__stages">
+                <span>01 — ОБЪЕКТ</span>
+                <span>02 — ПРИВАТНОСТЬ</span>
+                <span>03 — ОБРАЩЕНИЕ</span>
+              </div>
+            </div>
+
           </div>
         </div>
       </section>
