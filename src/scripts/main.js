@@ -38,7 +38,7 @@ const stepsData = {
     header: "01 — 03",
     stage: {
       eyebrow: "01 / ОБЪЕКТ В КАТАЛОГЕ",
-      step: "1",
+      step: "01",
       title: "Видно всё важное.",
       body: "Кроме личного номера."
     }
@@ -47,7 +47,7 @@ const stepsData = {
     header: "02 — 03",
     stage: {
       eyebrow: "02 / СВЯЗЬ ЧЕРЕЗ SUPERBAZA",
-      step: "2",
+      step: "02",
       title: "Связывается через SUPERBAZA",
       body: "Использует предусмотренную платформой связь, а не публичный номер."
     }
@@ -56,7 +56,7 @@ const stepsData = {
     header: "03 — 03",
     stage: {
       eyebrow: "03 / ПОЛУЧЕНИЕ ОБРАЩЕНИЯ",
-      step: "3",
+      step: "03",
       title: "Ты получаешь обращение",
       body: "Обсуждаешь сделку, сохраняя личный контакт вне карточки."
     }
@@ -64,9 +64,9 @@ const stepsData = {
 }
 
 const contactProtection = document.querySelector(".contact-protection");
-const contactProtectionCards = document.querySelector(".contact-protection__steps-cards");
-const contactFlowSteps = document.querySelector(".contact-flow__steps");
-const contactProtectionIndicators = document.querySelector(".contact-protection__steps-visual-footer-indicators");
+const contactProtectionSteps = document.querySelector(".contact-protection__steps");
+const contactFlowSteps = document.querySelector(".contact-protection__flow-steps");
+const contactProtectionIndicators = document.querySelector(".contact-protection__stage-foot-indicators");
 
 const setActiveStep = (step) => {
   const data = stepsData[step];
@@ -74,11 +74,11 @@ const setActiveStep = (step) => {
   
   contactProtection.dataset.activeStep = step;
 
-  const contactProtectionHeaderStep = document.querySelector(".contact-protection__steps-visual-header-step");
-  const stageEyebrow = document.querySelector(".contact-protection__steps-visual-stage-eyebrow");
-  const stageStep = document.querySelector(".contact-protection__steps-visual-stage-number");
-  const stageTitle = document.querySelector(".contact-protection__steps-visual-stage-title");
-  const stageBody = document.querySelector(".contact-protection__steps-visual-stage-body");
+  const contactProtectionHeaderStep = document.querySelector(".contact-protection__stage-head-step");
+  const stageEyebrow = document.querySelector(".contact-protection__scene-eyebrow");
+  const stageStep = document.querySelector(".contact-protection__scene-number");
+  const stageTitle = document.querySelector(".contact-protection__scene-title");
+  const stageBody = document.querySelector(".contact-protection__scene-body");
 
   contactProtectionHeaderStep.textContent = data.header;
   stageEyebrow.textContent = data.stage.eyebrow;
@@ -94,11 +94,11 @@ const setActiveStep = (step) => {
   });
 }
 
-contactProtectionCards.addEventListener("click", (event) => {
+contactProtectionSteps.addEventListener("click", (event) => {
   const target = event.target;
   if(!(target instanceof Element)) return;
   const button = target.closest("button[data-step]");
-  if(!(button instanceof HTMLButtonElement) || !contactProtectionCards.contains(button)) return;
+  if(!(button instanceof HTMLButtonElement) || !contactProtectionSteps.contains(button)) return;
   setActiveStep(button.dataset.step);
 });
 contactFlowSteps.addEventListener("click", (event) => {
