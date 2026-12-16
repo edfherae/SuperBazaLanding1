@@ -667,8 +667,10 @@
             подробный ролик
           </p>
 
-          <ol class="reels-gallery">
-            <li>
+          <ol class="reels-gallery" data-active-index="0">
+            <button class="reels-gallery__btn reels-gallery__btn--prev" data-gallery-prev>←</button>
+            <button class="reels-gallery__btn reels-gallery__btn--next" data-gallery-next>➝</button>
+            <li class="reels-gallery__item" data-index="0" data-position="active">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">01 / ПУБЛИКАЦИЯ</span>
@@ -699,7 +701,7 @@
                 </div>
               </article>
             </li>
-            <li>
+            <li class="reels-gallery__item" data-index="1" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">02 / ПРИВАТНОСТЬ</span>
@@ -730,7 +732,7 @@
                 </div>
               </article>
             </li>
-            <li>
+            <li class="reels-gallery__item" data-index="2" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">03 / ВЕСЬ ПУТЬ</span>

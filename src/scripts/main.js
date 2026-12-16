@@ -142,3 +142,33 @@ objectStorySteps.addEventListener("click", (event) => {
   if(!(button instanceof HTMLButtonElement) || !objectStorySteps.contains(button)) return;
   setObjectStoryStep(button.dataset.step);
 })
+
+//---------- Reels ----------//
+
+const gallery = document.querySelector(".reels-gallery");
+const reels = gallery.querySelectorAll(".reels-gallery__item");
+
+const setGalleryIndex = (index) => {
+  if(!gallery || !(gallery instanceof HTMLOListElement)) return;
+  const reelsQuantity = reels.length - 1;
+  if(index > reelsQuantity) index = reelsQuantity;
+  else if(index < 0) index = 0;
+  gallery.dataset.activeIndex = index;
+  
+  if(reels.length === 0) return;
+  reels.forEach(reel => {
+    if(!(reel instanceof HTMLElement)) throw new Error("reel is not an HTMLElement");
+    if(reel.dataset.index < index)reel.dataset.position = "left";
+    else if(reel.dataset.index > index)reel.dataset.position = "right";
+    else reel.dataset.position = "active";
+  });
+}
+
+gallery.addEventListener("click", (e) => {
+  const target =  e.target;
+  const activeIndex = Number(gallery.dataset.activeIndex);
+  if(!(target instanceof HTMLButtonElement)) return;
+  if(target.hasAttribute("data-gallery-prev")) setGalleryIndex(activeIndex - 1);
+  else if(target.hasAttribute("data-gallery-next")) setGalleryIndex(activeIndex + 1);
+  else throw new Error("The button does not have data-gallery attributes");
+})
