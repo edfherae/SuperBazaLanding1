@@ -116,3 +116,29 @@ contactProtectionIndicators.addEventListener("click", (event) => {
 })
 
 setActiveStep(contactProtection.dataset.activeStep);
+
+//---------- Object story ----------//
+
+const objectStorySteps = document.querySelector(".object-story__steps");
+
+const setObjectStoryStep = (step) => {
+  if(!step) return;
+
+  const objectStoryIndex = document.querySelector(".object-story__counter-index");
+  objectStoryIndex.textContent = step;
+
+  objectStorySteps.querySelectorAll("[data-step]").forEach(button => {
+    if(button.dataset.step === step)
+      button.setAttribute("aria-current", "step");
+    else 
+      button.removeAttribute("aria-current");
+  });
+}
+
+objectStorySteps.addEventListener("click", (event) => {
+  const target = event.target;
+  if(!(target instanceof Element)) return;
+  const button = target.closest("button[data-step]");
+  if(!(button instanceof HTMLButtonElement) || !objectStorySteps.contains(button)) return;
+  setObjectStoryStep(button.dataset.step);
+})

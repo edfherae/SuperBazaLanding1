@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SUPERBAZA</title>
+    <link rel="icon" href="src/assets/icons/logo-superbaza-original.svg">
 
     <link rel="stylesheet" href="src/css/styles.css" />
     <script src="src/scripts/main.js" defer></script>
@@ -500,34 +501,152 @@
       </section>
 
       <section class="section section--object-story object-story">
-        <div class="container stack">
-          <span class="text-kicker text-orange">SUPERBAZA / OBJECT STORY</span>
-          <span class="text-caption text-muted">01 / КИНОКАДР</span>
-          <h2 class="text-heading text-heading--xl">Из видео — в карточку.</h2>
-          <p class="text-body text-muted">
-            Недвижимость становится объявлением. Личный номер остаётся скрыт.
-          </p>
-          <div class="card">
-            <span class="text-caption">01 Видео 02 Объявление 03 Запрос</span>
+        <div class="container object-story__inner">
+          <div class="object-story__topbar">
+            <span class="object-story__topbar-brand">
+              <span class="object-story__topbar-mark" aria-hidden="true"></span>
+              SUPERBAZA / FROM FILM TO PRODUCT UI
+            </span>
+            <span class="object-story__topbar-flow"
+              >ВИДЕО → ОБЪЯВЛЕНИЕ → ЗАПРОС</span
+            >
           </div>
-          <img
-            class="object-story__img"
-            src="src/assets/placeholders/reels.jpg"
-            alt=""
-          />
-          <button class="btn btn--secondary">▶ Смотреть · 00:07</button>
-          <span class="text-caption text-muted"
-            >ОБЪЯВЛЕНИЕ / КОНТАКТ ЗАЩИЩЁН</span
-          >
-          <span class="text-caption text-orange">01 / ОТ ВИДЕО К ДЕЙСТВИЮ</span>
-          <p class="text-body">Смотри, как выглядит путь покупателя</p>
-          <div class="card card--object-story">
-            <span class="text-caption text-orange">ОБЪЕКТ / НА ВИДУ</span>
-            <p class="text-card">
-              Привлекайте внимание к недвижимости. Не к личному номеру.
+
+          <div class="object-story__layout">
+            <div class="object-story__content">
+              <span class="text-kicker text-orange object-story__kicker"
+                >SUPERBAZA / OBJECT STORY</span
+              >
+              <span class="text-caption text-muted object-story__chapter"
+                >01 / КИНОКАДР</span
+              >
+              <h2 class="text-heading text-white object-story__title">
+                Из видео —
+                <span class="object-story__title-accent">в карточку.</span>
+              </h2>
+              <p class="text-body text-muted object-story__lead">
+                Недвижимость становится объявлением. Личный номер остаётся
+                скрыт.
+              </p>
+
+              <div class="object-story__progress">
+                <div class="object-story__counter">
+                  <span class="object-story__counter-index">01</span>
+                  <span class="object-story__counter-total">/ 03</span>
+                </div>
+                <ol class="card object-story__steps">
+                  <li class="object-story__step">
+                    <button
+                      type="button"
+                      class="object-story__step-btn"
+                      data-step="01"
+                      aria-current="step"
+                    >
+                      01 Видео
+                    </button>
+                  </li>
+                  <li class="object-story__step">
+                    <button
+                      type="button"
+                      class="object-story__step-btn"
+                      data-step="02"
+                    >
+                      02 Объявление
+                    </button>
+                  </li>
+                  <li class="object-story__step">
+                    <button
+                      type="button"
+                      class="object-story__step-btn"
+                      data-step="03"
+                    >
+                      03 Запрос
+                    </button>
+                  </li>
+                </ol>
+                <p class="object-story__hint">ЛИСТАЙ / ИЛИ ВЫБЕРИ ЭТАП</p>
+              </div>
+            </div>
+
+            <div class="object-story__visual">
+              <div class="object-story__panel">
+                <div class="object-story__panel-head">
+                  <span class="object-story__panel-title"
+                    >SUPERBAZA / OBJECT STORY</span
+                  >
+                  <span class="object-story__panel-meta">FILM / 00:07</span>
+                </div>
+                <div class="object-story__screen">
+                  <video
+                    class="object-story__video"
+                    poster="src/assets/placeholders/reels.jpg"
+                    muted
+                    playsinline
+                    preload="metadata"
+                    aria-hidden="true"
+                  ></video>
+                  <span class="object-story__badge"
+                    >SUPERBAZA / VIDEO STORY</span
+                  >
+                  <button
+                    type="button"
+                    class="btn btn--secondary object-story__watch"
+                  >
+                    <span class="object-story__watch-label"
+                      ><span
+                        class="object-story__watch-play"
+                        aria-hidden="true"
+                        >▶</span
+                      >
+                      Смотреть<span class="object-story__watch-duration"
+                        > · 00:07</span
+                      ></span
+                    >
+                  </button>
+                </div>
+                <div class="object-story__panel-foot">
+                  <span class="object-story__panel-caption"
+                    >ОБЪЯВЛЕНИЕ / КОНТАКТ ЗАЩИЩЁН</span
+                  >
+                  <span class="object-story__panel-percent">0%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="object-story__journey">
+            <span
+              class="text-caption text-orange object-story__journey-label"
+              >01 / ОТ ВИДЕО К ДЕЙСТВИЮ</span
+            >
+            <p class="text-body text-white object-story__journey-text">
+              Смотри, как выглядит путь покупателя
+              <span class="object-story__journey-arrow" aria-hidden="true"
+                >↓</span
+              >
             </p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-              >Разместить объявление →</a
+          </div>
+
+          <div class="card card--object-story object-story__cta">
+            <div class="object-story__cta-body">
+              <span class="text-orange object-story__cta-kicker"
+                >ОБЪЕКТ / НА ВИДУ</span
+              >
+              <p class="text-card object-story__cta-title">
+                <span class="object-story__cta-line"
+                  >Привлекайте внимание к недвижимости.</span
+                >
+                <span class="object-story__cta-line object-story__cta-accent"
+                  >Не к личному номеру.</span
+                >
+              </p>
+            </div>
+            <a
+              href="https://super-baza.ru/login-user"
+              class="btn btn--cta object-story__cta-btn"
+              >Разместить объявление<span class="object-story__cta-btn-arrow">
+                →</span
+              ></a
             >
           </div>
         </div>
