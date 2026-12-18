@@ -143,32 +143,57 @@ objectStorySteps.addEventListener("click", (event) => {
   setObjectStoryStep(button.dataset.step);
 })
 
-//---------- Reels ----------//
+// //---------- Reels ----------//
 
-const gallery = document.querySelector(".reels-gallery");
-const reels = gallery.querySelectorAll(".reels-gallery__item");
+const reelsGallery = document.querySelector(".reels-gallery");
+const reels = document.querySelectorAll(".reels-gallery__item");
 
-const setGalleryIndex = (index) => {
-  if(!gallery || !(gallery instanceof HTMLOListElement)) return;
-  const reelsQuantity = reels.length - 1;
-  if(index > reelsQuantity) index = reelsQuantity;
-  else if(index < 0) index = 0;
-  gallery.dataset.activeIndex = index;
-  
-  if(reels.length === 0) return;
-  reels.forEach(reel => {
-    if(!(reel instanceof HTMLElement)) throw new Error("reel is not an HTMLElement");
-    if(reel.dataset.index < index)reel.dataset.position = "left";
-    else if(reel.dataset.index > index)reel.dataset.position = "right";
-    else reel.dataset.position = "active";
+const syncActiveReel = () => {
+  let active = 0, min = Infinity;
+  let center = reelsGallery.scrollLeft + reelsGallery.clientWidth / 2
+
+  reels.forEach((reel, i) => {
+    if(!(reel instanceof HTMLElement)) throw new Error("reel is not a html element");
+    const d = Math.abs(reel.offsetLeft + reel.clientWidth / 2 - center);
+    if(d < min) {
+      min = d;
+      active = i;
+    }
   });
-}
+  reels.forEach((reel, i) => {
+    if(!(reel instanceof HTMLElement)) throw new Error("reel is not a html element");
+    reel.dataset.position = i === active ? "active" : i < active ? "left" : "right";
+    reel.toggleAttribute("inert", i !== active);
+  });
+};
 
-gallery.addEventListener("click", (e) => {
-  const target =  e.target;
-  const activeIndex = Number(gallery.dataset.activeIndex);
-  if(!(target instanceof HTMLButtonElement)) return;
-  if(target.hasAttribute("data-gallery-prev")) setGalleryIndex(activeIndex - 1);
-  else if(target.hasAttribute("data-gallery-next")) setGalleryIndex(activeIndex + 1);
-  else throw new Error("The button does not have data-gallery attributes");
-})
+reelsGallery.addEventListener("scroll", syncActiveReel, { passive: true });
+syncActiveReel();
+
+// const gallery = document.querySelector(".reels-gallery");
+// const reels = gallery.querySelectorAll(".reels-gallery__item");
+
+// const setGalleryIndex = (index) => {
+//   if(!gallery || !(gallery instanceof HTMLOListElement)) return;
+//   const reelsQuantity = reels.length - 1;
+//   if(index > reelsQuantity) index = reelsQuantity;
+//   else if(index < 0) index = 0;
+//   gallery.dataset.activeIndex = index;
+  
+//   if(reels.length === 0) return;
+//   reels.forEach(reel => {
+//     if(!(reel instanceof HTMLElement)) throw new Error("reel is not an HTMLElement");
+//     if(reel.dataset.index < index)reel.dataset.position = "left";
+//     else if(reel.dataset.index > index)reel.dataset.position = "right";
+//     else reel.dataset.position = "active";
+//   });
+// }
+
+// gallery.addEventListener("click", (e) => {
+//   const target =  e.target;
+//   const activeIndex = Number(gallery.dataset.activeIndex);
+//   if(!(target instanceof HTMLButtonElement)) return;
+//   if(target.hasAttribute("data-gallery-prev")) setGalleryIndex(activeIndex - 1);
+//   else if(target.hasAttribute("data-gallery-next")) setGalleryIndex(activeIndex + 1);
+//   else throw new Error("The button does not have data-gallery attributes");
+// })
