@@ -653,22 +653,45 @@
       </section>
 
       <section id="reels" class="section section--reels reels">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted"
-            >03 / КАК ЭТО РАБОТАЕТ</span
-          >
-          <h2 class="text-heading">Показать. Не объяснять.</h2>
-          <p class="text-body">
-            Публикация, защита номера и путь обращения. Коротко — в трёх
-            роликах.
-          </p>
-          <p class="text-kicker text-light-muted">
-            Сначала посмотрите переход из видео в карточку — затем выберите
-            подробный ролик
-          </p>
+        <div class="reels__topbar">
+          <div class="container reels__topbar-inner">
+            <span class="reels__topbar-item">
+              <span class="reels__topbar-dot" aria-hidden="true"></span>
+              SUPERBAZA / КАК ЭТО РАБОТАЕТ
+            </span>
+            <span class="reels__topbar-item">
+              3 ВИДЕО / 1 ПРОСТОЙ ПУТЬ
+            </span>
+          </div>
+        </div>
 
-          <ol class="reels-gallery" data-active-index="0">
-            <li class="reels-gallery__item" data-index="0" data-position="active">
+        <div class="container stack reels__inner">
+          <div class="reels__layout stack">
+            <div class="reels__intro stack">
+              <span class="text-kicker text-light-muted reels__kicker"
+                >03 / КАК ЭТО РАБОТАЕТ</span
+              >
+              <h2 class="text-heading reels__title">
+                Показать. <span class="reels__accent">Не объяснять.</span>
+              </h2>
+              <p class="text-body reels__lead">
+                Публикация, защита номера и путь обращения. Коротко — в трёх
+                роликах.
+              </p>
+              <p class="reels__markers" aria-hidden="true">
+                <span class="reels__markers-num">01</span>
+                <span class="reels__markers-num">02</span>
+                <span class="reels__markers-num">03</span>
+                <span class="reels__markers-name">SUPERBAZA</span>
+              </p>
+              <p class="text-kicker text-light-muted reels__hint">
+                Сначала посмотрите переход из видео в карточку — затем выберите
+                подробный ролик
+              </p>
+            </div>
+
+            <ol class="reels-gallery">
+            <li class="reels-gallery__item" data-position="active">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">01 / ПУБЛИКАЦИЯ</span>
@@ -699,7 +722,7 @@
                 </div>
               </article>
             </li>
-            <li class="reels-gallery__item" data-index="1" data-position="right">
+            <li class="reels-gallery__item" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">02 / ПРИВАТНОСТЬ</span>
@@ -730,7 +753,7 @@
                 </div>
               </article>
             </li>
-            <li class="reels-gallery__item" data-index="2" data-position="right">
+            <li class="reels-gallery__item" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">03 / ВЕСЬ ПУТЬ</span>
@@ -765,27 +788,77 @@
               </article>
             </li>
           </ol>
+          </div>
 
-          <div class="stack stack--compact reels__chapters">
-            <div class="text-caption text-orange">SUPERBAZA / ВИДЕОИСТОРИЯ</div>
-            <h3 class="text-card">Смотрим видео. Видим процесс.</h3>
-            <div class="text-caption text-muted">НА ПАУЗЕ 00:00 / 00:18</div>
-            <ol class="stack stack--compact">
-              <li class="card">
-                <h4 class="text-card">01 ОБЪЕКТ</h4>
-                <p class="text-caption text-muted">Смотреть этап</p>
-              </li>
-              <li class="card">
-                <h4 class="text-card">02 ЗАЩИТА</h4>
-                <p class="text-caption text-muted">Смотреть этап</p>
-              </li>
-              <li class="card">
-                <h4 class="text-card">03 ЗАПРОС</h4>
-                <p class="text-caption text-muted">Смотреть этап</p>
-              </li>
-            </ol>
-            <p class="text-body">Ваш объект — в центре внимания.</p>
-            <a href="#reels" class="btn btn--secondary">Смотреть ролик ↗</a>
+          <div class="reels__panel">
+            <div class="reels__panel-head">
+              <span class="reels__panel-eyebrow"
+                >ИЗУЧИТЕ ВОЗМОЖНОСТИ SUPERBAZA</span
+              >
+              <a
+                class="reels__panel-link"
+                href="https://super-baza.ru/login-user"
+                >Перейти к размещению</a
+              >
+            </div>
+
+            <div class="stack stack--compact reels__chapters">
+              <div class="reels__console-head">
+                <div class="reels__console-eyebrow">
+                  <span class="reels__console-dot" aria-hidden="true"></span>
+                  <span class="text-caption text-orange"
+                    >SUPERBAZA / ВИДЕОИСТОРИЯ</span
+                  >
+                </div>
+                <div class="text-caption text-muted reels__status">
+                  <span class="reels__status-label">НА ПАУЗЕ</span>
+                  <span class="reels__status-time">00:00 / 00:18</span>
+                </div>
+              </div>
+              <h3 class="text-card reels__console-title">
+                Смотрим видео.
+                <span class="reels__console-accent">Видим процесс.</span>
+              </h3>
+              <ol class="reels__nodes stack stack--compact">
+                <li class="card reels__node reels__node--active">
+                  <span class="reels__node-number">01</span>
+                  <div class="reels__node-text">
+                    <h4 class="text-card reels__node-title">ОБЪЕКТ</h4>
+                    <p class="text-caption text-muted reels__node-small">
+                      Смотреть этап
+                    </p>
+                  </div>
+                </li>
+                <li class="card reels__node">
+                  <span class="reels__node-number">02</span>
+                  <div class="reels__node-text">
+                    <h4 class="text-card reels__node-title">ЗАЩИТА</h4>
+                    <p class="text-caption text-muted reels__node-small">
+                      Смотреть этап
+                    </p>
+                  </div>
+                </li>
+                <li class="card reels__node">
+                  <span class="reels__node-number">03</span>
+                  <div class="reels__node-text">
+                    <h4 class="text-card reels__node-title">ЗАПРОС</h4>
+                    <p class="text-caption text-muted reels__node-small">
+                      Смотреть этап
+                    </p>
+                  </div>
+                </li>
+              </ol>
+              <div class="reels__track" aria-hidden="true"></div>
+              <div class="reels__console-foot">
+                <span class="reels__indicator">01 / 03</span>
+                <p class="text-body reels__message">
+                  Ваш объект — в центре внимания.
+                </p>
+                <a href="#reels" class="btn btn--secondary reels__watch"
+                  >Смотреть ролик ↗</a
+                >
+              </div>
+            </div>
           </div>
         </div>
       </section>
