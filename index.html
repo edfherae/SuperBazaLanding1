@@ -37,6 +37,29 @@
           stroke-width="1.8"
         />
       </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M5 12H19M13 6L19 12L13 18"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="icon-edit" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M4 20H8L19 9L15 5L4 16V20Z"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M13.5 6.5L17.5 10.5"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
     </svg>
 
     <header class="site-header">
@@ -1031,86 +1054,135 @@
       </section>
 
       <section id="category" class="section section--category category">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted"
-            >04 / ДЛЯ ЛЮБОЙ НЕДВИЖИМОСТИ</span
-          >
-          <h2 class="text-heading">У каждого объекта есть свой покупатель.</h2>
-          <p class="text-body">Выбери категорию. Всё остальное — по шагам.</p>
-          <div class="category-row">
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-apartment.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Квартиры</span
+        <div class="container category__inner">
+          <div class="category__head">
+            <span class="category__eyebrow">04 / ДЛЯ ЛЮБОЙ НЕДВИЖИМОСТИ</span>
+            <h2 class="category__title">
+              У каждого объекта есть свой покупатель.
+            </h2>
+            <p class="category__lead">
+              Выбери категорию. Всё остальное — по шагам.
+            </p>
+          </div>
+          <div class="category__grid">
+            <a
+              class="category__tile category__tile--apartment"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-apartment.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Квартиры</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
                   >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Новостройки и вторичное жильё
-                </figcaption>
-              </figure>
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption"
+                >Новостройки и вторичное жильё</span
+              >
             </a>
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-house.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Дома</span
+            <a
+              class="category__tile category__tile--house"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-house.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Дома</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
                   >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Дома и коттеджи
-                </figcaption>
-              </figure>
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption">Дома и коттеджи</span>
+            </a>
+            <a
+              class="category__tile category__tile--plot"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-sector.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Участки</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption"
+                >Земля для твоих планов</span
+              >
+            </a>
+            <a
+              class="category__tile category__tile--commerce"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-commerce.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Коммерция</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption"
+                >Помещения для бизнеса</span
+              >
             </a>
           </div>
-          <div class="category-row">
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-sector.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Участки</span
-                  >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Земля для твоих планов
-                </figcaption>
-              </figure>
-            </a>
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-commerce.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Коммерция</span
-                  >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Помещения для бизнеса
-                </figcaption>
-              </figure>
-            </a>
-          </div>
-          <p class="text-caption text-light-muted">
-            Выбор категории открывает первый шаг размещения.
+          <p class="category__note">
+            <svg
+              class="category__note-icon"
+              width="18"
+              height="18"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <use href="#icon-edit" />
+            </svg>
+            <span>Выбор категории ведёт на страницу входа.</span>
           </p>
         </div>
       </section>
