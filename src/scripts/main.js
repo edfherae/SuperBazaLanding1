@@ -189,3 +189,35 @@ if (reelsGallery) {
 }
 reelsFixed.addEventListener("change", syncActiveReel);
 syncActiveReel();
+
+//---------- Interactive story ----------//
+
+const interactiveStorySteps = document.querySelector(".interactive-story__steps");
+
+const setInteractiveStoryStep = (step) => {
+  if (!step || !interactiveStorySteps) return;
+
+  const interactiveStoryIndex = document.querySelector(
+    ".interactive-story__counter-index",
+  );
+  if (interactiveStoryIndex) interactiveStoryIndex.textContent = step;
+
+  interactiveStorySteps.querySelectorAll("button[data-step]").forEach((button) => {
+    if (button.dataset.step === step) button.setAttribute("aria-current", "step");
+    else button.removeAttribute("aria-current");
+  });
+};
+
+if (interactiveStorySteps) {
+  interactiveStorySteps.addEventListener("click", (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const button = target.closest("button[data-step]");
+    if (
+      !(button instanceof HTMLButtonElement) ||
+      !interactiveStorySteps.contains(button)
+    )
+      return;
+    setInteractiveStoryStep(button.dataset.step);
+  });
+}

@@ -864,52 +864,166 @@
       </section>
 
       <section class="section section--interactive-story interactive-story">
-        <div class="container stack">
-          <span class="text-caption text-orange"
-            >SUPERBAZA / ИНТЕРАКТИВНАЯ ИСТОРИЯ</span
-          >
-          <h2 class="text-heading text-heading--xxl">Один объект. Три момента.</h2>
-          <p class="text-body text-muted">
-            Видеосценарий — в деталях. Прокручивай или выбери этап.
-          </p>
-          <span class="text-caption text-muted"
-            >ОТ ОБЪЯВЛЕНИЯ ДО ОБРАЩЕНИЯ</span
-          >
-          <span class="text-kicker text-orange">ШАГ 01 / ОБЪЯВЛЕНИЕ</span>
-          <h3 class="text-heading text-heading--story">В центре внимания недвижимость.</h3>
-          <p class="text-body text-muted">
-            Фотографии, цена и характеристики помогают покупателю узнать объект.
-            Номер остаётся скрытым.
-          </p>
-          <div class="card">
-            <span class="text-caption">01 Объект 02 Запрос 03 Кабинет</span>
-          </div>
-          <article class="property-card">
-            <img
-              class="property-card__img"
-              src="src/assets/placeholders/contact-protection-house.jpg"
-              alt=""
-            />
-            <span class="text-caption text-light-muted">МОСКВА · КВАРТИРА</span>
-            <div class="property-card__card">
-              <h4 class="text-body text-white">
-                Квартира с панорамными окнами
-              </h4>
-              <p class="text-price text-price--story text-orange">18 900 000 ₽</p>
-            </div>
-            <p class="text-caption text-ink">72 м² 2 комнаты 15 этаж</p>
-            <p class="text-caption text-ink">Личный номер не опубликован</p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-              >Написать продавцу ↗</a
+        <div class="container interactive-story__inner">
+          <header class="interactive-story__head">
+            <span
+              class="text-caption text-orange interactive-story__eyebrow"
+              >SUPERBAZA / ИНТЕРАКТИВНАЯ ИСТОРИЯ</span
             >
-          </article>
-          <span class="text-card">Карточка открыта</span>
-          <span class="text-body text-muted"
-            >Контактные данные — под защитой</span
-          >
-          <div class="card">
-            <p class="text-card">Покажи объект. Сохрани личный контакт.</p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
+            <h2 class="text-heading text-white interactive-story__title">
+              Один объект.
+              <span class="interactive-story__title-accent">Три момента.</span>
+            </h2>
+            <p class="text-body text-muted interactive-story__lead">
+              Видеосценарий — в деталях. Прокручивай или выбери этап.
+            </p>
+          </header>
+
+          <div class="interactive-story__layout">
+            <div class="interactive-story__story">
+              <span class="interactive-story__topline"
+                >ОТ ОБЪЯВЛЕНИЯ ДО ОБРАЩЕНИЯ</span
+              >
+              <div class="interactive-story__counter">
+                <span class="interactive-story__counter-index">01</span>
+                <span class="interactive-story__counter-total">/ 03</span>
+              </div>
+              <span class="interactive-story__label"
+                >ШАГ 01 / ОБЪЯВЛЕНИЕ</span
+              >
+              <h3 class="interactive-story__story-title">
+                В центре внимания недвижимость.
+              </h3>
+              <p class="interactive-story__desc">
+                Фотографии, цена и характеристики помогают покупателю узнать
+                объект. Номер остаётся скрытым.
+              </p>
+              <ol class="interactive-story__steps">
+                <li class="interactive-story__step">
+                  <button
+                    type="button"
+                    class="interactive-story__step-btn"
+                    data-step="01"
+                    aria-current="step"
+                  >
+                    <span class="interactive-story__step-num">01</span>
+                    Объект
+                  </button>
+                </li>
+                <li class="interactive-story__step">
+                  <button
+                    type="button"
+                    class="interactive-story__step-btn"
+                    data-step="02"
+                  >
+                    <span class="interactive-story__step-num">02</span>
+                    Запрос
+                  </button>
+                </li>
+                <li class="interactive-story__step">
+                  <button
+                    type="button"
+                    class="interactive-story__step-btn"
+                    data-step="03"
+                  >
+                    <span class="interactive-story__step-num">03</span>
+                    Кабинет
+                  </button>
+                </li>
+              </ol>
+              <span class="interactive-story__smallprint"
+                >ПРОКРУЧИВАЙ ВНИЗ / ИЛИ ВЫБЕРИ ЭТАП</span
+              >
+            </div>
+
+            <div class="interactive-story__visual">
+              <div class="sb-story__halo" aria-hidden="true"></div>
+              <div class="sb-story">
+                <span class="sb-story__topline"
+                  >SUPERBAZA / PRODUCT STORY</span
+                >
+                <div class="sb-story__phone">
+                  <div class="sb-story__statusbar" aria-hidden="true">
+                    <span class="sb-story__status-dots">
+                      <span class="sb-story__status-dot"></span>
+                      <span class="sb-story__status-dot"></span>
+                      <span class="sb-story__status-dot"></span>
+                    </span>
+                    <span class="sb-story__status-value">100%</span>
+                  </div>
+                  <div class="sb-story__media">
+                    <img
+                      class="sb-story__img"
+                      src="src/assets/placeholders/publish-apartment.jpg"
+                      alt="Квартира с панорамными окнами"
+                    />
+                    <span class="sb-story__badge">01 / 08</span>
+                  </div>
+                  <div class="sb-story__body">
+                    <span class="sb-story__overline"
+                      >МОСКВА · КВАРТИРА</span
+                    >
+                    <div class="sb-story__summary">
+                      <h4 class="sb-story__title">
+                        Квартира с панорамными окнами
+                      </h4>
+                      <p class="sb-story__price">18 900 000 ₽</p>
+                    </div>
+                    <ul class="sb-story__stats">
+                      <li>72 м²</li>
+                      <li>2 комнаты</li>
+                      <li>15 этаж</li>
+                    </ul>
+                    <p class="sb-story__protect">
+                      <svg
+                        class="sb-story__protect-icon"
+                        width="14"
+                        height="14"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <use href="#icon-lock" />
+                      </svg>
+                      Личный номер не опубликован
+                    </p>
+                    <a
+                      href="https://super-baza.ru/login-user"
+                      class="btn btn--cta sb-story__button"
+                      >Написать продавцу ↗</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sb-story__corner">
+                <span class="sb-story__corner-mark">
+                  <svg
+                    class="sb-story__corner-icon"
+                    width="20"
+                    height="20"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-shield" />
+                  </svg>
+                </span>
+                <span class="sb-story__corner-title">Карточка открыта</span>
+                <span class="sb-story__corner-text"
+                  >Контактные данные — под защитой</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="interactive-story__final">
+            <p class="interactive-story__final-title">
+              Покажи объект.
+              <span class="interactive-story__final-accent"
+                >Сохрани личный контакт.</span
+              >
+            </p>
+            <a
+              href="https://super-baza.ru/login-user"
+              class="btn btn--cta interactive-story__final-btn"
               >Разместить объявление →</a
             >
           </div>
