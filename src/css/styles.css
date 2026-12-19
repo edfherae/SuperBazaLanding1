@@ -3416,7 +3416,7 @@ select {
   .sb-story__price {
     font: var(--fw-medium) 25px/31px var(--font-family);
     letter-spacing: -1px;
-    color: var(--orange-on-light);
+    color: var(--ink);
   }
   .sb-story__stats {
     gap: 16px;
