@@ -1190,41 +1190,112 @@
         id="listing-preview"
         class="section section--listing-preview listing-preview"
       >
-        <div class="container stack">
-          <span class="text-kicker text-orange"
-            >05 / ОТ ФОТОГРАФИИ — К ИНТЕРЕСУ</span
-          >
-          <span class="text-caption text-muted">КАК ВИДИТ ПОКУПАТЕЛЬ</span>
-          <h2 class="text-heading text-heading--xl">Сначала влюбляются в объект.</h2>
-          <p class="text-body text-muted">
-            Хорошие фотографии, ясная цена и честное описание помогают человеку
-            представить свою жизнь в новом месте. А твой личный контакт остаётся
-            вне публичной карточки.
-          </p>
-          <img
-            class="listing-preview__img"
-            src="src/assets/placeholders/card-example-image.jpg"
-            alt=""
-          />
-          <p class="text-caption text-muted">
-            Пространство, которое хочется увидеть. Важные детали — с первого
-            взгляда
-          </p>
-          <article class="listing-preview__card">
-            <span class="text-caption text-orange">КАРТОЧКА ОБЪЕКТА</span>
-            <span class="text-caption">♢ Контакт защищён</span>
-            <h3 class="text-body">Квартира · Москва · 72 м²</h3>
-            <p class="text-price text-price--xl">18 900 000 ₽</p>
-            <p class="text-body text-muted">
-              Панорамные окна · светлая гостиная
-            </p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-              >Разместить похожий объект →</a
-            >
-          </article>
-          <span class="text-caption text-muted"
-            >01 Интерьер 02 Архитектура 03 Загородный дом</span
-          >
+        <div class="container">
+          <div class="listing-preview__inner">
+            <div class="listing-preview__top">
+              <span class="text-kicker text-orange listing-preview__eyebrow"
+                >05 / ОТ ФОТОГРАФИИ — К ИНТЕРЕСУ</span
+              >
+              <span class="listing-preview__label"
+                >ПРИМЕР КАРТОЧКИ ОБЪЕКТА</span
+              >
+            </div>
+            <div class="listing-preview__body">
+              <div class="listing-preview__copy">
+                <span class="listing-preview__sup">КАК ВИДИТ ПОКУПАТЕЛЬ</span>
+                <h2 class="listing-preview__title">
+                  Сначала влюбляются в
+                  <span class="listing-preview__title-accent">объект.</span>
+                </h2>
+                <p class="listing-preview__lead">
+                  Хорошие фотографии, ясная цена и честное описание помогают
+                  человеку представить свою жизнь в новом месте. А твой личный
+                  контакт остаётся вне публичной карточки.
+                </p>
+              </div>
+              <figure class="listing-preview__media">
+                <img
+                  class="listing-preview__img listing-preview__img--next"
+                  src="src/assets/placeholders/card-example-image.jpg"
+                  alt=""
+                />
+                <img
+                  class="listing-preview__img listing-preview__img--current"
+                  src="src/assets/placeholders/card-example-image.jpg"
+                  alt=""
+                />
+              </figure>
+              <div class="listing-preview__hints">
+                <span class="listing-preview__hint"
+                  >Пространство, которое хочется увидеть</span
+                >
+                <span class="listing-preview__hint"
+                  >Важные детали — с первого взгляда</span
+                >
+              </div>
+              <article class="listing-preview__card">
+                <div class="listing-preview__card-top">
+                  <span class="listing-preview__card-eyebrow"
+                    >КАРТОЧКА ОБЪЕКТА</span
+                  >
+                  <span class="listing-preview__card-shield"
+                    >♢ Контакт защищён</span
+                  >
+                </div>
+                <p class="listing-preview__card-meta">
+                  Квартира · Москва · 72 м²
+                </p>
+                <p class="listing-preview__card-price">18 900 000 ₽</p>
+                <div class="listing-preview__card-bottom">
+                  <p class="listing-preview__card-desc">
+                    Панорамные окна · светлая гостиная
+                  </p>
+                  <a
+                    href="https://super-baza.ru/login-user"
+                    class="btn btn--cta listing-preview__card-cta"
+                  >
+                    <span>Разместить похожий объект</span>
+                    <svg
+                      class="listing-preview__card-arrow"
+                      width="15"
+                      height="15"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <use href="#icon-arrow" />
+                    </svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+            <div class="listing-preview__scenes">
+              <button
+                type="button"
+                class="listing-preview__scene listing-preview__scene--active"
+                data-scene="interior"
+                aria-selected="true"
+              >
+                <span>01</span>
+                <span>Интерьер</span>
+              </button>
+              <button 
+              type="button" 
+              class="listing-preview__scene" 
+              data-scene="architecture"
+              aria-selected="false">
+                <span>02</span>
+                <span>Архитектура</span>
+              </button>
+              <button 
+              type="button" 
+              class="listing-preview__scene" 
+              data-scene="house"
+              aria-selected="false">
+                <span>03</span>
+                <span>Загородный дом</span>
+              </button>
+            </div>
+          </div>
         </div>
       </section>
       <section class="section section--publish publish">

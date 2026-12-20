@@ -221,3 +221,59 @@ if (interactiveStorySteps) {
     setInteractiveStoryStep(button.dataset.step);
   });
 }
+
+//---------- Listing preview ----------//
+
+const currentListingImage = document.querySelector(".listing-preview__img--current");
+const nextListingImage = document.querySelector(".listing-preview__img--next");
+const listingScenes = document.querySelector(".listing-preview__scenes");
+const listingLead = document.querySelector(".listing-preview__lead");
+const listingCardDesc = document.querySelector(".listing-preview__card-desc");
+
+const listingScenesData = {
+  "interior": {
+    img: "src/assets/placeholders/card-example-image.jpg",
+    lead: "Хорошие фотографии, ясная цена и честное описание помогают человеку представить свою жизнь в новом месте. А твой личный контакт остаётся вне публичной карточки.",
+    cardDesc: "Панорамные окна · светлая гостиная"
+  },
+  "architecture": {
+    img: "src/assets/placeholders/hero-house.jpg",
+    lead: "Описание квартиры.",
+    cardDesc: "Панорамные окна · красивый фасад"
+  },
+  "house": {
+    img: "src/assets/placeholders/category-house.jpg",
+    lead: "Описание дома.",
+    cardDesc: "Своя крепость · русская мечта"
+  }
+}
+
+// Исправить поведение при быстром переключении сцен
+const updateListing = (scene) => {
+  if(!scene) return;
+  if(!(nextListingImage instanceof HTMLImageElement) || !(currentListingImage instanceof HTMLImageElement)) return;
+  nextListingImage.src = listingScenesData[scene].img;
+
+  nextListingImage.classList.toggle("listing-preview__img--visible", true);
+  
+
+  listingLead.textContent = listingScenesData[scene].lead;
+  listingCardDesc.textContent = listingScenesData[scene].cardDesc;
+
+  nextListingImage.addEventListener("transitionend", () => {
+    currentListingImage.src = listingScenesData[scene].img;
+    nextListingImage.style.transition = "none";
+    nextListingImage.classList.toggle("listing-preview__img--visible", false);
+    nextListingImage.style.transition = "";
+  }, { once: true });
+}
+
+listingScenes.addEventListener("click", e => {
+  const target = e.target;
+  if(!(target instanceof Element)) throw new Error("target is not an HTMLElement");
+  const button = target.closest(".listing-preview__scenes > button[data-scene]");
+  if(!button || !(button instanceof HTMLButtonElement)) return;
+  listingScenes.querySelector("button[aria-selected='true']")?.setAttribute("aria-selected", "false");
+  button.setAttribute("aria-selected", "true");
+  updateListing(button.dataset.scene);
+})
