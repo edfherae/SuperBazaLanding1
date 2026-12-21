@@ -277,3 +277,71 @@ listingScenes.addEventListener("click", e => {
   button.setAttribute("aria-selected", "true");
   updateListing(button.dataset.scene);
 })
+
+//---------- Publish ----------//
+
+const publishData = {
+  "apartment": {
+    img: "src/assets/placeholders/publish-apartment.jpg",
+    title: "Квартира с панорамными окнами"
+  },
+  "house": {
+    img: "src/assets/placeholders/publish-house.jpg",
+    title: "Загородный дом"
+  },
+  "sector": {
+    img: "src/assets/placeholders/category-sector.jpg",
+    title: "Участок"
+  },
+  "commerce": {
+    img: "src/assets/placeholders/category-commerce.jpg",
+    title: "Коммерция"
+  }
+}
+
+const publishForm = document.querySelector(".publish__form");
+const publishPreviewImg = document.querySelector(".publish__preview-img");
+const publishPreviewTitle = document.querySelector(".publish__summary-title");
+const publishPreviewLocation = document.querySelector(".publish__preview-location");
+const publishPreviewPrice = document.querySelector(".publish__summary-price");
+
+const syncPublishPreview = (img, title, location, price) => {
+  if(!publishPreviewImg || !publishPreviewTitle || !publishPreviewLocation || !publishPreviewPrice) throw new Error("One of the publish preview card elements is null");
+  if(img) publishPreviewImg.src = img;
+  if(title) publishPreviewTitle.textContent = title;
+  if(location) publishPreviewLocation.textContent = `${location} · Карточка объявления`;
+  if(price) publishPreviewPrice.textContent = `${price} ₽`;
+}
+
+const lastPublishValues = {
+  location: "",
+  price: "",
+}
+
+publishForm.addEventListener("input", e => {
+  const input = e.target;
+  if(!(input instanceof HTMLInputElement)) throw new Error("input is not an HTMLInputElement");
+
+  if(input.type === "radio") {
+    syncPublishPreview(publishData[input.value].img, publishData[input.value].title, null, null);
+    return;
+  }  
+  if (input.id === "publish-city") {
+    if(new RegExp("^(?:[а-яА-ЯЁё]{0,30}|)$").test(input.value)) {
+      lastPublishValues.location = input.value;
+      syncPublishPreview(null, null, input.value, null);
+    } else input.value = lastPublishValues.location;
+    return;
+  }  
+  if (input.id === "publish-price") {
+    console.log(input.value)
+    if(new RegExp("^(?:[1-9]\\d{0,11}|)$").test(input.value)) {
+      lastPublishValues.price = input.value;
+      syncPublishPreview(null, null, null, input.value);
+    } else {
+      console.log(lastPublishValues.price);
+      input.value = lastPublishValues.price;
+    }
+    return;
+  } 
+});
