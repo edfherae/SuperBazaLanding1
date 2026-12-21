@@ -60,6 +60,26 @@
           stroke-linecap="round"
         />
       </symbol>
+      <symbol id="icon-grid" viewBox="0 0 24 24" fill="none">
+        <rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+        <rect x="14" y="3.5" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+        <rect x="3.5" y="14" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+        <rect x="14" y="14" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M4 4H20V16H8L4 20V4Z"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M8 8.5H16M8 12.5H13"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
     </svg>
 
     <header class="site-header">
@@ -1541,72 +1561,233 @@
         </div>
       </section>
       <section class="section section--dashboard dashboard">
-        <div class="container stack">
-          <span class="text-kicker text-orange">07 / ЛИЧНЫЙ КАБИНЕТ</span>
-          <h2 class="text-heading">Объявления — твои. Порядок — тоже.</h2>
-          <p class="text-body text-muted">
-            Объявления и обращения — в одном месте.
-          </p>
-          <p class="text-card">Не просто публикация. Удобная работа дальше.</p>
-          <p class="text-body text-muted">Всё важное — на одном экране.</p>
-          <ul class="stack">
-            <li class="text-body">Изменение цены и описания</li>
-            <li class="text-body">Статусы размещённых объектов</li>
-            <li class="text-body">Обращения по объявлению</li>
-          </ul>
+        <div class="container">
+          <div class="dashboard__head">
+            <div class="dashboard__intro">
+              <span class="text-kicker text-orange dashboard__kicker"
+                >07 / ЛИЧНЫЙ КАБИНЕТ</span
+              >
+              <h2 class="text-heading dashboard__title">
+                <span class="dashboard__title-line"
+                  >Объявления — твои.</span
+                >
+                <span
+                  class="dashboard__title-line dashboard__title-line--accent"
+                  >Порядок — тоже.</span
+                >
+              </h2>
+            </div>
+            <p class="text-body text-muted dashboard__lead">
+              Объявления и обращения — в одном месте.
+            </p>
+          </div>
 
-          <div class="dashboard-preview stack stack--compact">
-            <span class="text-caption text-orange"
-              >SUPERBAZA / РАБОЧЕЕ ПРОСТРАНСТВО</span
-            >
-            <h3 class="text-card">Личный кабинет</h3>
-            <span class="text-body">Объявления 2 Обращения</span>
-            <h3 class="text-card">Мои объявления</h3>
-            <div class="card card--dark">
-              <span class="text-caption text-muted">Размещение</span>
-              <p class="text-card">Активно</p>
-            </div>
-            <div class="card card--dark">
-              <span class="text-caption text-muted">Обращения</span>
-              <p class="text-card">В одном месте</p>
-            </div>
-            <div class="card card--dark">
-              <span class="text-caption text-muted">Контакт</span>
-              <p class="text-card">Защищён</p>
-            </div>
-            <div class="dashboard-preview__ad">
-              <img
-                class="dashboard-preview__ad-img"
-                src="src/assets/placeholders/category-apartment.jpg"
-                alt=""
-              />
-              <div class="dashboard-preview__ad-row">
-                <h4 class="text-body">Квартира с панорамными окнами</h4>
-                <p class="text-caption text-green">Активно</p>
+          <div class="dashboard__body">
+            <div class="dashboard__copy">
+              <div class="dashboard__copy-head">
+                <h3 class="text-card dashboard__subtitle">
+                  <span>Не просто публикация.</span>
+                  <span>Удобная работа дальше.</span>
+                </h3>
+                <p class="text-body text-muted dashboard__copy-text">
+                  Всё важное — на одном экране.
+                </p>
               </div>
-              <span class="text-caption text-muted"
-                >Москва · 72 м² · 2 комнаты</span
-              >
-              <p class="text-card">18 900 000 ₽</p>
+
+              <ul class="dashboard__features">
+                <li class="dashboard__feature">
+                  <svg
+                    class="dashboard__feature-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-edit" />
+                  </svg>
+                  <span>Изменение цены и описания</span>
+                </li>
+                <li class="dashboard__feature">
+                  <svg
+                    class="dashboard__feature-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-grid" />
+                  </svg>
+                  <span>Статусы размещённых объектов</span>
+                </li>
+                <li class="dashboard__feature">
+                  <svg
+                    class="dashboard__feature-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-message" />
+                  </svg>
+                  <span>Обращения по объявлению</span>
+                </li>
+              </ul>
             </div>
-            <div class="dashboard-preview__ad">
-              <img
-                class="dashboard-preview__ad-img"
-                src="src/assets/placeholders/category-house.jpg"
-                alt=""
-              />
-              <div class="dashboard-preview__ad-row">
-                <h4 class="text-body">Загородный дом</h4>
-                <p class="text-caption text-green">Черновик</p>
+
+            <div class="dashboard__visual">
+              <div class="dashboard__visual-head">
+                <span class="dashboard__eyebrow"
+                  >SUPERBAZA / РАБОЧЕЕ ПРОСТРАНСТВО</span
+                >
+                <span class="dashboard__preview-mark">
+                  <span class="dashboard__preview-dot"></span>
+                  ПРЕДПРОСМОТР
+                </span>
               </div>
-              <span class="text-caption text-muted"
-                >Московская область · 180 м²</span
-              >
-              <p class="text-card">24 500 000 ₽</p>
-            </div>
-            <div class="card card--dark">
-              <h4 class="text-card text-orange">Новое обращение 14:26</h4>
-              <p class="text-body">Можно посмотреть квартиру?</p>
+
+              <div class="dashboard__workspace">
+                <div class="dashboard__panel-head">
+                  <div class="dashboard__brand">
+                    <img
+                      class="dashboard__brand-logo"
+                      src="src/assets/icons/logo-superbaza-original.svg"
+                      alt=""
+                    />
+                    <span class="dashboard__brand-title"
+                      >Личный кабинет</span
+                    >
+                  </div>
+                  <span class="dashboard__panel-label"
+                    >КАРТОЧКА ОБЪЕКТА</span
+                  >
+                </div>
+
+                <div class="dashboard__tabs">
+                  <button
+                    class="dashboard__tab dashboard__tab--active"
+                    type="button"
+                  >
+                    <span
+                      >Объявления<span class="dashboard__tab-colon"
+                        >:</span
+                      ></span
+                    >
+                    <span class="dashboard__tab-count">2</span>
+                  </button>
+                  <button class="dashboard__tab" type="button">
+                    <span>Обращения</span>
+                    <span class="dashboard__tab-dot dashboard__tab-dot--active"></span>
+                  </button>
+                </div>
+
+                <div class="dashboard__panel dashboard__panel--active">
+                  <div class="dashboard__panel-title-row">
+                    <h4 class="dashboard__panel-title">Мои объявления</h4>
+                    <span class="dashboard__online">
+                      <span class="dashboard__online-dot"></span>
+                      На связи
+                    </span>
+                  </div>
+
+                  <div class="dashboard__stats">
+                    <div class="dashboard__stat">
+                      <span class="dashboard__stat-label">Размещение</span>
+                      <span class="dashboard__stat-value">Активно</span>
+                    </div>
+                    <div class="dashboard__stat">
+                      <span class="dashboard__stat-label">Обращения</span>
+                      <span class="dashboard__stat-value"
+                        >В одном месте</span
+                      >
+                    </div>
+                    <div class="dashboard__stat dashboard__stat--active">
+                      <span class="dashboard__stat-label">Контакт</span>
+                      <span class="dashboard__stat-value">Защищён</span>
+                    </div>
+                  </div>
+
+                  <ul class="dashboard__listings">
+                    <li class="dashboard__listing">
+                      <img
+                        class="dashboard__listing-thumb"
+                        src="src/assets/placeholders/category-apartment.jpg"
+                        alt=""
+                      />
+                      <div class="dashboard__listing-content">
+                        <div class="dashboard__listing-head">
+                          <h5 class="dashboard__listing-title">
+                            Квартира с панорамными окнами
+                          </h5>
+                          <span
+                            class="dashboard__badge dashboard__badge--active"
+                            >Активно</span
+                          >
+                        </div>
+                        <p class="dashboard__listing-meta">
+                          Москва · 72 м² · 2 комнаты
+                        </p>
+                        <p class="dashboard__listing-price">18 900 000 ₽</p>
+                      </div>
+                    </li>
+                    <li class="dashboard__listing">
+                      <img
+                        class="dashboard__listing-thumb"
+                        src="src/assets/placeholders/category-house.jpg"
+                        alt=""
+                      />
+                      <div class="dashboard__listing-content">
+                        <div class="dashboard__listing-head">
+                          <h5 class="dashboard__listing-title">
+                            Загородный дом
+                          </h5>
+                          <span
+                            class="dashboard__badge dashboard__badge--draft"
+                            >Черновик</span
+                          >
+                        </div>
+                        <p class="dashboard__listing-meta">
+                          Московская область · 180 м²
+                        </p>
+                        <p class="dashboard__listing-price">24 500 000 ₽</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="dashboard__panel">
+                  <div class="dashboard__panel-title-row">
+                    <h4 class="dashboard__panel-title">Обращения</h4>
+                    <span class="dashboard__online">
+                      <span class="dashboard__online-dot"></span>
+                      На связи
+                    </span>
+                  </div>
+
+                  <ul class="dashboard__requests">
+                    <li class="dashboard__request">
+                      <span class="dashboard__request-dot"></span>
+                      <div class="dashboard__request-body">
+                        <p class="dashboard__request-title">
+                          Новое обращение
+                        </p>
+                        <p class="dashboard__request-text">
+                          Можно посмотреть квартиру?
+                        </p>
+                      </div>
+                      <span class="dashboard__request-time">14:26</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <aside class="dashboard__inbox">
+                  <span class="dashboard__inbox-dot"></span>
+                  <div class="dashboard__inbox-body">
+                    <div class="dashboard__inbox-head">
+                      <span class="dashboard__inbox-title"
+                        >Новое обращение</span
+                      >
+                      <span class="dashboard__inbox-time">14:26</span>
+                    </div>
+                    <p class="dashboard__inbox-text">
+                      Можно посмотреть квартиру?
+                    </p>
+                  </div>
+                </aside>
+              </div>
             </div>
           </div>
         </div>

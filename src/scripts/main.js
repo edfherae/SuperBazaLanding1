@@ -345,3 +345,29 @@ publishForm.addEventListener("input", e => {
     return;
   } 
 });
+
+//---------- Dashboard ----------//
+
+const dashboardWorkspace = document.querySelector(".dashboard__workspace");
+const dashboardTabsArray = dashboardWorkspace.querySelectorAll(".dashboard__tab");
+const dashboardTabDot = dashboardWorkspace.querySelector(".dashboard__tab-dot");
+const dashboardPanelsArray = dashboardWorkspace.querySelectorAll(".dashboard__panel");
+const dashboardInbox = document.querySelector(".dashboard__inbox");
+dashboardWorkspace.addEventListener("click", e => {
+  const target = e.target;
+  if(target instanceof HTMLElement && !target.closest("button.dashboard__tab--active")) {
+    dashboardTabsArray.forEach(tab => {
+      if(!(tab instanceof HTMLButtonElement)) throw new Error("Tab is not a HTMLButtonElement");
+      if(!(dashboardInbox instanceof HTMLElement)) throw new Error("dashboardInbox is not a HTMLElement");
+      if(!tab.classList.contains("dashboard__tab--active")) {
+        dashboardInbox.style.display = "none";
+        dashboardTabDot.classList.remove("dashboard__tab-dot--active");
+      }
+      tab.classList.toggle("dashboard__tab--active");
+    });
+    dashboardPanelsArray.forEach(panel => {
+      if(!(panel instanceof HTMLElement)) throw new Error("Panel is not a HTMLElement");
+      panel.classList.toggle("dashboard__panel--active");
+    });
+  };
+});
