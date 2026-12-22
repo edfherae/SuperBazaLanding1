@@ -1343,6 +1343,12 @@ select {
   flex-direction: column;
   gap: 24px;
 }
+.listing-preview__visual {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
 .listing-preview__sup {
   font: var(--font-caption-mobile);
   color: var(--muted);
@@ -4532,7 +4538,6 @@ select {
     background-color: #13202c;
   }
   .listing-preview__inner {
-    position: relative;
     isolation: isolate;
     gap: 0;
   }
@@ -4565,7 +4570,6 @@ select {
     background-color: #74efb4;
   }
   .listing-preview__body {
-    position: static;
     display: flex;
     flex-direction: row;
     align-items: flex-end;
@@ -4576,13 +4580,11 @@ select {
   }
   .listing-preview__media {
     position: absolute;
-    top: calc(-1 * clamp(32px, 2.64vw, 38px));
-    bottom: calc(-1 * clamp(24px, 2.02vw, 29px));
-    left: 50%;
+    inset: 0;
     z-index: -1;
-    width: 100vw;
+    width: auto;
     height: auto;
-    margin: 0 0 0 -50vw;
+    margin: 0;
   }
   .listing-preview__copy {
     position: relative;
@@ -4590,6 +4592,14 @@ select {
     display: block;
     flex: none;
     max-width: clamp(320px, 32.7vw, 471px);
+  }
+  .listing-preview__visual {
+    position: relative;
+    flex: 1 1 0;
+    align-self: stretch;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 0;
   }
   .listing-preview__sup {
     display: block;
@@ -4615,9 +4625,6 @@ select {
     color: #c8d5dd;
   }
   .listing-preview__hints {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
     font: inherit;
     color: inherit;
     pointer-events: none;
@@ -4647,14 +4654,12 @@ select {
     box-sizing: border-box;
   }
   .listing-preview__hint:first-child {
-    top: calc(20px + clamp(56px, 7.85vw, 113px));
-    left: 52%;
+    top: 0;
+    left: 23.5%;
   }
   .listing-preview__hint:last-child {
-    top: calc(
-      20px + clamp(56px, 7.85vw, 113px) + clamp(134px, 9.9vw, 142px)
-    );
-    left: 69.5%;
+    top: clamp(134px, 9.9vw, 142px);
+    left: min(51.4%, calc(100% - 288px));
   }
   .listing-preview__card {
     position: relative;
