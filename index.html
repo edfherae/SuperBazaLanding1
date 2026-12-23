@@ -1795,65 +1795,111 @@
         </div>
       </section>
       <section id="questions" class="section section--questions questions">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted"
-            >08 / ВОПРОСЫ И ОТВЕТЫ</span
-          >
-          <h2 class="text-heading">Всё понятно. Без мелкого шрифта.</h2>
-          <p class="text-body">
-            Короткие ответы на вопросы, которые возникают перед первой
-            публикацией.
-          </p>
-          <div class="questions-card">
-            <h3 class="text-card">
-              Мой личный номер будет виден в объявлении?
-            </h3>
-            <p class="text-body text-light-muted">
-              В концепции SUPERBAZA номер не публикуется открыто в карточке
-              объекта. Способ связи покупателя с собственником должен быть
-              организован через платформу.
+        <div class="container stack questions__layout">
+          <div class="stack questions__copy">
+            <span class="text-kicker text-light-muted questions__eyebrow"
+              >08 / ВОПРОСЫ И ОТВЕТЫ</span
+            >
+            <h2 class="text-heading questions__title">
+              Всё понятно. Без мелкого шрифта.
+            </h2>
+            <p class="text-body questions__lead">
+              Короткие ответы на вопросы, которые возникают перед первой
+              публикацией.
             </p>
           </div>
-          <div class="questions-card">
-            <div class="questions-card__header">
-              <h3 class="text-body">Какие объекты можно разместить?</h3>
-              <div class="questions-card__header-toggle">+</div>
-            </div>
-          </div>
-          <div class="questions-card">
-            <div class="questions-card__header">
-              <h3 class="text-body">
-                Могу ли я изменить объявление после публикации?
-              </h3>
-              <div class="questions-card__header-toggle">+</div>
-            </div>
-          </div>
-          <div class="questions-card">
-            <div class="questions-card__header">
-              <h3 class="text-body">Сколько стоит размещение?</h3>
-              <div class="questions-card__header-toggle">+</div>
-            </div>
+          <div class="stack questions__list">
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">
+                  Мой личный номер будет виден в объявлении?
+                </h3>
+
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+              <p class="questions-card__answer text-body text-light-muted">
+                В концепции SUPERBAZA номер не публикуется открыто в карточке
+                объекта. Способ связи покупателя с собственником должен быть
+                организован через платформу.
+              </p>
+            </details>
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">Какие объекты можно разместить?</h3>
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+            </details>
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">
+                  Могу ли я изменить объявление после публикации?
+                </h3>
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+            </details>
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">Сколько стоит размещение?</h3>
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+            </details>
           </div>
         </div>
       </section>
       <section class="section section--brand-ribbon brand-ribbon">
-        <div class="container stack">
-          <span class="text-caption">МЕСТО, ГДЕ ПРОДАЮТ НЕДВИЖИМОСТЬ</span>
-          <h2 class="text-heading">На виду объект. Не номер.</h2>
+        <div class="container stack brand-ribbon__inner">
+          <span class="text-caption brand-ribbon__label"
+            >МЕСТО, ГДЕ ПРОДАЮТ НЕДВИЖИМОСТЬ</span
+          >
+          <h2 class="text-heading brand-ribbon__title">
+            На виду <span class="brand-ribbon__accent">объект.</span>
+            <span class="brand-ribbon__title-line">Не номер.</span>
+          </h2>
+          <img
+            class="brand-ribbon__logo"
+            src="src/assets/icons/logo-superbaza-original.svg"
+            alt=""
+          />
         </div>
       </section>
       <section class="section section--final final">
-        <div class="container stack">
-          <span class="text-kicker text-orange">ТВОЙ СЛЕДУЮЩИЙ ШАГ</span>
-          <h2 class="text-heading text-heading--xl">Хорошую недвижимость должны заметить.</h2>
-          <h2 class="text-heading text-heading--xl text-orange">А твой номер — нет.</h2>
-          <p class="text-body text-muted">
-            Начни с объекта. Покажи его сильные стороны и получай обращения в
-            удобном формате.
-          </p>
-          <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-            >Разместить объявление →</a
-          >
+        <div class="container stack final__inner">
+          <div class="final__content">
+            <span class="text-kicker text-orange">ТВОЙ СЛЕДУЮЩИЙ ШАГ</span>
+            <h2 class="text-heading text-heading--xl final__title">
+              <span class="final__title-line">Хорошую недвижимость</span>
+              <span class="final__title-line"
+                >должны <span class="final__accent">заметить.</span></span
+              >
+            </h2>
+            <h2
+              class="text-heading text-heading--xl text-orange final__title-tail"
+            >
+              А твой номер — нет.
+            </h2>
+            <p class="text-body text-muted final__lead">
+              Начни с объекта. Покажи его сильные стороны и получай обращения в
+              удобном формате.
+            </p>
+            <a
+              href="https://super-baza.ru/login-user"
+              class="btn btn--cta final__cta"
+              >Разместить объявление
+              <span class="final__cta-arrow">→</span></a
+            >
+          </div>
           <img
             class="final__img"
             src="src/assets/placeholders/hero-house.jpg"
@@ -1867,7 +1913,7 @@
                 alt=""
               />
             </a>
-            <nav>
+            <nav class="footer__nav">
               <a class="text-body text-white" href="#advantage">Преимущества</a>
               <a class="text-body text-white" href="#contact-protection">Защита</a>
               <a class="text-body text-white" href="#questions">Вопросы</a>
