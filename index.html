@@ -4,126 +4,356 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SUPERBAZA</title>
+    <link rel="icon" href="src/assets/icons/logo-superbaza-original.svg">
 
-    <link rel="stylesheet" href="src/assets/css/styles.css" />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <script src="src/scripts/main.js" defer></script>
   </head>
   <body>
-    <!-- <svg class="hidden">
-      <symbol id="burger-menu" viewBox="0 0 24 24">
+    <svg class="visually-hidden" aria-hidden="true" focusable="false">
+      <symbol id="icon-shield" viewBox="0 0 24 24" fill="none">
         <path
-          d="M0.900024 0.900024H16.9M0.900024 5.90002H16.9M0.900024 10.9H16.9"
+          d="M12 2L21 6V12C21 18 17 21.4 12 23C7 21.4 3 18 3 12V6L12 2Z"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <path
+          d="M8 12L10.5 14.6L16 9"
+          stroke="currentColor"
           stroke-width="1.8"
           stroke-linecap="round"
-          stroke="white"
+          stroke-linejoin="round"
         />
       </symbol>
-    </svg> -->
+      <symbol id="icon-lock" viewBox="0 0 22 22" fill="none">
+        <path
+          d="M6.41667 9.16667H15.5833C16.5959 9.16667 17.4167 9.98748 17.4167 11V17.4167C17.4167 18.4292 16.5959 19.25 15.5833 19.25H6.41667C5.40414 19.25 4.58333 18.4292 4.58333 17.4167V11C4.58333 9.98748 5.40414 9.16667 6.41667 9.16667Z"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+        <path
+          d="M7.33333 9.16667V6.41667C7.33333 5.44421 7.71964 4.51157 8.40728 3.82394C9.09491 3.13631 10.0275 2.75 11 2.75C11.9725 2.75 12.9051 3.13631 13.5927 3.82394C14.2804 4.51157 14.6667 5.44421 14.6667 6.41667V9.16667"
+          stroke="currentColor"
+          stroke-width="1.8"
+        />
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M5 12H19M13 6L19 12L13 18"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="icon-edit" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M4 20H8L19 9L15 5L4 16V20Z"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M13.5 6.5L17.5 10.5"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
+      <symbol id="icon-grid" viewBox="0 0 24 24" fill="none">
+        <rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+        <rect x="14" y="3.5" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+        <rect x="3.5" y="14" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+        <rect x="14" y="14" width="6.5" height="6.5" rx="1" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M4 4H20V16H8L4 20V4Z"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M8 8.5H16M8 12.5H13"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
+    </svg>
 
     <header class="site-header">
-      <div class="container site-header__inner">
-        <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
-        <img src="src/assets/icons/burger-menu.svg" alt="" />
+      <div class="site-header__inner">
+        <a class="site-header__hero-link" href="#hero">
+          <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
+        </a>
+        <button class="site-header__burger">
+          <img
+            class="site-header__burger-icon"
+            src="src/assets/icons/burger-menu.svg"
+            alt=""
+          />
+        </button>
+        <div class="site-header__panel">
+          <nav class="site-header__navbar">
+            <ul>
+              <li class="site-header__navbar-link">
+                <a href="#advantage">Преимущества</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#contact-protection">Защита номера</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#category">Недвижимость</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#listing-preview">Пример объявления</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="#questions">Вопросы</a>
+              </li>
+              <li class="site-header__navbar-link">
+                <a href="https://super-baza.ru/login-user" data-keep-menu-open
+                  >Личный кабинет</a
+                >
+              </li>
+            </ul>
+            <a
+              class="btn btn--cta"
+              href="https://super-baza.ru/login-user"
+              data-keep-menu-open
+              >Разместить объявление →</a
+            >
+          </nav>
+        </div>
       </div>
     </header>
 
     <main>
       <section id="hero" class="section section--hero hero">
-        <div class="container stack">
-          <div class="stack stack--compact">
-            <span class="text-caption text-orange"
-              >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
-            >
-            <h1 class="stack stack--compact">
-              <span class="text-display">Покажи свой объект.</span>
-              <span class="text-display text-orange">Не свой номер.</span>
-            </h1>
-            <span class="text-body"
-              >Покупатели видят объект. Твой личный номер — нет.</span
-            >
-          </div>
-          <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-            >Разместить объявление →</a
-          >
-          <a href="#reels" class="btn btn--secondary"
-            >Смотреть видео · 12 сек</a
-          >
+        <div class="container">
+          <div class="hero__main">
+            <div class="hero__content">
+              <div class="stack stack--compact hero__copy">
+                <span class="text-caption text-orange hero__kicker"
+                  >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
+                >
+                <h1 class="stack stack--compact hero__title">
+                  <span class="text-display"
+                    >Покажи <br class="hero__title-break" />свой объект.</span
+                  >
+                  <span class="text-display text-orange">Не свой номер.</span>
+                </h1>
+                <span class="text-body hero__desc"
+                  >Покупатели видят объект. Твой личный номер — нет.</span
+                >
+              </div>
+              <div class="hero__actions">
+                <a href="https://super-baza.ru/login-user" class="btn btn--cta"
+                  >Разместить объявление
+                  <span class="hero__cta-arrow">→</span></a
+                >
+                <a href="#reels" class="btn btn--secondary"
+                  >Смотреть видео · 12 сек</a
+                >
+              </div>
+            </div>
 
-          <div class="stack">
-            <img
-              class="hero__house"
-              src="src/assets/placeholders/hero-house.jpg"
-              alt=""
-            />
-            <div class="card">
-              <p class="text-caption text-muted">
-                МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ
-              </p>
-              <h2 class="text-card">Квартира с панорамными окнами</h2>
-              <p class="text-card">18 900 000 ₽ · 72 м²</p>
-              <p class="text-caption text-orange">Контакт через SUPERBAZA</p>
+            <div class="hero__visual">
+              <div class="hero__visual-card hero__visual-card--contact">
+                <span class="orange-dot"></span>
+                <span class="hero__visual-card-label">ЗАЩИЩЁННЫЙ КОНТАКТ</span>
+              </div>
+              <div class="hero__visual-card hero__visual-card--number">
+                <div class="hero__visual-card-icon">
+                  <svg
+                    class="hero__visual-card-icon-svg"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-shield" />
+                  </svg>
+                </div>
+                <div class="hero__visual-card-body">
+                  <div class="hero__visual-card-title">Твой номер скрыт</div>
+                  <div class="hero__visual-card-text">Не отображается</div>
+                  <div class="hero__visual-card-text">в объявлении</div>
+                </div>
+              </div>
+              <div class="hero__visual-card hero__visual-card--order">
+                <div class="hero__visual-card-head">
+                  <span class="green-dot"></span>
+                  <span class="hero__visual-card-title">Новое обращение</span>
+                </div>
+                <div class="hero__visual-card-text">
+                  Заинтересованный покупатель связался по объявлению
+                </div>
+              </div>
+              <div class="hero__property-card">
+                <div class="hero__property-card-media">
+                  <img
+                    class="hero__property-card-img"
+                    src="src/assets/placeholders/hero-small-house.jpg"
+                    alt=""
+                  />
+                  <span class="hero__photo-count">1 / 8 фотографий</span>
+                </div>
+                <div class="hero__property-card-body">
+                  <p
+                    class="text-caption text-muted hero__property-card-eyebrow"
+                  >
+                    МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ
+                  </p>
+                  <h2 class="text-card hero__property-card-title">
+                    Квартира с панорамными окнами
+                  </h2>
+                  <p class="text-card hero__property-card-price">
+                    18 900 000 ₽<span class="hero__property-card-area">
+                      · 72 м²</span
+                    >
+                  </p>
+                  <p class="text-caption text-orange hero__listing-line">
+                    <svg
+                      class="hero__listing-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <use href="#icon-shield" />
+                    </svg>Контакт через SUPERBAZA
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 
-          <ul class="stack stack--compact">
-            <li class="card">
-              <h2 class="text-card">Контакт защищён</h2>
-              <p class="text-body text-muted">
-                Личный номер не показывается публично
-              </p>
+          <ul class="hero__benefits">
+            <li class="card hero__benefit">
+              <svg
+                class="hero__benefit-icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <use href="#icon-shield" />
+              </svg>
+              <div class="hero__benefit-body">
+                <h2 class="text-card hero__benefit-title">Контакт защищён</h2>
+                <p class="text-body text-muted hero__benefit-text">
+                  Личный номер не показывается публично
+                </p>
+              </div>
             </li>
-            <li class="card">
-              <h2 class="text-card">Объявление без лишнего</h2>
-              <p class="text-body text-muted">
-                Фото, характеристики, цена и описание
-              </p>
+            <li class="card hero__benefit">
+              <img
+                class="hero__benefit-icon"
+                src="src/assets/icons/i-bolt.svg"
+                alt=""
+              />
+              <div class="hero__benefit-body">
+                <h2 class="text-card hero__benefit-title">
+                  Объявление без лишнего
+                </h2>
+                <p class="text-body text-muted hero__benefit-text">
+                  Фото, характеристики, цена и описание
+                </p>
+              </div>
             </li>
-            <li class="card">
-              <h2 class="text-card">Все под контролем</h2>
-              <p class="text-body text-muted">
-                Объекты и обращения в одном интерфейсе
-              </p>
+            <li class="card hero__benefit">
+              <img
+                class="hero__benefit-icon"
+                src="src/assets/icons/chart.svg"
+                alt=""
+              />
+              <div class="hero__benefit-body">
+                <h2 class="text-card hero__benefit-title">Все под контролем</h2>
+                <p class="text-body text-muted hero__benefit-text">
+                  Объекты и обращения в одном интерфейсе
+                </p>
+              </div>
             </li>
           </ul>
         </div>
       </section>
 
       <section class="section section--brand-bridge brand-bridge">
-        <div class="container stack">
-          <span class="text-caption">01 / ПУБЛИКАЦИЯ БЕЗ ЛИШНЕГО</span>
-          <h2 class="stack stack--compact">
+        <div class="container brand-bridge__inner">
+          <div class="brand-bridge__media">
+            <img class="brand-bridge__media-icon" src="src/assets/icons/logo-superbaza-original.svg" alt="">
+            <span class="text-caption">01 / ПУБЛИКАЦИЯ БЕЗ ЛИШНЕГО</span>
+          </div>
+          <h2 class="brand-bridge__heading">
             <span class="text-heading">ОБЪЕКТ ПУБЛИЧНЫЙ.</span>
             <span class="text-heading">КОНТАКТ ЛИЧНЫЙ.</span>
           </h2>
+          <div class="brand-bridge__sign">
+            <span class="brand-bridge__sign-text">REAL ESTATE</span>
+            <span class="brand-bridge__sign-text">MADE SIMPLE</span>
+            <span class="brand-bridge__sign-icon">↘</span>
+          </div>
         </div>
       </section>
 
-      <section class="section section--advantage advantage">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted">01 / В ЧЁМ РАЗНИЦА</span>
-          <h2 class="text-heading">Нужен интерес к объекту. Не к номеру.</h2>
-          <p class="text-body">
-            Показывай недвижимость. Контакт оставь под защитой SUPERBAZA.
-          </p>
-          <img
-            class="advantage__portrait"
-            src="src/assets/placeholders/advantage-portrait.png"
-            alt=""
-          />
-          <span class="text-caption text-light-muted"
-            >ТВОЯ НЕДВИЖИМОСТЬ — ТВОИ РЕШЕНИЯ</span
-          >
+      <section id="advantage" class="section section--advantage advantage">
+        <div class="container advantage__layout">
+          <div class="advantage__text">
+            <span class="text-kicker text-light-muted">01 / В ЧЁМ РАЗНИЦА</span>
+            <h2 class="text-heading text-heading--xl advantage__title">
+              Нужен интерес <span class="advantage__accent">к объекту.</span>
+              <span class="advantage__title-tail">Не к номеру.</span>
+            </h2>
+            <p class="text-body">
+              Показывай недвижимость. Контакт оставь под защитой SUPERBAZA.
+            </p>
+          </div>
+          <div class="advantage__media">
+            <img
+              class="advantage__media-portrait"
+              src="src/assets/placeholders/advantage-portrait.png"
+              alt=""
+            />
+            <div class="advantage__media-card">
+              <span class="advantage__media-card-icon">
+                <svg width="22" height="22" aria-hidden="true" focusable="false">
+                  <use href="#icon-lock" />
+                </svg>
+              </span>
+              <span class="advantage__media-card-body">
+                <span class="advantage__media-card-title"
+                  >Личное остаётся личным</span
+                >
+                <span class="advantage__media-card-text"
+                  >Объявление открыто, номер — под защитой</span
+                >
+              </span>
+            </div>
+            <span class="advantage__media-text text-caption text-light-muted"
+              >ТВОЯ НЕДВИЖИМОСТЬ — ТВОИ РЕШЕНИЯ</span
+            >
+          </div>
 
-          <!-- Несоответствие шрифта с макетом по причине п. 6 UI Kit -->
-          <ul class="stack">
+          <ul class="advantage__cards">
             <li class="advantage__card">
-              <div class="advantage__card-accent"></div>
+              <div class="advantage__card-accent">
+                <img
+                  class="advantage__card-icon"
+                  src="src/assets/icons/i-eye.svg"
+                  alt=""
+                />
+              </div>
               <h3 class="advantage__card-title text-card">Объект на виду</h3>
               <p class="text-body text-light-muted">
                 Покупатель изучает фотографии, характеристики и цену.
               </p>
             </li>
             <li class="advantage__card">
-              <div class="advantage__card-accent"></div>
+              <div class="advantage__card-accent">
+                <svg
+                  class="advantage__card-icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <use href="#icon-shield" />
+                </svg>
+              </div>
               <h3 class="advantage__card-title text-card text-ink">
                 Номер — не на виду
               </h3>
@@ -135,136 +365,376 @@
         </div>
       </section>
 
-      <section class="section section--contact-protection contact-protection">
-        <div class="contact-protection__steps">
+      <section
+        id="contact-protection"
+        class="section section--contact-protection contact-protection"
+        data-active-step="1"
+      >
+        <div class="contact-protection__main">
           <div class="container stack">
-            <span class="text-kicker text-orange">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
-            <h2 class="text-heading">Как видят объявление. И чего не видят.</h2>
-            <p class="text-body text-muted">
-              Объект виден. Личный номер — нет.
-            </p>
+            <div class="contact-protection__head">
+              <span class="text-kicker text-orange">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
+              <h2 class="contact-protection__title text-heading">
+                <span>Как видят объявление.</span>
+                <span class="contact-protection__title-accent">И чего не видят.</span>
+              </h2>
+              <p class="contact-protection__lead">
+                Объект виден. Личный номер — нет.
+              </p>
+            </div>
 
-            <ol class="stack">
-              <li class="card card--contact-protection">
-                <span class="text-card text-orange">01</span>
-                <h3 class="text-card">Покупатель находит объект</h3>
-                <p class="text-body text-muted">
-                  Видит фото, цену, описание и важные характеристики.
-                </p>
-              </li>
-              <li class="card card--contact-protection">
-                <span class="text-card text-orange">02</span>
-                <h3 class="text-card">Связывается через SUPERBAZA</h3>
-                <p class="text-body text-muted">
-                  Использует предусмотренную платформой связь, а не публичный
-                  номер.
-                </p>
-              </li>
-              <li class="card card--contact-protection">
-                <span class="text-card text-orange">03</span>
-                <h3 class="text-card">Ты получаешь обращение</h3>
-                <p class="text-body text-muted">
-                  Обсуждаешь сделку, сохраняя личный контакт вне карточки.
-                </p>
-              </li>
-            </ol>
+            <div class="contact-protection__grid">
+              <ol class="contact-protection__steps stack">
+                <li>
+                  <button
+                    class="contact-protection__step"
+                    data-step="1"
+                    aria-current="step"
+                  >
+                    <span class="contact-protection__step-index">01</span>
+                    <span class="contact-protection__step-title">Покупатель находит объект</span>
+                    <span class="contact-protection__step-text">
+                      Видит фото, цену, описание и важные характеристики.
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button class="contact-protection__step" data-step="2">
+                    <span class="contact-protection__step-index">02</span>
+                    <span class="contact-protection__step-title">Связывается через SUPERBAZA</span>
+                    <span class="contact-protection__step-text">
+                      Использует предусмотренную платформой связь, а не публичный
+                      номер.
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button class="contact-protection__step" data-step="3">
+                    <span class="contact-protection__step-index">03</span>
+                    <span class="contact-protection__step-title">Ты получаешь обращение</span>
+                    <span class="contact-protection__step-text">
+                      Обсуждаешь сделку, сохраняя личный контакт вне карточки.
+                    </span>
+                  </button>
+                </li>
+              </ol>
 
-            <article class="property-card">
-              <img
-                class="property-card__img"
-                src="src/assets/placeholders/contact-protection-house.jpg"
-                alt=""
-              />
-              <span class="text-caption text-light-muted"
-                >МОСКВА · 72 М² ПРОДАЖА</span
-              >
-              <h3 class="text-card">Квартира с панорамными окнами</h3>
-              <p class="text-heading">18 900 000 ₽</p>
-              <p class="text-caption">Личный номер не опубликован</p>
-              <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-                >Написать продавцу →</a
-              >
-            </article>
+              <div class="contact-protection__stage">
+                <div class="contact-protection__stage-head">
+                  <span>SUPERBAZA / CONTACT FLOW</span>
+                  <span class="contact-protection__stage-head-step">01 — 03</span>
+                </div>
+
+                <div class="contact-protection__stage-body">
+                  <article class="property-card contact-protection__listing">
+                    <div class="contact-protection__listing-media">
+                      <img
+                        class="property-card__img"
+                        src="src/assets/placeholders/contact-protection-house.jpg"
+                        alt=""
+                      />
+                      <span class="contact-protection__listing-badge">01 / 08</span>
+                    </div>
+                    <div class="contact-protection__listing-meta">
+                      <span>МОСКВА · 72 М²</span>
+                      <span>ПРОДАЖА</span>
+                    </div>
+                    <h3 class="contact-protection__listing-title">
+                      Квартира с панорамными окнами
+                    </h3>
+                    <p class="contact-protection__listing-price">18 900 000 ₽</p>
+                    <div class="contact-protection__listing-footer">
+                      <span class="contact-protection__listing-secure">
+                        <svg
+                          class="contact-protection__listing-lock"
+                          width="14"
+                          height="14"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <use href="#icon-lock" />
+                        </svg>
+                        Личный номер не опубликован
+                      </span>
+                      <a
+                        href="https://super-baza.ru/login-user"
+                        class="btn btn--cta contact-protection__listing-cta"
+                        >Написать продавцу →</a
+                      >
+                    </div>
+                  </article>
+
+                  <div class="contact-protection__scene">
+                    <span class="contact-protection__scene-eyebrow"></span>
+                    <span class="contact-protection__scene-number"></span>
+                    <span class="contact-protection__scene-title"></span>
+                    <span class="contact-protection__scene-body"></span>
+                  </div>
+                </div>
+
+                <div class="contact-protection__stage-foot">
+                  <span>ЗАЩИТА КОНТАКТОВ</span>
+                  <div class="contact-protection__stage-foot-indicators">
+                    <button
+                      class="contact-protection__indicator"
+                      data-progress-step="1"
+                    ></button>
+                    <button
+                      class="contact-protection__indicator"
+                      data-progress-step="2"
+                    ></button>
+                    <button
+                      class="contact-protection__indicator"
+                      data-progress-step="3"
+                    ></button>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="contact-protection__contact-flow">
+        <div class="contact-protection__flow">
           <div class="container stack">
-            <span class="text-kicker text-muted">SUPERBAZA / CONTACT FLOW</span>
-            <h3 class="text-card">СЦЕНАРИЙ В ДЕЙСТВИИ</h3>
+            <div class="contact-protection__flow-panel stack">
+              <div class="contact-protection__flow-head stack">
+                <span class="contact-protection__flow-kicker">SUPERBAZA / CONTACT FLOW</span>
+                <h3 class="contact-protection__flow-title">СЦЕНАРИЙ В ДЕЙСТВИИ</h3>
+              </div>
 
-            <ol class="stack">
-              <li class="card card--dark">
-                <div class="text-caption text-orange">01 — ОБЪЕКТ</div>
-                <h4 class="text-card">ОБЪЯВЛЕНИЕ</h4>
-                <p class="text-body text-muted">Виден объект</p>
-              </li>
-              <li class="card card--dark">
-                <div class="text-caption text-orange">02 — ПРИВАТНОСТЬ</div>
-                <h4 class="text-card">SUPERBAZA</h4>
-                <p class="text-body text-muted">Контакт под защитой</p>
-              </li>
-              <li class="card card--dark">
-                <div class="text-caption text-orange">03 — ОБРАЩЕНИЕ</div>
-                <h4 class="text-card">ОБРАЩЕНИЕ</h4>
-                <p class="text-body text-muted">В личном кабинете</p>
-              </li>
-            </ol>
+              <ol class="contact-protection__flow-steps stack">
+                <li class="card card--dark">
+                  <div class="contact-protection__flow-eyebrow">01 — ОБЪЕКТ</div>
+                  <button
+                    class="contact-protection__flow-icon"
+                    aria-current="step"
+                    data-step="1"
+                  ></button>
+                  <h4 class="contact-protection__flow-step-title">ОБЪЯВЛЕНИЕ</h4>
+                  <p class="contact-protection__flow-text">Виден объект</p>
+                </li>
+                <li class="card card--dark">
+                  <div class="contact-protection__flow-eyebrow">02 — ПРИВАТНОСТЬ</div>
+                  <button
+                    class="contact-protection__flow-icon"
+                    data-step="2"
+                  ></button>
+                  <h4 class="contact-protection__flow-step-title">SUPERBAZA</h4>
+                  <p class="contact-protection__flow-text">Контакт под защитой</p>
+                </li>
+                <li class="card card--dark">
+                  <div class="contact-protection__flow-eyebrow">03 — ОБРАЩЕНИЕ</div>
+                  <button
+                    class="contact-protection__flow-icon"
+                    data-step="3"
+                  ></button>
+                  <h4 class="contact-protection__flow-step-title">ОБРАЩЕНИЕ</h4>
+                  <p class="contact-protection__flow-text">В личном кабинете</p>
+                </li>
+              </ol>
+
+              <div class="contact-protection__flow-labels">
+                <span>01 — ОБЪЕКТ</span>
+                <span>02 — ПРИВАТНОСТЬ</span>
+                <span>03 — ОБРАЩЕНИЕ</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <section class="section section--object-story object-story">
-        <div class="container stack">
-          <span class="text-kicker text-orange">SUPERBAZA / OBJECT STORY</span>
-          <span class="text-caption text-muted">01 / КИНОКАДР</span>
-          <h2 class="text-heading">Из видео — в карточку.</h2>
-          <p class="text-body text-muted">
-            Недвижимость становится объявлением. Личный номер остаётся скрыт.
-          </p>
-          <div class="card">
-            <span class="text-caption">01 Видео 02 Объявление 03 Запрос</span>
+        <div class="container object-story__inner">
+          <div class="object-story__topbar">
+            <span class="object-story__topbar-brand">
+              <span class="object-story__topbar-mark" aria-hidden="true"></span>
+              SUPERBAZA / FROM FILM TO PRODUCT UI
+            </span>
+            <span class="object-story__topbar-flow"
+              >ВИДЕО → ОБЪЯВЛЕНИЕ → ЗАПРОС</span
+            >
           </div>
-          <img
-            class="object-story__img"
-            src="src/assets/placeholders/reels.jpg"
-            alt=""
-          />
-          <button class="btn btn--secondary">▶ Смотреть · 00:07</button>
-          <span class="text-caption text-muted"
-            >ОБЪЯВЛЕНИЕ / КОНТАКТ ЗАЩИЩЁН</span
-          >
-          <span class="text-caption text-orange">01 / ОТ ВИДЕО К ДЕЙСТВИЮ</span>
-          <p class="text-body">Смотри, как выглядит путь покупателя</p>
-          <div class="card card--object-story">
-            <span class="text-caption text-orange">ОБЪЕКТ / НА ВИДУ</span>
-            <p class="text-card">
-              Привлекайте внимание к недвижимости. Не к личному номеру.
+
+          <div class="object-story__layout">
+            <div class="object-story__content">
+              <span class="text-kicker text-orange object-story__kicker"
+                >SUPERBAZA / OBJECT STORY</span
+              >
+              <span class="text-caption text-muted object-story__chapter"
+                >01 / КИНОКАДР</span
+              >
+              <h2 class="text-heading text-white object-story__title">
+                Из видео —
+                <span class="object-story__title-accent">в карточку.</span>
+              </h2>
+              <p class="text-body text-muted object-story__lead">
+                Недвижимость становится объявлением. Личный номер остаётся
+                скрыт.
+              </p>
+
+              <div class="object-story__progress">
+                <div class="object-story__counter">
+                  <span class="object-story__counter-index">01</span>
+                  <span class="object-story__counter-total">/ 03</span>
+                </div>
+                <ol class="card object-story__steps">
+                  <li class="object-story__step">
+                    <button
+                      type="button"
+                      class="object-story__step-btn"
+                      data-step="01"
+                      aria-current="step"
+                    >
+                      01 Видео
+                    </button>
+                  </li>
+                  <li class="object-story__step">
+                    <button
+                      type="button"
+                      class="object-story__step-btn"
+                      data-step="02"
+                    >
+                      02 Объявление
+                    </button>
+                  </li>
+                  <li class="object-story__step">
+                    <button
+                      type="button"
+                      class="object-story__step-btn"
+                      data-step="03"
+                    >
+                      03 Запрос
+                    </button>
+                  </li>
+                </ol>
+                <p class="object-story__hint">ЛИСТАЙ / ИЛИ ВЫБЕРИ ЭТАП</p>
+              </div>
+            </div>
+
+            <div class="object-story__visual">
+              <div class="object-story__panel">
+                <div class="object-story__panel-head">
+                  <span class="object-story__panel-title"
+                    >SUPERBAZA / OBJECT STORY</span
+                  >
+                  <span class="object-story__panel-meta">FILM / 00:07</span>
+                </div>
+                <div class="object-story__screen">
+                  <video
+                    class="object-story__video"
+                    poster="src/assets/placeholders/reels.jpg"
+                    muted
+                    playsinline
+                    preload="metadata"
+                    aria-hidden="true"
+                  ></video>
+                  <span class="object-story__badge"
+                    >SUPERBAZA / VIDEO STORY</span
+                  >
+                  <button
+                    type="button"
+                    class="btn btn--secondary object-story__watch"
+                  >
+                    <span class="object-story__watch-label"
+                      ><span
+                        class="object-story__watch-play"
+                        aria-hidden="true"
+                        >▶</span
+                      >
+                      Смотреть<span class="object-story__watch-duration"
+                        > · 00:07</span
+                      ></span
+                    >
+                  </button>
+                </div>
+                <div class="object-story__panel-foot">
+                  <span class="object-story__panel-caption"
+                    >ОБЪЯВЛЕНИЕ / КОНТАКТ ЗАЩИЩЁН</span
+                  >
+                  <span class="object-story__panel-percent">0%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="object-story__journey">
+            <span
+              class="text-caption text-orange object-story__journey-label"
+              >01 / ОТ ВИДЕО К ДЕЙСТВИЮ</span
+            >
+            <p class="text-body text-white object-story__journey-text">
+              Смотри, как выглядит путь покупателя
+              <span class="object-story__journey-arrow" aria-hidden="true"
+                >↓</span
+              >
             </p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-              >Разместить объявление →</a
+          </div>
+
+          <div class="card card--object-story object-story__cta">
+            <div class="object-story__cta-body">
+              <span class="text-orange object-story__cta-kicker"
+                >ОБЪЕКТ / НА ВИДУ</span
+              >
+              <p class="text-card object-story__cta-title">
+                <span class="object-story__cta-line"
+                  >Привлекайте внимание к недвижимости.</span
+                >
+                <span class="object-story__cta-line object-story__cta-accent"
+                  >Не к личному номеру.</span
+                >
+              </p>
+            </div>
+            <a
+              href="https://super-baza.ru/login-user"
+              class="btn btn--cta object-story__cta-btn"
+              >Разместить объявление<span class="object-story__cta-btn-arrow">
+                →</span
+              ></a
             >
           </div>
         </div>
       </section>
 
       <section id="reels" class="section section--reels reels">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted"
-            >03 / КАК ЭТО РАБОТАЕТ</span
-          >
-          <h2 class="text-heading">Показать. Не объяснять.</h2>
-          <p class="text-body">
-            Публикация, защита номера и путь обращения. Коротко — в трёх
-            роликах.
-          </p>
-          <p class="text-kicker text-light-muted">
-            Сначала посмотрите переход из видео в карточку — затем выберите
-            подробный ролик
-          </p>
+        <div class="reels__topbar">
+          <div class="container reels__topbar-inner">
+            <span class="reels__topbar-item">
+              <span class="reels__topbar-dot" aria-hidden="true"></span>
+              SUPERBAZA / КАК ЭТО РАБОТАЕТ
+            </span>
+            <span class="reels__topbar-item">
+              3 ВИДЕО / 1 ПРОСТОЙ ПУТЬ
+            </span>
+          </div>
+        </div>
 
-          <ol class="stack">
-            <li>
+        <div class="container stack reels__inner">
+          <div class="reels__layout stack">
+            <div class="reels__intro stack">
+              <span class="text-kicker text-light-muted reels__kicker"
+                >03 / КАК ЭТО РАБОТАЕТ</span
+              >
+              <h2 class="text-heading reels__title">
+                Показать. <span class="reels__accent">Не объяснять.</span>
+              </h2>
+              <p class="text-body reels__lead">
+                Публикация, защита номера и путь обращения. Коротко — в трёх
+                роликах.
+              </p>
+              <p class="reels__markers" aria-hidden="true">
+                <span class="reels__markers-num">01</span>
+                <span class="reels__markers-num">02</span>
+                <span class="reels__markers-num">03</span>
+                <span class="reels__markers-name">SUPERBAZA</span>
+              </p>
+              <p class="text-kicker text-light-muted reels__hint">
+                Сначала посмотрите переход из видео в карточку — затем выберите
+                подробный ролик
+              </p>
+            </div>
+
+            <ol class="reels-gallery">
+            <li class="reels-gallery__item" data-position="active">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">01 / ПУБЛИКАЦИЯ</span>
@@ -295,7 +765,7 @@
                 </div>
               </article>
             </li>
-            <li>
+            <li class="reels-gallery__item" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">02 / ПРИВАТНОСТЬ</span>
@@ -326,7 +796,7 @@
                 </div>
               </article>
             </li>
-            <li>
+            <li class="reels-gallery__item" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
                   <span class="text-body text-disabled">03 / ВЕСЬ ПУТЬ</span>
@@ -335,7 +805,7 @@
                   >
                 </div>
                 <div class="video-player">
-                  <span class="video-player__card-featured">
+                  <span class="video-player__card-featured text-body">
                     НОВОЕ · ПОЛНАЯ ИСТОРИЯ
                   </span>
                   <div class="video-player__card-toggle"></div>
@@ -361,462 +831,1075 @@
               </article>
             </li>
           </ol>
+          </div>
 
-          <div class="stack stack--compact reels__chapters">
-            <div class="text-caption text-orange">SUPERBAZA / ВИДЕОИСТОРИЯ</div>
-            <h3 class="text-card">Смотрим видео. Видим процесс.</h3>
-            <div class="text-caption text-muted">НА ПАУЗЕ 00:00 / 00:18</div>
-            <ol class="stack stack--compact">
-              <li class="card">
-                <h4 class="text-card">01 ОБЪЕКТ</h4>
-                <p class="text-caption text-muted">Смотреть этап</p>
-              </li>
-              <li class="card">
-                <h4 class="text-card">02 ЗАЩИТА</h4>
-                <p class="text-caption text-muted">Смотреть этап</p>
-              </li>
-              <li class="card">
-                <h4 class="text-card">03 ЗАПРОС</h4>
-                <p class="text-caption text-muted">Смотреть этап</p>
-              </li>
-            </ol>
-            <p class="text-body">Ваш объект — в центре внимания.</p>
-            <a href="#reels" class="btn btn--secondary">Смотреть ролик ↗</a>
+          <div class="reels__panel">
+            <div class="reels__panel-head">
+              <span class="reels__panel-eyebrow"
+                >ИЗУЧИТЕ ВОЗМОЖНОСТИ SUPERBAZA</span
+              >
+              <a
+                class="reels__panel-link"
+                href="https://super-baza.ru/login-user"
+                >Перейти к размещению</a
+              >
+            </div>
+
+            <div class="stack stack--compact reels__chapters">
+              <div class="reels__console-head">
+                <div class="reels__console-eyebrow">
+                  <span class="reels__console-dot" aria-hidden="true"></span>
+                  <span class="text-caption text-orange"
+                    >SUPERBAZA / ВИДЕОИСТОРИЯ</span
+                  >
+                </div>
+                <div class="text-caption text-muted reels__status">
+                  <span class="reels__status-label">НА ПАУЗЕ</span>
+                  <span class="reels__status-time">00:00 / 00:18</span>
+                </div>
+              </div>
+              <h3 class="text-card reels__console-title">
+                Смотрим видео.
+                <span class="reels__console-accent">Видим процесс.</span>
+              </h3>
+              <ol class="reels__nodes stack stack--compact">
+                <li class="card reels__node reels__node--active">
+                  <span class="reels__node-number">01</span>
+                  <div class="reels__node-text">
+                    <h4 class="text-card reels__node-title">ОБЪЕКТ</h4>
+                    <p class="text-caption text-muted reels__node-small">
+                      Смотреть этап
+                    </p>
+                  </div>
+                </li>
+                <li class="card reels__node">
+                  <span class="reels__node-number">02</span>
+                  <div class="reels__node-text">
+                    <h4 class="text-card reels__node-title">ЗАЩИТА</h4>
+                    <p class="text-caption text-muted reels__node-small">
+                      Смотреть этап
+                    </p>
+                  </div>
+                </li>
+                <li class="card reels__node">
+                  <span class="reels__node-number">03</span>
+                  <div class="reels__node-text">
+                    <h4 class="text-card reels__node-title">ЗАПРОС</h4>
+                    <p class="text-caption text-muted reels__node-small">
+                      Смотреть этап
+                    </p>
+                  </div>
+                </li>
+              </ol>
+              <div class="reels__track" aria-hidden="true"></div>
+              <div class="reels__console-foot">
+                <span class="reels__indicator">01 / 03</span>
+                <p class="text-body reels__message">
+                  Ваш объект — в центре внимания.
+                </p>
+                <a href="#reels" class="btn btn--secondary reels__watch"
+                  >Смотреть ролик ↗</a
+                >
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <section class="section section--interactive-story interactive-story">
-        <div class="container stack">
-          <span class="text-caption text-orange"
-            >SUPERBAZA / ИНТЕРАКТИВНАЯ ИСТОРИЯ</span
-          >
-          <h2 class="text-heading">Один объект. Три момента.</h2>
-          <p class="text-body text-muted">
-            Видеосценарий — в деталях. Прокручивай или выбери этап.
-          </p>
-          <span class="text-caption text-muted"
-            >ОТ ОБЪЯВЛЕНИЯ ДО ОБРАЩЕНИЯ</span
-          >
-          <span class="text-kicker text-orange">ШАГ 01 / ОБЪЯВЛЕНИЕ</span>
-          <h3 class="text-heading">В центре внимания недвижимость.</h3>
-          <p class="text-body text-muted">
-            Фотографии, цена и характеристики помогают покупателю узнать объект.
-            Номер остаётся скрытым.
-          </p>
-          <div class="card">
-            <span class="text-caption">01 Объект 02 Запрос 03 Кабинет</span>
-          </div>
-          <article class="property-card">
-            <img
-              class="property-card__img"
-              src="src/assets/placeholders/contact-protection-house.jpg"
-              alt=""
-            />
-            <span class="text-caption text-light-muted">МОСКВА · КВАРТИРА</span>
-            <div class="property-card__card">
-              <h4 class="text-body text-white">
-                Квартира с панорамными окнами
-              </h4>
-              <p class="text-card text-orange">18 900 000 ₽</p>
-            </div>
-            <p class="text-caption text-ink">72 м² 2 комнаты 15 этаж</p>
-            <p class="text-caption text-ink">Личный номер не опубликован</p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-              >Написать продавцу ↗</a
+        <div class="container interactive-story__inner">
+          <header class="interactive-story__head">
+            <span
+              class="text-caption text-orange interactive-story__eyebrow"
+              >SUPERBAZA / ИНТЕРАКТИВНАЯ ИСТОРИЯ</span
             >
-          </article>
-          <span class="text-card">Карточка открыта</span>
-          <span class="text-body text-muted"
-            >Контактные данные — под защитой</span
-          >
-          <div class="card">
-            <p class="text-card">Покажи объект. Сохрани личный контакт.</p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
+            <h2 class="text-heading text-white interactive-story__title">
+              Один объект.
+              <span class="interactive-story__title-accent">Три момента.</span>
+            </h2>
+            <p class="text-body text-muted interactive-story__lead">
+              Видеосценарий — в деталях. Прокручивай или выбери этап.
+            </p>
+          </header>
+
+          <div class="interactive-story__layout">
+            <div class="interactive-story__story">
+              <span class="interactive-story__topline"
+                >ОТ ОБЪЯВЛЕНИЯ ДО ОБРАЩЕНИЯ</span
+              >
+              <div class="interactive-story__counter">
+                <span class="interactive-story__counter-index">01</span>
+                <span class="interactive-story__counter-total">/ 03</span>
+              </div>
+              <span class="interactive-story__label"
+                >ШАГ 01 / ОБЪЯВЛЕНИЕ</span
+              >
+              <h3 class="interactive-story__story-title">
+                В центре внимания недвижимость.
+              </h3>
+              <p class="interactive-story__desc">
+                Фотографии, цена и характеристики помогают покупателю узнать
+                объект. Номер остаётся скрытым.
+              </p>
+              <ol class="interactive-story__steps">
+                <li class="interactive-story__step">
+                  <button
+                    type="button"
+                    class="interactive-story__step-btn"
+                    data-step="01"
+                    aria-current="step"
+                  >
+                    <span class="interactive-story__step-num">01</span>
+                    Объект
+                  </button>
+                </li>
+                <li class="interactive-story__step">
+                  <button
+                    type="button"
+                    class="interactive-story__step-btn"
+                    data-step="02"
+                  >
+                    <span class="interactive-story__step-num">02</span>
+                    Запрос
+                  </button>
+                </li>
+                <li class="interactive-story__step">
+                  <button
+                    type="button"
+                    class="interactive-story__step-btn"
+                    data-step="03"
+                  >
+                    <span class="interactive-story__step-num">03</span>
+                    Кабинет
+                  </button>
+                </li>
+              </ol>
+              <span class="interactive-story__smallprint"
+                >ПРОКРУЧИВАЙ ВНИЗ / ИЛИ ВЫБЕРИ ЭТАП</span
+              >
+            </div>
+
+            <div class="interactive-story__visual">
+              <div class="sb-story__halo" aria-hidden="true"></div>
+              <div class="sb-story">
+                <span class="sb-story__topline"
+                  >SUPERBAZA / PRODUCT STORY</span
+                >
+                <div class="sb-story__phone">
+                  <div class="sb-story__statusbar" aria-hidden="true">
+                    <span class="sb-story__status-dots">
+                      <span class="sb-story__status-dot"></span>
+                      <span class="sb-story__status-dot"></span>
+                      <span class="sb-story__status-dot"></span>
+                    </span>
+                    <span class="sb-story__status-value">100%</span>
+                  </div>
+                  <div class="sb-story__media">
+                    <img
+                      class="sb-story__img"
+                      src="src/assets/placeholders/publish-apartment.jpg"
+                      alt="Квартира с панорамными окнами"
+                    />
+                    <span class="sb-story__badge">01 / 08</span>
+                  </div>
+                  <div class="sb-story__body">
+                    <span class="sb-story__overline"
+                      >МОСКВА · КВАРТИРА</span
+                    >
+                    <div class="sb-story__summary">
+                      <h4 class="sb-story__title">
+                        Квартира с панорамными окнами
+                      </h4>
+                      <p class="sb-story__price">18 900 000 ₽</p>
+                    </div>
+                    <ul class="sb-story__stats">
+                      <li>72 м²</li>
+                      <li>2 комнаты</li>
+                      <li>15 этаж</li>
+                    </ul>
+                    <p class="sb-story__protect">
+                      <svg
+                        class="sb-story__protect-icon"
+                        width="14"
+                        height="14"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <use href="#icon-lock" />
+                      </svg>
+                      Личный номер не опубликован
+                    </p>
+                    <a
+                      href="https://super-baza.ru/login-user"
+                      class="btn btn--cta sb-story__button"
+                      >Написать продавцу ↗</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sb-story__corner">
+                <span class="sb-story__corner-mark">
+                  <svg
+                    class="sb-story__corner-icon"
+                    width="20"
+                    height="20"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-shield" />
+                  </svg>
+                </span>
+                <span class="sb-story__corner-title">Карточка открыта</span>
+                <span class="sb-story__corner-text"
+                  >Контактные данные — под защитой</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="interactive-story__final">
+            <p class="interactive-story__final-title">
+              Покажи объект.
+              <span class="interactive-story__final-accent"
+                >Сохрани личный контакт.</span
+              >
+            </p>
+            <a
+              href="https://super-baza.ru/login-user"
+              class="btn btn--cta interactive-story__final-btn"
               >Разместить объявление →</a
             >
           </div>
         </div>
       </section>
 
-      <section class="section section--category category">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted"
-            >04 / ДЛЯ ЛЮБОЙ НЕДВИЖИМОСТИ</span
-          >
-          <h2 class="text-heading">У каждого объекта есть свой покупатель.</h2>
-          <p class="text-body">Выбери категорию. Всё остальное — по шагам.</p>
-          <div class="category-row">
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-apartment.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Квартиры</span
+      <section id="category" class="section section--category category">
+        <div class="container category__inner">
+          <div class="category__head">
+            <span class="category__eyebrow">04 / ДЛЯ ЛЮБОЙ НЕДВИЖИМОСТИ</span>
+            <h2 class="category__title">
+              У каждого объекта есть свой покупатель.
+            </h2>
+            <p class="category__lead">
+              Выбери категорию. Всё остальное — по шагам.
+            </p>
+          </div>
+          <div class="category__grid">
+            <a
+              class="category__tile category__tile--apartment"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-apartment.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Квартиры</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
                   >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Новостройки и вторичное жильё
-                </figcaption>
-              </figure>
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption"
+                >Новостройки и вторичное жильё</span
+              >
             </a>
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-house.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Дома</span
+            <a
+              class="category__tile category__tile--house"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-house.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Дома</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
                   >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Дома и коттеджи
-                </figcaption>
-              </figure>
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption">Дома и коттеджи</span>
+            </a>
+            <a
+              class="category__tile category__tile--plot"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-sector.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Участки</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption"
+                >Земля для твоих планов</span
+              >
+            </a>
+            <a
+              class="category__tile category__tile--commerce"
+              href="https://super-baza.ru/login-user"
+            >
+              <div class="category__tile-card">
+                <img
+                  class="category__tile-img"
+                  src="src/assets/placeholders/category-commerce.jpg"
+                  alt=""
+                />
+                <span class="category__tile-title">Коммерция</span>
+                <span class="category__tile-arrow" aria-hidden="true">
+                  <svg
+                    class="category__tile-arrow-icon"
+                    width="23"
+                    height="23"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-arrow" />
+                  </svg>
+                </span>
+              </div>
+              <span class="category__tile-caption"
+                >Помещения для бизнеса</span
+              >
             </a>
           </div>
-          <div class="category-row">
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-sector.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Участки</span
-                  >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Земля для твоих планов
-                </figcaption>
-              </figure>
-            </a>
-            <a href="https://super-baza.ru/login-user ">
-              <figure class="category-card">
-                <div class="category-card__media">
-                  <img
-                    class="category-card__media-image"
-                    src="src/assets/placeholders/category-commerce.jpg"
-                    alt=""
-                  />
-                  <span class="category-card__media-caption text-card"
-                    >Коммерция</span
-                  >
-                </div>
-                <figcaption class="text-caption text-light-muted">
-                  Помещения для бизнеса
-                </figcaption>
-              </figure>
-            </a>
-          </div>
-          <p class="text-caption text-light-muted">
-            Выбор категории открывает первый шаг размещения.
+          <p class="category__note">
+            <svg
+              class="category__note-icon"
+              width="18"
+              height="18"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <use href="#icon-edit" />
+            </svg>
+            <span>Выбор категории ведёт на страницу входа.</span>
           </p>
         </div>
       </section>
-      <section class="section section--listing-preview listing-preview">
-        <div class="container stack">
-          <span class="text-kicker text-orange"
-            >05 / ОТ ФОТОГРАФИИ — К ИНТЕРЕСУ</span
-          >
-          <span class="text-caption text-muted">КАК ВИДИТ ПОКУПАТЕЛЬ</span>
-          <h2 class="text-heading">Сначала влюбляются в объект.</h2>
-          <p class="text-body text-muted">
-            Хорошие фотографии, ясная цена и честное описание помогают человеку
-            представить свою жизнь в новом месте. А твой личный контакт остаётся
-            вне публичной карточки.
-          </p>
-          <img
-            class="listing-preview__img"
-            src="src/assets/placeholders/card-example-image.jpg"
-            alt=""
-          />
-          <p class="text-caption text-muted">
-            Пространство, которое хочется увидеть. Важные детали — с первого
-            взгляда
-          </p>
-          <article class="listing-preview__card">
-            <span class="text-caption text-orange">КАРТОЧКА ОБЪЕКТА</span>
-            <span class="text-caption">♢ Контакт защищён</span>
-            <h3 class="text-body">Квартира · Москва · 72 м²</h3>
-            <p class="text-heading">18 900 000 ₽</p>
-            <p class="text-body text-muted">
-              Панорамные окна · светлая гостиная
-            </p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-              >Разместить похожий объект →</a
-            >
-          </article>
-          <span class="text-caption text-muted"
-            >01 Интерьер 02 Архитектура 03 Загородный дом</span
-          >
+      <section
+        id="listing-preview"
+        class="section section--listing-preview listing-preview"
+      >
+        <div class="container">
+          <div class="listing-preview__inner">
+            <div class="listing-preview__top">
+              <span class="text-kicker text-orange listing-preview__eyebrow"
+                >05 / ОТ ФОТОГРАФИИ — К ИНТЕРЕСУ</span
+              >
+              <span class="listing-preview__label"
+                >ПРИМЕР КАРТОЧКИ ОБЪЕКТА</span
+              >
+            </div>
+            <div class="listing-preview__body">
+              <div class="listing-preview__copy">
+                <span class="listing-preview__sup">КАК ВИДИТ ПОКУПАТЕЛЬ</span>
+                <h2 class="listing-preview__title">
+                  Сначала влюбляются в
+                  <span class="listing-preview__title-accent">объект.</span>
+                </h2>
+                <p class="listing-preview__lead">
+                  Хорошие фотографии, ясная цена и честное описание помогают
+                  человеку представить свою жизнь в новом месте. А твой личный
+                  контакт остаётся вне публичной карточки.
+                </p>
+              </div>
+              <figure class="listing-preview__media">
+                <img
+                  class="listing-preview__img listing-preview__img--next"
+                  src="src/assets/placeholders/card-example-image.jpg"
+                  alt=""
+                />
+                <img
+                  class="listing-preview__img listing-preview__img--current"
+                  src="src/assets/placeholders/card-example-image.jpg"
+                  alt=""
+                />
+              </figure>
+              <div class="listing-preview__visual">
+                <div class="listing-preview__hints">
+                  <span class="listing-preview__hint"
+                    >Пространство, которое хочется увидеть</span
+                  >
+                  <span class="listing-preview__hint"
+                    >Важные детали — с первого взгляда</span
+                  >
+                </div>
+                <article class="listing-preview__card">
+                  <div class="listing-preview__card-top">
+                    <span class="listing-preview__card-eyebrow"
+                      >КАРТОЧКА ОБЪЕКТА</span
+                    >
+                    <span class="listing-preview__card-shield"
+                      >♢ Контакт защищён</span
+                    >
+                  </div>
+                  <p class="listing-preview__card-meta">
+                    Квартира · Москва · 72 м²
+                  </p>
+                  <p class="listing-preview__card-price">18 900 000 ₽</p>
+                  <div class="listing-preview__card-bottom">
+                    <p class="listing-preview__card-desc">
+                      Панорамные окна · светлая гостиная
+                    </p>
+                    <a
+                      href="https://super-baza.ru/login-user"
+                      class="btn btn--cta listing-preview__card-cta"
+                    >
+                      <span>Разместить похожий объект</span>
+                      <svg
+                        class="listing-preview__card-arrow"
+                        width="15"
+                        height="15"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <use href="#icon-arrow" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="listing-preview__scenes">
+              <button
+                type="button"
+                class="listing-preview__scene listing-preview__scene--active"
+                data-scene="interior"
+                aria-selected="true"
+              >
+                <span>01</span>
+                <span>Интерьер</span>
+              </button>
+              <button 
+              type="button" 
+              class="listing-preview__scene" 
+              data-scene="architecture"
+              aria-selected="false">
+                <span>02</span>
+                <span>Архитектура</span>
+              </button>
+              <button 
+              type="button" 
+              class="listing-preview__scene" 
+              data-scene="house"
+              aria-selected="false">
+                <span>03</span>
+                <span>Загородный дом</span>
+              </button>
+            </div>
+          </div>
         </div>
       </section>
       <section class="section section--publish publish">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted"
-            >06 / ТРИ ПРОСТЫХ ШАГА</span
-          >
-          <h2 class="text-heading">От идеи — до объявления.</h2>
-          <p class="text-body">
-            Заполни карточку. Добавь фотографии. Получай обращения.
-          </p>
-          <ol class="stack">
-            <li class="publish__card">
-              <div class="publish__card-title">
-                <span class="publish__card-title-number text-orange">01</span>
-                <h3 class="publish__card-title-caption">Расскажи об объекте</h3>
-              </div>
-              <p class="text-body text-light-muted">
+        <div class="container publish__inner">
+          <div class="publish__head">
+            <div class="publish__intro">
+              <span class="publish__eyebrow text-kicker text-light-muted"
+                >06 / ТРИ ПРОСТЫХ ШАГА</span
+              >
+              <h2 class="publish__title text-heading">
+                От идеи — <span class="publish__title-break"><br /></span>до
+                объявления.
+              </h2>
+            </div>
+            <p class="publish__lead text-body">
+              Заполни карточку. Добавь фотографии. Получай обращения.
+            </p>
+          </div>
+          <ol class="publish__journey">
+            <li class="publish__card publish__card--active">
+              <span class="publish__card-number text-orange">01</span>
+              <span class="publish__card-icon" aria-hidden="true">
+                <img src="src/assets/icons/house.svg" alt="" />
+              </span>
+              <h3 class="publish__card-title">Расскажи об объекте</h3>
+              <p class="publish__card-text">
                 Тип недвижимости, местоположение, параметры и стоимость.
               </p>
             </li>
             <li class="publish__card">
-              <div class="publish__card-title">
-                <span class="publish__card-title-number text-orange">02</span>
-                <h3 class="publish__card-title-caption">Добавь фотографии</h3>
-              </div>
-              <p class="text-body text-light-muted">
+              <span class="publish__card-number text-orange">02</span>
+              <span class="publish__card-icon" aria-hidden="true">
+                <img src="src/assets/icons/upload.svg" alt="" />
+              </span>
+              <h3 class="publish__card-title">Добавь фотографии</h3>
+              <p class="publish__card-text">
                 Покажи пространство, детали и преимущества недвижимости.
               </p>
             </li>
             <li class="publish__card">
-              <div class="publish__card-title">
-                <span class="publish__card-title-number text-orange">03</span>
-                <h3 class="publish__card-title-caption">Получай обращения</h3>
-              </div>
-              <p class="text-body text-light-muted">
+              <span class="publish__card-number text-orange">03</span>
+              <span class="publish__card-icon" aria-hidden="true">
+                <img src="src/assets/icons/comment.svg" alt="" />
+              </span>
+              <h3 class="publish__card-title">Получай обращения</h3>
+              <p class="publish__card-text">
                 Публикуй объявление и общайся через доступные каналы связи.
               </p>
             </li>
           </ol>
-          <img
-            class="publish__img"
-            src="src/assets/placeholders/publish-house.jpg"
-            alt=""
-          />
-          <div class="card card--dark card--large">
-            <span class="text-caption text-orange"
-              >● ПРИМЕР: ОБЪЯВЛЕНИЕ ОПУБЛИКОВАНО</span
-            >
-            <h3 class="text-card">
-              Твой объект уже может увидеть будущий покупатель.
-            </h3>
-            <p class="text-body text-muted">
-              Когда объявление готово, важно не потерять обращение. Для этого
-              есть личный кабинет.
-            </p>
-          </div>
-          <h2 class="text-heading">
-            Собери объявление. Увидь, как оно выглядит.
-          </h2>
-          <p class="text-body text-light-muted">
-            Меняйте параметры и смотрите результат.
-          </p>
-          <form class="publish__form">
-            <span class="text-caption text-light-muted"
-              >ЧЕРНОВИК ОБЪЯВЛЕНИЯ ШАГ 1 / 3</span
-            >
-            <label class="text-card" for="type">Тип объекта</label>
-            <select class="publish__form-select" name="type" id="type">
-              <option value="">Выберите тип из списка</option>
-              <option value="apartment">Квартира</option>
-              <option value="house">Дом</option>
-              <option value="sector">Участок</option>
-              <option value="commerce">Коммерция</option>
-            </select>
-            <label class="text-caption text-light-muted" for="city"
-              >Город или район</label
-            >
-            <input
-              class="publish__form-input"
-              type="text"
-              name="city"
-              id="city"
-              placeholder="Москва"
-            />
-            <label class="text-caption text-light-muted" for="price"
-              >Цена, ₽</label
-            >
-            <input
-              class="publish__form-input"
-              type="text"
-              name="price"
-              id="price"
-              placeholder="18 900 000"
-            />
-            <p class="text-caption text-light-muted">
-              Личный номер не показывается в примере объявления.
-            </p>
-            <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-              >Продолжить оформление →</a
-            >
-          </form>
-          <article class="property-card property-card--white">
-            <span class="text-caption text-light-muted"
-              >ПРЕДПРОСМОТР ОБЪЯВЛЕНИЯ ● ЧЕРНОВИК</span
-            >
+          <div class="publish__visual">
             <img
-              class="publish__img"
-              src="src/assets/placeholders/publish-apartment.jpg"
+              class="publish__visual-img"
+              src="src/assets/placeholders/publish-house.jpg"
               alt=""
             />
-            <span class="text-caption text-light-muted"
-              >Москва · Карточка объявления</span
-            >
-            <div class="property-card__card">
-              <h3 class="text-body text-white">
-                Квартира с панорамными окнами
+            <div class="publish__visual-card">
+              <span class="publish__visual-eyebrow"
+                >ПРИМЕР: ОБЪЯВЛЕНИЕ ОПУБЛИКОВАНО</span
+              >
+              <h3 class="publish__visual-title">
+                Твой объект уже может увидеть будущий покупатель.
               </h3>
-              <p class="text-card text-orange">18 900 000 ₽</p>
+              <p class="publish__visual-text">
+                Когда объявление готово, важно не потерять обращение. Для этого
+                есть личный кабинет.
+              </p>
             </div>
-            <span class="text-caption">Контакт через SUPERBAZA</span>
-          </article>
-          <p class="text-caption text-light-muted">
-            Так покупатель увидит основу твоей карточки после публикации
-          </p>
+          </div>
+          <div class="publish__demo">
+            <div class="publish__demo-head">
+              <div class="publish__demo-intro">
+                <span class="publish__demo-eyebrow"
+                  >06 / ТРИ ПРОСТЫХ ШАГА</span
+                >
+                <h2 class="publish__demo-title">
+                  Собери объявление.
+                  <span class="publish__demo-title-accent"
+                    >Увидь, как оно выглядит.</span
+                  >
+                </h2>
+              </div>
+              <p class="publish__demo-lead">
+                Меняйте параметры и смотрите результат.
+              </p>
+            </div>
+            <div class="publish__composer">
+              <form class="publish__form">
+                <div class="publish__form-meta">
+                  <span>ЧЕРНОВИК ОБЪЯВЛЕНИЯ</span>
+                  <span>ШАГ 1 / 3</span>
+                </div>
+                <fieldset class="publish__type">
+                  <legend class="publish__label">Тип объекта</legend>
+                  <div class="publish__type-options">
+                    <label class="publish__type-option">
+                      <input
+                        class="publish__type-input visually-hidden"
+                        type="radio"
+                        name="type"
+                        value="apartment"
+                        checked
+                      />
+                      <span class="publish__type-chip">Квартира</span>
+                    </label>
+                    <label class="publish__type-option">
+                      <input
+                        class="publish__type-input visually-hidden"
+                        type="radio"
+                        name="type"
+                        value="house"
+                      />
+                      <span class="publish__type-chip">Дом</span>
+                    </label>
+                    <label class="publish__type-option">
+                      <input
+                        class="publish__type-input visually-hidden"
+                        type="radio"
+                        name="type"
+                        value="sector"
+                      />
+                      <span class="publish__type-chip">Участок</span>
+                    </label>
+                    <label class="publish__type-option">
+                      <input
+                        class="publish__type-input visually-hidden"
+                        type="radio"
+                        name="type"
+                        value="commerce"
+                      />
+                      <span class="publish__type-chip">Коммерция</span>
+                    </label>
+                  </div>
+                </fieldset>
+                <div class="publish__fields">
+                  <div class="publish__field-group">
+                    <label class="publish__label" for="publish-city"
+                      >Город или район</label
+                    >
+                    <input
+                      class="publish__field"
+                      type="text"
+                      name="city"
+                      id="publish-city"
+                      placeholder="Москва"
+                      maxlength="30"
+                    />
+                  </div>
+                  <div class="publish__field-group">
+                    <label class="publish__label" for="publish-price"
+                      >Цена, ₽</label
+                    >
+                    <input
+                      class="publish__field"
+                      type="text"
+                      name="price"
+                      id="publish-price"
+                      placeholder="18 900 000"
+                    />
+                  </div>
+                </div>
+                <p class="publish__note">
+                  <svg
+                    class="publish__note-icon"
+                    width="18"
+                    height="18"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-lock" />
+                  </svg>
+                  <span
+                    >Личный номер не показывается в примере объявления.</span
+                  >
+                </p>
+                <a
+                  href="https://super-baza.ru/login-user"
+                  class="btn publish__submit"
+                >
+                  <span>Продолжить оформление</span>
+                  <svg
+                    class="publish__submit-icon"
+                    width="17"
+                    height="17"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <use href="#icon-arrow" />
+                  </svg>
+                </a>
+              </form>
+              <div class="publish__preview">
+                <div class="publish__preview-head">
+                  <span class="publish__preview-caption"
+                    >ПРЕДПРОСМОТР ОБЪЯВЛЕНИЯ</span
+                  >
+                  <span class="publish__preview-draft">ЧЕРНОВИК</span>
+                </div>
+                <article class="publish__preview-card">
+                  <div class="publish__preview-media">
+                    <img
+                      class="publish__preview-img"
+                      src="src/assets/placeholders/publish-apartment.jpg"
+                      alt=""
+                    />
+                    <span class="publish__photo-badge">ФОТО 01 / 08</span>
+                  </div>
+                  <div class="publish__preview-body">
+                    <span class="publish__preview-location"
+                      >Москва · Карточка объявления</span
+                    >
+                    <div class="publish__summary">
+                      <h3 class="publish__summary-title">
+                        Квартира с панорамными окнами
+                      </h3>
+                      <p class="publish__summary-price">18 900 000 ₽</p>
+                    </div>
+                    <div class="publish__preview-footer">
+                      <span class="publish__preview-contact">
+                        <svg
+                          class="publish__preview-shield"
+                          width="15"
+                          height="15"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <use href="#icon-shield" />
+                        </svg>
+                        <span>Контакт через SUPERBAZA</span>
+                      </span>
+                      <span class="publish__preview-card-draft"
+                        >ЧЕРНОВИК</span
+                      >
+                    </div>
+                  </div>
+                </article>
+                <p class="publish__preview-note">
+                  Так покупатель увидит основу твоей карточки после публикации
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
       <section class="section section--dashboard dashboard">
-        <div class="container stack">
-          <span class="text-kicker text-orange">07 / ЛИЧНЫЙ КАБИНЕТ</span>
-          <h2 class="text-heading">Объявления — твои. Порядок — тоже.</h2>
-          <p class="text-body text-muted">
-            Объявления и обращения — в одном месте.
-          </p>
-          <p class="text-card">Не просто публикация. Удобная работа дальше.</p>
-          <p class="text-body text-muted">Всё важное — на одном экране.</p>
-          <ul class="stack">
-            <li class="text-body">Изменение цены и описания</li>
-            <li class="text-body">Статусы размещённых объектов</li>
-            <li class="text-body">Обращения по объявлению</li>
-          </ul>
+        <div class="container">
+          <div class="dashboard__head">
+            <div class="dashboard__intro">
+              <span class="text-kicker text-orange dashboard__kicker"
+                >07 / ЛИЧНЫЙ КАБИНЕТ</span
+              >
+              <h2 class="text-heading dashboard__title">
+                <span class="dashboard__title-line"
+                  >Объявления — твои.</span
+                >
+                <span
+                  class="dashboard__title-line dashboard__title-line--accent"
+                  >Порядок — тоже.</span
+                >
+              </h2>
+            </div>
+            <p class="text-body text-muted dashboard__lead">
+              Объявления и обращения — в одном месте.
+            </p>
+          </div>
 
-          <div class="dashboard-preview stack stack--compact">
-            <span class="text-caption text-orange"
-              >SUPERBAZA / РАБОЧЕЕ ПРОСТРАНСТВО</span
-            >
-            <h3 class="text-card">Личный кабинет</h3>
-            <span class="text-body">Объявления 2 Обращения</span>
-            <h3 class="text-card">Мои объявления</h3>
-            <div class="card card--dark">
-              <span class="text-caption text-muted">Размещение</span>
-              <p class="text-card">Активно</p>
-            </div>
-            <div class="card card--dark">
-              <span class="text-caption text-muted">Обращения</span>
-              <p class="text-card">В одном месте</p>
-            </div>
-            <div class="card card--dark">
-              <span class="text-caption text-muted">Контакт</span>
-              <p class="text-card">Защищён</p>
-            </div>
-            <div class="dashboard-preview__ad">
-              <img
-                class="dashboard-preview__ad-img"
-                src="src/assets/placeholders/category-apartment.jpg"
-                alt=""
-              />
-              <div class="dashboard-preview__ad-row">
-                <h4 class="text-body">Квартира с панорамными окнами</h4>
-                <p class="text-caption text-green">Активно</p>
+          <div class="dashboard__body">
+            <div class="dashboard__copy">
+              <div class="dashboard__copy-head">
+                <h3 class="text-card dashboard__subtitle">
+                  <span>Не просто публикация.</span>
+                  <span>Удобная работа дальше.</span>
+                </h3>
+                <p class="text-body text-muted dashboard__copy-text">
+                  Всё важное — на одном экране.
+                </p>
               </div>
-              <span class="text-caption text-muted"
-                >Москва · 72 м² · 2 комнаты</span
-              >
-              <p class="text-card">18 900 000 ₽</p>
+
+              <ul class="dashboard__features">
+                <li class="dashboard__feature">
+                  <svg
+                    class="dashboard__feature-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-edit" />
+                  </svg>
+                  <span>Изменение цены и описания</span>
+                </li>
+                <li class="dashboard__feature">
+                  <svg
+                    class="dashboard__feature-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-grid" />
+                  </svg>
+                  <span>Статусы размещённых объектов</span>
+                </li>
+                <li class="dashboard__feature">
+                  <svg
+                    class="dashboard__feature-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <use href="#icon-message" />
+                  </svg>
+                  <span>Обращения по объявлению</span>
+                </li>
+              </ul>
             </div>
-            <div class="dashboard-preview__ad">
-              <img
-                class="dashboard-preview__ad-img"
-                src="src/assets/placeholders/category-house.jpg"
-                alt=""
-              />
-              <div class="dashboard-preview__ad-row">
-                <h4 class="text-body">Загородный дом</h4>
-                <p class="text-caption text-green">Черновик</p>
+
+            <div class="dashboard__visual">
+              <div class="dashboard__visual-head">
+                <span class="dashboard__eyebrow"
+                  >SUPERBAZA / РАБОЧЕЕ ПРОСТРАНСТВО</span
+                >
+                <span class="dashboard__preview-mark">
+                  <span class="dashboard__preview-dot"></span>
+                  ПРЕДПРОСМОТР
+                </span>
               </div>
-              <span class="text-caption text-muted"
-                >Московская область · 180 м²</span
-              >
-              <p class="text-card">24 500 000 ₽</p>
-            </div>
-            <div class="card card--dark">
-              <h4 class="text-card text-orange">Новое обращение 14:26</h4>
-              <p class="text-body">Можно посмотреть квартиру?</p>
+
+              <div class="dashboard__workspace">
+                <div class="dashboard__panel-head">
+                  <div class="dashboard__brand">
+                    <img
+                      class="dashboard__brand-logo"
+                      src="src/assets/icons/logo-superbaza-original.svg"
+                      alt=""
+                    />
+                    <span class="dashboard__brand-title"
+                      >Личный кабинет</span
+                    >
+                  </div>
+                  <span class="dashboard__panel-label"
+                    >КАРТОЧКА ОБЪЕКТА</span
+                  >
+                </div>
+
+                <div class="dashboard__tabs">
+                  <button
+                    class="dashboard__tab dashboard__tab--active"
+                    type="button"
+                  >
+                    <span
+                      >Объявления<span class="dashboard__tab-colon"
+                        >:</span
+                      ></span
+                    >
+                    <span class="dashboard__tab-count">2</span>
+                  </button>
+                  <button class="dashboard__tab" type="button">
+                    <span>Обращения</span>
+                    <span class="dashboard__tab-dot dashboard__tab-dot--active"></span>
+                  </button>
+                </div>
+
+                <div class="dashboard__panel dashboard__panel--active">
+                  <div class="dashboard__panel-title-row">
+                    <h4 class="dashboard__panel-title">Мои объявления</h4>
+                    <span class="dashboard__online">
+                      <span class="dashboard__online-dot"></span>
+                      На связи
+                    </span>
+                  </div>
+
+                  <div class="dashboard__stats">
+                    <div class="dashboard__stat">
+                      <span class="dashboard__stat-label">Размещение</span>
+                      <span class="dashboard__stat-value">Активно</span>
+                    </div>
+                    <div class="dashboard__stat">
+                      <span class="dashboard__stat-label">Обращения</span>
+                      <span class="dashboard__stat-value"
+                        >В одном месте</span
+                      >
+                    </div>
+                    <div class="dashboard__stat dashboard__stat--active">
+                      <span class="dashboard__stat-label">Контакт</span>
+                      <span class="dashboard__stat-value">Защищён</span>
+                    </div>
+                  </div>
+
+                  <ul class="dashboard__listings">
+                    <li class="dashboard__listing">
+                      <img
+                        class="dashboard__listing-thumb"
+                        src="src/assets/placeholders/category-apartment.jpg"
+                        alt=""
+                      />
+                      <div class="dashboard__listing-content">
+                        <div class="dashboard__listing-head">
+                          <h5 class="dashboard__listing-title">
+                            Квартира с панорамными окнами
+                          </h5>
+                          <span
+                            class="dashboard__badge dashboard__badge--active"
+                            >Активно</span
+                          >
+                        </div>
+                        <p class="dashboard__listing-meta">
+                          Москва · 72 м² · 2 комнаты
+                        </p>
+                        <p class="dashboard__listing-price">18 900 000 ₽</p>
+                      </div>
+                    </li>
+                    <li class="dashboard__listing">
+                      <img
+                        class="dashboard__listing-thumb"
+                        src="src/assets/placeholders/category-house.jpg"
+                        alt=""
+                      />
+                      <div class="dashboard__listing-content">
+                        <div class="dashboard__listing-head">
+                          <h5 class="dashboard__listing-title">
+                            Загородный дом
+                          </h5>
+                          <span
+                            class="dashboard__badge dashboard__badge--draft"
+                            >Черновик</span
+                          >
+                        </div>
+                        <p class="dashboard__listing-meta">
+                          Московская область · 180 м²
+                        </p>
+                        <p class="dashboard__listing-price">24 500 000 ₽</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="dashboard__panel">
+                  <div class="dashboard__panel-title-row">
+                    <h4 class="dashboard__panel-title">Обращения</h4>
+                    <span class="dashboard__online">
+                      <span class="dashboard__online-dot"></span>
+                      На связи
+                    </span>
+                  </div>
+
+                  <ul class="dashboard__requests">
+                    <li class="dashboard__request">
+                      <span class="dashboard__request-dot"></span>
+                      <div class="dashboard__request-body">
+                        <p class="dashboard__request-title">
+                          Новое обращение
+                        </p>
+                        <p class="dashboard__request-text">
+                          Можно посмотреть квартиру?
+                        </p>
+                      </div>
+                      <span class="dashboard__request-time">14:26</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <aside class="dashboard__inbox">
+                  <span class="dashboard__inbox-dot"></span>
+                  <div class="dashboard__inbox-body">
+                    <div class="dashboard__inbox-head">
+                      <span class="dashboard__inbox-title"
+                        >Новое обращение</span
+                      >
+                      <span class="dashboard__inbox-time">14:26</span>
+                    </div>
+                    <p class="dashboard__inbox-text">
+                      Можно посмотреть квартиру?
+                    </p>
+                  </div>
+                </aside>
+              </div>
             </div>
           </div>
         </div>
       </section>
-      <section class="section section--questions questions">
-        <div class="container stack">
-          <span class="text-kicker text-light-muted"
-            >08 / ВОПРОСЫ И ОТВЕТЫ</span
-          >
-          <h2 class="text-heading">Всё понятно. Без мелкого шрифта.</h2>
-          <p class="text-body">
-            Короткие ответы на вопросы, которые возникают перед первой
-            публикацией.
-          </p>
-          <div class="questions-card">
-            <h3 class="text-card">
-              Мой личный номер будет виден в объявлении?
-            </h3>
-            <p class="text-body text-light-muted">
-              В концепции SUPERBAZA номер не публикуется открыто в карточке
-              объекта. Способ связи покупателя с собственником должен быть
-              организован через платформу.
+      <section id="questions" class="section section--questions questions">
+        <div class="container stack questions__layout">
+          <div class="stack questions__copy">
+            <span class="text-kicker text-light-muted questions__eyebrow"
+              >08 / ВОПРОСЫ И ОТВЕТЫ</span
+            >
+            <h2 class="text-heading questions__title">
+              Всё понятно. Без мелкого шрифта.
+            </h2>
+            <p class="text-body questions__lead">
+              Короткие ответы на вопросы, которые возникают перед первой
+              публикацией.
             </p>
           </div>
-          <div class="questions-card">
-            <div class="questions-card__header">
-              <h3 class="text-body">Какие объекты можно разместить?</h3>
-              <div class="questions-card__header-toggle">+</div>
-            </div>
-          </div>
-          <div class="questions-card">
-            <div class="questions-card__header">
-              <h3 class="text-body">
-                Могу ли я изменить объявление после публикации?
-              </h3>
-              <div class="questions-card__header-toggle">+</div>
-            </div>
-          </div>
-          <div class="questions-card">
-            <div class="questions-card__header">
-              <h3 class="text-body">Сколько стоит размещение?</h3>
-              <div class="questions-card__header-toggle">+</div>
-            </div>
+          <div class="stack questions__list">
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">
+                  Мой личный номер будет виден в объявлении?
+                </h3>
+
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+              <p class="questions-card__answer text-body text-light-muted">
+                В концепции SUPERBAZA номер не публикуется открыто в карточке
+                объекта. Способ связи покупателя с собственником должен быть
+                организован через платформу.
+              </p>
+            </details>
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">Какие объекты можно разместить?</h3>
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+            </details>
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">
+                  Могу ли я изменить объявление после публикации?
+                </h3>
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+            </details>
+            <details class="questions-card">
+              <summary class="questions-card__header">
+                <h3 class="text-card">Сколько стоит размещение?</h3>
+                <span class="questions-card__header-toggle">
+                  <span class="questions-card__header-toggle-line"></span>
+                  <span class="questions-card__header-toggle-line"></span>
+                </span>
+              </summary>
+            </details>
           </div>
         </div>
       </section>
       <section class="section section--brand-ribbon brand-ribbon">
-        <div class="container stack">
-          <span class="text-kicker">МЕСТО, ГДЕ ПРОДАЮТ НЕДВИЖИМОСТЬ</span>
-          <h2 class="text-heading">На виду объект. Не номер.</h2>
+        <div class="container stack brand-ribbon__inner">
+          <span class="text-caption brand-ribbon__label"
+            >МЕСТО, ГДЕ ПРОДАЮТ НЕДВИЖИМОСТЬ</span
+          >
+          <h2 class="text-heading brand-ribbon__title">
+            На виду <span class="brand-ribbon__accent">объект.</span>
+            <span class="brand-ribbon__title-line">Не номер.</span>
+          </h2>
+          <img
+            class="brand-ribbon__logo"
+            src="src/assets/icons/logo-superbaza-original.svg"
+            alt=""
+          />
         </div>
       </section>
       <section class="section section--final final">
-        <div class="container stack">
-          <span class="text-kicker text-orange">ТВОЙ СЛЕДУЮЩИЙ ШАГ</span>
-          <h2 class="text-heading">Хорошую недвижимость должны заметить.</h2>
-          <h2 class="text-heading text-orange">А твой номер — нет.</h2>
-          <p class="text-body text-muted">
-            Начни с объекта. Покажи его сильные стороны и получай обращения в
-            удобном формате.
-          </p>
-          <a href="https://super-baza.ru/login-user" class="btn btn--cta"
-            >Разместить объявление →</a
-          >
+        <div class="container stack final__inner">
+          <div class="final__content">
+            <span class="text-kicker text-orange">ТВОЙ СЛЕДУЮЩИЙ ШАГ</span>
+            <h2 class="text-heading text-heading--xl final__title">
+              <span class="final__title-line">Хорошую недвижимость</span>
+              <span class="final__title-line"
+                >должны <span class="final__accent">заметить.</span></span
+              >
+            </h2>
+            <h2
+              class="text-heading text-heading--xl text-orange final__title-tail"
+            >
+              А твой номер — нет.
+            </h2>
+            <p class="text-body text-muted final__lead">
+              Начни с объекта. Покажи его сильные стороны и получай обращения в
+              удобном формате.
+            </p>
+            <a
+              href="https://super-baza.ru/login-user"
+              class="btn btn--cta final__cta"
+              >Разместить объявление
+              <span class="final__cta-arrow">→</span></a
+            >
+          </div>
           <img
             class="final__img"
             src="src/assets/placeholders/hero-house.jpg"
@@ -830,10 +1913,10 @@
                 alt=""
               />
             </a>
-            <nav>
-              <a class="text-body text-white" href="">Преимущества</a>
-              <a class="text-body text-white" href="">Защита</a>
-              <a class="text-body text-white" href="">Вопросы</a>
+            <nav class="footer__nav">
+              <a class="text-body text-white" href="#advantage">Преимущества</a>
+              <a class="text-body text-white" href="#contact-protection">Защита</a>
+              <a class="text-body text-white" href="#questions">Вопросы</a>
             </nav>
             <span class="text-caption text-muted">© SUPERBAZA</span>
           </footer>
