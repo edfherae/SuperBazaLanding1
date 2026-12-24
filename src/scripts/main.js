@@ -8,7 +8,7 @@ window.addEventListener("scroll", handleScroll);
 const isMenuOpen = () => header.classList.contains("is-menu-open");
 const setMenu = (open) => {
   header.classList.toggle("is-menu-open", open);
-  document.body.classList.toggle("no-scroll", open);
+  document.documentElement.classList.toggle("no-scroll", open);
 };
 
 const desktop = window.matchMedia("(min-width: 1200px)");
