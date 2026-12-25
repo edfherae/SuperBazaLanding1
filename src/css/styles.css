@@ -1902,7 +1902,7 @@ select {
     color: var(--white);
   }
   .object-story__counter-total {
-    font: var(--fw-regular) 18px/24px var(--font-family);
+    font: var(--fw-medium) 14px/18px var(--font-family);
     letter-spacing: 1.68px;
     color: var(--light-muted);
   }
@@ -2458,7 +2458,7 @@ select {
     margin-inline: 0;
   }
   .reels-gallery .video-card__meta {
-    font: 400 12px/20px var(--font-family);
+    font: 500 12px/15px var(--font-family);
   }
   .reels-gallery .video-card__header .video-card__meta {
     letter-spacing: 1.08px;
@@ -2649,7 +2649,7 @@ select {
   }
   .reels__node-number {
     flex: none;
-    font: 500 42px/52px var(--font-family);
+    font: 500 31px/39px var(--font-family);
     letter-spacing: -2.17px;
     color: #889eb2;
   }
@@ -3205,6 +3205,7 @@ select {
   }
   .sb-story__button {
     height: 60px;
+    font: 500 12px/15px var(--font-family);
     letter-spacing: -0.21px;
   }
   .sb-story__corner {
