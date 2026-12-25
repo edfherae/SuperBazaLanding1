@@ -866,7 +866,7 @@ select {
   }
   .brand-bridge__kicker {
     font: var(--font-kicker-desktop);
-    letter-spacing: -0.21px;
+    letter-spacing: 0.48px;
   }
   .brand-bridge__title-line {
     font: var(--font-heading-desktop);
@@ -896,6 +896,9 @@ select {
     display: flex;
     flex-direction: column;
     justify-content: center;
+  }
+  .brand-bridge__sign-text {
+    letter-spacing: 1.44px;
   }
 }
 
@@ -1084,10 +1087,12 @@ select {
   .advantage__media-card-title {
     font: var(--font-caption-desktop);
     font-weight: var(--fw-medium);
+    letter-spacing: -0.21px;
     color: var(--ink);
   }
   .advantage__media-card-text {
     font: var(--font-caption-mobile);
+    letter-spacing: -0.21px;
     color: var(--light-muted);
   }
   .advantage__cards {
@@ -1630,7 +1635,7 @@ select {
   .contact-protection__flow-step-title {
     margin-top: 8px;
     font: 500 14px/18px var(--font-family);
-    letter-spacing: 0.7px;
+    letter-spacing: 0.98px;
     color: #edf4fa;
   }
   .contact-protection__flow-text {
@@ -1898,7 +1903,7 @@ select {
   }
   .object-story__counter-total {
     font: var(--fw-regular) 18px/24px var(--font-family);
-    letter-spacing: -0.21px;
+    letter-spacing: 1.68px;
     color: var(--light-muted);
   }
   .object-story__steps {
@@ -1920,7 +1925,6 @@ select {
     background-color: var(--surface);
     color: var(--white);
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 0.21px;
     white-space: nowrap;
     transition:
       background-color 200ms ease,
@@ -1949,7 +1953,7 @@ select {
     width: 100%;
     margin-top: 33px;
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.56px;
     text-align: center;
     color: var(--light-muted);
   }
@@ -1971,11 +1975,10 @@ select {
     height: 20px;
     padding: 0 2.6%;
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 0.48px;
     color: var(--white);
   }
   .object-story__panel-meta {
-    letter-spacing: 0.6px;
+    letter-spacing: 1.2px;
     color: var(--muted);
   }
   .object-story__screen {
@@ -2000,7 +2003,7 @@ select {
     background-color: rgba(10, 17, 28, 0.45);
     color: var(--white);
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 1.2px;
+    letter-spacing: 1.44px;
   }
   .object-story__watch {
     position: absolute;
@@ -2011,7 +2014,6 @@ select {
     padding: 0 16px;
     border-radius: 10px;
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 0.21px;
     color: var(--white);
   }
   .object-story__watch:focus-visible {
@@ -2037,12 +2039,13 @@ select {
   }
   .object-story__panel-caption {
     font: var(--fw-regular) 12px/15px var(--font-family);
-    letter-spacing: 0.72px;
+    letter-spacing: 1.2px;
     color: var(--muted);
   }
   .object-story__panel-percent {
     display: inline;
     font: var(--fw-regular) 12px/15px var(--font-family);
+    letter-spacing: 1.2px;
     color: var(--muted);
   }
   .object-story__journey {
@@ -2054,7 +2057,7 @@ select {
   }
   .object-story__journey-label {
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.92px;
     color: var(--muted);
   }
   .object-story__journey-text {
@@ -2062,7 +2065,7 @@ select {
     align-items: center;
     gap: 14px;
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.92px;
     color: var(--muted);
   }
   .object-story__journey-arrow {
@@ -2087,7 +2090,7 @@ select {
   }
   .object-story__cta-kicker {
     font: var(--font-kicker-desktop);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.56px;
     color: var(--orange-on-dark);
   }
   .object-story__cta-title {
@@ -2095,7 +2098,7 @@ select {
     font-weight: var(--fw-medium);
     font-size: clamp(28px, 2.8vw, 40.32px);
     line-height: 1.066;
-    letter-spacing: -1.613px;
+    letter-spacing: -1.6128px;
     color: var(--white);
   }
   .object-story__cta-line {
@@ -2361,12 +2364,11 @@ select {
     align-items: center;
     gap: 12px;
     font: 500 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.74px;
     color: #526470;
   }
   .reels__topbar-item:last-child {
     color: #7f8f99;
-    letter-spacing: 2.04px;
   }
   .reels__topbar-dot {
     flex: none;
@@ -2413,7 +2415,7 @@ select {
     gap: 5px;
     margin-top: 35px;
     font: 500 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.2px;
   }
   .reels__markers-num {
     color: var(--orange-on-light);
@@ -2457,7 +2459,21 @@ select {
   }
   .reels-gallery .video-card__meta {
     font: 400 12px/20px var(--font-family);
-    letter-spacing: -0.21px;
+  }
+  .reels-gallery .video-card__header .video-card__meta {
+    letter-spacing: 1.08px;
+  }
+  .reels-gallery .video-player__hud-text .video-card__meta:first-child {
+    letter-spacing: 1.2px;
+  }
+  .reels-gallery .video-player__hud-text .video-card__meta:last-child {
+    letter-spacing: -0.06px;
+  }
+  .reels-gallery .video-player__card-featured.video-card__meta {
+    letter-spacing: 0.72px;
+  }
+  .reels-gallery .video-card__text > .video-card__meta {
+    letter-spacing: 1.68px;
   }
   .reels-gallery .video-card__title {
     font: 500 16px/20px var(--font-family);
@@ -2538,12 +2554,12 @@ select {
     justify-content: space-between;
     padding: 20px 0 35px;
     font: 500 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.2px;
     color: #7b8a91;
   }
   .reels__panel-link {
     font: 500 14px/20px var(--font-family);
-    letter-spacing: 0.4px;
+    letter-spacing: normal;
     color: var(--orange-on-light);
   }
 
@@ -2589,21 +2605,21 @@ select {
     align-items: flex-end;
     gap: 4px;
     font: var(--font-caption-desktop);
-    letter-spacing: -0.21px;
   }
   .reels__status-label {
     font: 500 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.2px;
     color: #a9bfcc;
   }
   .reels__status-time {
     font: 500 18px/27px var(--font-family);
+    letter-spacing: -0.45px;
     color: var(--orange-on-dark);
   }
   .reels__console-title {
     margin-top: 4px;
     font: 500 41px/46px var(--font-family);
-    letter-spacing: -2.46px;
+    letter-spacing: -1.845px;
     color: #f0f4f8;
   }
   .reels__console-accent {
@@ -2634,7 +2650,7 @@ select {
   .reels__node-number {
     flex: none;
     font: 500 42px/52px var(--font-family);
-    letter-spacing: -3.36px;
+    letter-spacing: -2.17px;
     color: #889eb2;
   }
   .reels__node--active .reels__node-number {
@@ -2648,12 +2664,11 @@ select {
   }
   .reels__node-title {
     font: 500 14px/18px var(--font-family);
-    letter-spacing: 0.98px;
+    letter-spacing: 0.21px;
     color: #e3edf5;
   }
   .reels__node .reels__node-small {
     font: 400 12px/19px var(--font-family);
-    letter-spacing: -0.21px;
     color: #a6b7c6;
   }
   .reels__node:nth-child(-n + 2)::after {
@@ -2695,13 +2710,12 @@ select {
     display: block;
     margin-right: 14px;
     font: 500 12px/20px var(--font-family);
-    letter-spacing: 1px;
     color: var(--orange-on-dark);
     transform: translateY(4px);
   }
   .reels__message {
     font: 500 17px/21px var(--font-family);
-    letter-spacing: -0.21px;
+    letter-spacing: -0.17px;
     color: #f0f4f8;
   }
   .reels__watch {
@@ -3049,12 +3063,13 @@ select {
     margin-top: 12px;
     font: var(--fw-medium) clamp(36px, 4.14vw, 49.68px) / 1.075
       var(--font-family);
-    letter-spacing: -3.23px;
+    letter-spacing: -3.2292px;
   }
   .interactive-story__desc {
     max-width: 375px;
     margin-top: 24px;
     font: var(--fw-regular) 16px/27px var(--font-family);
+    letter-spacing: -0.21px;
   }
   .interactive-story__steps {
     gap: 8px;
@@ -3133,6 +3148,9 @@ select {
   .sb-story__status-dots .sb-story__status-dot:last-child {
     background-color: var(--light-muted);
   }
+  .sb-story__status-value {
+    letter-spacing: -0.21px;
+  }
   .sb-story__img {
     height: 263px;
   }
@@ -3149,6 +3167,7 @@ select {
     background-color: color-mix(in srgb, var(--ink) 55%, transparent);
     color: var(--white);
     font: var(--fw-regular) 12px/15px var(--font-family);
+    letter-spacing: -0.21px;
   }
   .sb-story__body {
     gap: 8px;
@@ -3156,7 +3175,7 @@ select {
   }
   .sb-story__overline {
     font: var(--fw-medium) 12px/15px var(--font-family);
-    letter-spacing: 0.6px;
+    letter-spacing: 0.96px;
   }
   .sb-story__summary {
     gap: 6px;
@@ -3178,12 +3197,15 @@ select {
   .sb-story__stats {
     gap: 16px;
     font: var(--fw-regular) 12px/15px var(--font-family);
+    letter-spacing: -0.21px;
   }
   .sb-story__protect {
     font: var(--fw-regular) 12px/15px var(--font-family);
+    letter-spacing: -0.21px;
   }
   .sb-story__button {
     height: 60px;
+    letter-spacing: -0.21px;
   }
   .sb-story__corner {
     display: none;
@@ -3293,9 +3315,11 @@ select {
   }
   .sb-story__corner-title {
     font: var(--fw-medium) 15px/19px var(--font-family);
+    letter-spacing: -0.3px;
   }
   .sb-story__corner-text {
     font: var(--fw-regular) 12px/19px var(--font-family);
+    letter-spacing: -0.21px;
   }
 }
 
@@ -3446,6 +3470,7 @@ select {
     bottom: -8px;
     width: clamp(230px, 20.2vw, 291px);
     font: var(--fw-regular) 14px/22px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--light-muted);
   }
   .category__grid {
@@ -3529,6 +3554,7 @@ select {
     bottom: 19px;
     z-index: 1;
     font: var(--fw-regular) 12px/19px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--muted);
   }
   .category__tile-arrow {
@@ -3566,6 +3592,7 @@ select {
   .category__note {
     margin-top: 23px;
     font: var(--fw-regular) 12px/15px var(--font-family);
+    letter-spacing: -0.21px;
   }
   .category__note-icon {
     display: block;
@@ -3837,7 +3864,7 @@ select {
   .listing-preview__sup {
     display: block;
     font: var(--fw-medium) 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.8px;
     color: #ffc465;
   }
   .listing-preview__title {
@@ -3855,6 +3882,7 @@ select {
     max-width: clamp(294px, 32.7vw, 471px);
     margin-top: clamp(18px, 2.03vw, 29px);
     font: var(--fw-regular) 14px/24px var(--font-family);
+    letter-spacing: -0.21px;
     color: #c8d5dd;
   }
   .listing-preview__hints {
@@ -3872,6 +3900,7 @@ select {
     border-radius: 25px;
     background-color: rgba(13, 28, 42, 0.68);
     font: var(--fw-regular) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--white);
     white-space: nowrap;
   }
@@ -3924,7 +3953,7 @@ select {
     gap: 9px;
     margin-left: -1px;
     font: var(--fw-regular) 12px/15px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.26px;
     color: #5d6d79;
     white-space: nowrap;
   }
@@ -3945,11 +3974,13 @@ select {
   .listing-preview__card-meta {
     margin-top: clamp(12px, 1.25vw, 18px);
     font: var(--fw-regular) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: #657784;
   }
   .listing-preview__card-price {
     font: var(--fw-medium) clamp(28px, 2.43vw, 35px) / 1.257
       var(--font-family);
+    letter-spacing: -1.75px;
     color: #101821;
   }
   .listing-preview__card-bottom {
@@ -3964,6 +3995,7 @@ select {
   .listing-preview__card-desc {
     max-width: clamp(160px, 13.26vw, 191px);
     font: var(--fw-medium) 12px/17px var(--font-family);
+    letter-spacing: -0.21px;
     color: #536579;
   }
   .listing-preview__card-cta {
@@ -3976,6 +4008,7 @@ select {
     border-radius: 12px;
     font: var(--fw-medium) clamp(11px, 0.84vw, 12px) / 20px
       var(--font-family);
+    letter-spacing: -0.21px;
     white-space: nowrap;
   }
   .listing-preview__scenes {
@@ -4423,7 +4456,7 @@ select {
   .publish__card-number {
     padding-left: 0;
     font: var(--fw-medium) 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.8px;
     color: var(--orange-on-dark);
     white-space: nowrap;
   }
@@ -4499,7 +4532,7 @@ select {
     border-radius: 25px;
     background-color: rgba(255, 255, 255, 0.08);
     font: var(--fw-medium) 12px/19px var(--font-family);
-    letter-spacing: 1.2px;
+    letter-spacing: -0.21px;
     color: var(--green);
   }
   .publish__visual-eyebrow::before {
@@ -4549,7 +4582,7 @@ select {
   .publish__demo-title {
     font: var(--fw-medium) clamp(32px, 2.85vw, 41px) / 46px
       var(--font-family);
-    letter-spacing: -1.9px;
+    letter-spacing: -2.46px;
   }
   .publish__demo-title-accent {
     display: block;
@@ -4584,6 +4617,7 @@ select {
   }
   .publish__label {
     font: var(--fw-medium) 12px/15px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--ink);
   }
   .publish__type .publish__label {
@@ -4624,6 +4658,7 @@ select {
     gap: 9px;
     margin-bottom: 22px;
     font: var(--fw-regular) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: #19906a;
   }
   .publish__note-icon {
@@ -4640,6 +4675,7 @@ select {
     padding: 0 10px 0 18px;
     border-radius: 8px;
     background-color: #142330;
+    letter-spacing: -0.21px;
     color: var(--white);
     white-space: nowrap;
   }
@@ -4662,12 +4698,15 @@ select {
     width: 100%;
     max-width: 446px;
     font: var(--fw-regular) 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.32px;
+  }
+  .publish__preview-caption {
+    letter-spacing: 1.32px;
   }
   .publish__preview-draft {
     gap: 8px;
     font: var(--fw-medium) 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.32px;
     color: #a46c12;
   }
   .publish__preview-draft::before {
@@ -4703,6 +4742,7 @@ select {
     border-radius: 6px;
     background-color: rgba(22, 37, 50, 0.86);
     font: var(--fw-regular) 12px/20px var(--font-family);
+    letter-spacing: 0.48px;
     color: var(--white);
     white-space: nowrap;
   }
@@ -4712,6 +4752,7 @@ select {
   }
   .publish__preview-location {
     font: var(--fw-regular) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--light-muted);
   }
   .publish__summary {
@@ -4738,6 +4779,7 @@ select {
   .publish__preview-contact {
     gap: 5px;
     font: var(--fw-medium) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: #19906a;
     white-space: nowrap;
   }
@@ -4750,7 +4792,7 @@ select {
   .publish__preview-card-draft {
     display: inline-flex;
     font: var(--fw-medium) 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.08px;
     color: #a46c12;
     white-space: nowrap;
   }
@@ -5275,13 +5317,13 @@ select {
   }
   .dashboard__eyebrow {
     font: var(--fw-medium) 12px/20px var(--font-family);
-    letter-spacing: 0.6px;
+    letter-spacing: 1.8px;
     color: var(--muted);
   }
   .dashboard__preview-mark {
     display: inline-flex;
     font: var(--fw-medium) 12px/20px var(--font-family);
-    letter-spacing: 1.44px;
+    letter-spacing: 1.8px;
   }
   .dashboard__workspace {
     position: relative;
@@ -5303,6 +5345,7 @@ select {
   }
   .dashboard__panel-label {
     display: block;
+    letter-spacing: -0.21px;
   }
   .dashboard__tabs {
     height: 54px;
@@ -5345,11 +5388,12 @@ select {
   }
   .dashboard__panel-title {
     font: var(--fw-medium) 17px/21px var(--font-family);
-    letter-spacing: -0.17px;
+    letter-spacing: -0.21px;
     color: var(--ink);
   }
   .dashboard__online {
     display: inline-flex;
+    letter-spacing: -0.21px;
   }
   .dashboard__stats {
     display: grid;
@@ -5366,6 +5410,7 @@ select {
   }
   .dashboard__stat-label {
     font: var(--fw-regular) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
   }
   .dashboard__stat-value {
     font: var(--fw-medium) 20px/25px var(--font-family);
@@ -5428,6 +5473,7 @@ select {
     padding: 0 12px;
     border-radius: 999px;
     font: var(--fw-medium) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
     transform: translateY(-50%);
   }
   .dashboard__badge--active {
@@ -5503,14 +5549,17 @@ select {
   }
   .dashboard__inbox-title {
     font: var(--fw-medium) 13px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--ink);
   }
   .dashboard__inbox-time {
     font: var(--fw-regular) 12px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--light-muted);
   }
   .dashboard__inbox-text {
     font: var(--fw-regular) 13px/20px var(--font-family);
+    letter-spacing: -0.21px;
     color: var(--light-muted);
   }
 }
