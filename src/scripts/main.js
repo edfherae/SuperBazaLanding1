@@ -232,17 +232,17 @@ const listingCardDesc = document.querySelector(".listing-preview__card-desc");
 
 const listingScenesData = {
   "interior": {
-    img: "src/assets/placeholders/card-example-image.jpg",
+    img: "src/assets/images/apartment-interior.jpg",
     lead: "Хорошие фотографии, ясная цена и честное описание помогают человеку представить свою жизнь в новом месте. А твой личный контакт остаётся вне публичной карточки.",
     cardDesc: "Панорамные окна · светлая гостиная"
   },
   "architecture": {
-    img: "src/assets/placeholders/hero-house.jpg",
+    img: "src/assets/images/apartment.jpg",
     lead: "Описание квартиры.",
     cardDesc: "Панорамные окна · красивый фасад"
   },
   "house": {
-    img: "src/assets/placeholders/category-house.jpg",
+    img: "src/assets/images/house.jpg",
     lead: "Описание дома.",
     cardDesc: "Своя крепость · русская мечта"
   }
@@ -282,19 +282,19 @@ listingScenes.addEventListener("click", e => {
 
 const publishData = {
   "apartment": {
-    img: "src/assets/placeholders/publish-apartment.jpg",
+    img: "src/assets/images/apartment-interior.jpg",
     title: "Квартира с панорамными окнами"
   },
   "house": {
-    img: "src/assets/placeholders/publish-house.jpg",
+    img: "src/assets/images/apartment.jpg",
     title: "Загородный дом"
   },
   "sector": {
-    img: "src/assets/placeholders/category-sector.jpg",
+    img: "src/assets/images/sector.jpg",
     title: "Участок"
   },
   "commerce": {
-    img: "src/assets/placeholders/category-commerce.jpg",
+    img: "src/assets/images/commertial.jpg",
     title: "Коммерция"
   }
 }
