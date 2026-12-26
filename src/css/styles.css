@@ -154,6 +154,8 @@ select {
   --stack-gap-regular: 24px;
   --stack-gap-small: 16px;
   --video-min-width: 400px;
+  --tap-width: 44px;
+  --tap-height: 44px;
 }
 .visually-hidden {
   position: absolute;
@@ -295,10 +297,21 @@ select {
   padding: 0 clamp(20px, 5vw, 60px);
   height: 100%;
 }
+.site-header__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-width);
+  height: var(--tap-height);
+}
+.site-header__logo img {
+  width: 38px;
+  height: 40px;
+}
 .site-header__burger {
   background-color: transparent;
-  width: 44px;
-  height: 44px;
+  width: var(--tap-width);
+  height: var(--tap-height);
 }
 .site-header__burger img {
   width: 16px;
@@ -1730,21 +1743,29 @@ select {
   font: var(--font-card-mobile);
 }
 .object-story__steps {
+  display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
   gap: 0 8px;
   min-height: 50px;
-  padding: 16px;
+  padding: 0 16px;
+  background-color: var(--surface);
 }
 .object-story__step {
   display: inline-flex;
 }
 .object-story__step-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap-width);
+  min-height: var(--tap-height);
   padding: 0;
   background-color: transparent;
   color: var(--white);
   font: var(--font-caption-mobile);
+  text-align: center;
   transition:
     background-color 200ms ease,
     color 200ms ease,
@@ -1913,6 +1934,7 @@ select {
     display: flex;
     align-items: center;
     justify-content: center;
+    min-height: 0;
     height: 41px;
     padding: 0 clamp(8px, 1vw, 14px);
     border: 1px solid var(--border);
@@ -2816,14 +2838,17 @@ select {
 .interactive-story__step-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  height: 40px;
+  min-width: var(--tap-width);
+  min-height: var(--tap-height);
   padding: 0 12px;
   border: 1px solid var(--border);
   border-radius: 8px;
   background-color: var(--surface);
   color: var(--white);
   font: var(--fw-regular) 12px/18px var(--font-family);
+  text-align: center;
   white-space: nowrap;
   transition:
     border-color 200ms ease,
@@ -3715,13 +3740,16 @@ select {
   font: inherit;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 13px;
+  min-width: var(--tap-width);
+  min-height: var(--tap-height);
   max-width: max-content;
-  height: 39px;
   padding: 0 15px 0 17px;
   border-radius: 8px;
   background-color: rgba(13, 28, 42, 0.68);
   color: inherit;
+  text-align: center;
   white-space: nowrap;
 }
 .listing-preview__scene[aria-selected="true"] {
@@ -3957,6 +3985,9 @@ select {
     margin-top: clamp(24px, 2.22vw, 32px);
     justify-content: flex-end;
   }
+  .listing-preview__scene {
+    min-height: 39px;
+  }
 }
 
 /* ---------- Секция publish ---------- */
@@ -4111,6 +4142,14 @@ select {
   padding: 0;
   font: var(--fw-regular) 12px/18px var(--font-family);
   color: var(--light-muted);
+}
+.publish__field-group .publish__label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap-width);
+  min-height: var(--tap-height);
+  text-align: center;
 }
 .publish__type .publish__label {
   font: var(--fw-medium) 18px/24px var(--font-family);
@@ -4503,6 +4542,12 @@ select {
     letter-spacing: var(--ls-body);
     color: var(--ink);
   }
+  .publish__field-group .publish__label {
+    display: block;
+    min-width: 0;
+    min-height: 0;
+    text-align: left;
+  }
   .publish__type .publish__label {
     margin-bottom: 8px;
     font: var(--fw-medium) 12px/20px var(--font-family);
@@ -4839,11 +4884,15 @@ select {
 .dashboard__tab {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
+  min-width: var(--tap-width);
+  min-height: var(--tap-height);
   padding: 0;
   background: none;
   font: var(--fw-regular) 16px/24px var(--font-family);
   color: var(--muted);
+  text-align: center;
   white-space: nowrap;
   transition: color 200ms ease;
 }
@@ -5700,8 +5749,14 @@ select {
   gap: 12px 16px;
 }
 .footer__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap-width);
+  min-height: var(--tap-height);
   font: var(--font-body-mobile);
   color: var(--white);
+  text-align: center;
 }
 .footer__copyright {
   font: var(--font-caption-mobile);
@@ -5801,8 +5856,12 @@ select {
     padding-bottom: 15px;
   }
   .footer__nav .footer__link {
+    display: block;
+    min-width: 0;
+    min-height: 0;
     font: var(--fw-regular) 12px/20px var(--font-family);
     letter-spacing: var(--ls-body);
+    text-align: left;
   }
   .footer > .footer__copyright {
     grid-column: 2;
