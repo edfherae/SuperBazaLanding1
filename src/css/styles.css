@@ -313,7 +313,7 @@ select {
   width: var(--tap-width);
   height: var(--tap-height);
 }
-.site-header__burger img {
+.site-header__burger svg {
   width: 16px;
   height: 10px;
 }
@@ -522,7 +522,7 @@ select {
         rgba(8, 19, 33, 0.75) 67%,
         rgba(8, 19, 33, 0) 100%
       ),
-      url("../assets/placeholders/hero-house.jpg");
+      url("../assets/images/apartment.jpg");
     background-size:
       880px 100%,
       cover;
@@ -4402,7 +4402,7 @@ select {
     border-radius: 8px;
     background-color: #e9ece9;
   }
-  .publish__card-icon img {
+  .publish__card-icon svg {
     display: block;
     width: auto;
     height: auto;
@@ -5742,6 +5742,10 @@ select {
   width: 62px;
   height: 62px;
   object-fit: fill;
+  display: flex;
+  justify-content: center;
+  align-items: center
+  ;
 }
 .footer__nav {
   display: flex;

@@ -80,6 +80,73 @@
           stroke-linecap="round"
         />
       </symbol>
+      <symbol id="icon-burger" viewBox="0 0 18 12" fill="none">
+        <path
+          d="M0.900024 0.900024H16.9M0.900024 5.90002H16.9M0.900024 10.9H16.9"
+          stroke="white"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
+      <symbol id="icon-bolt" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M13 2L4 13H11L10 22L20 9H13V2Z"
+          stroke="#F5A623"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="icon-chart" viewBox="0 0 21 18" fill="none">
+        <path
+          d="M2.89999 16.9V7.90002M8.89999 16.9V0.900024M14.9 16.9V9.90002M19.9 16.9H0.899994"
+          stroke="#F5A623"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
+      <symbol id="icon-eye" viewBox="0 0 22 22" fill="none">
+        <path
+          d="M2.29167 11C2.29167 11 5.225 5.5 11 5.5C16.775 5.5 19.7083 11 19.7083 11C19.7083 11 16.775 16.5 11 16.5C5.225 16.5 2.29167 11 2.29167 11Z"
+          stroke="#AD7212"
+          stroke-width="1.8"
+        />
+        <path
+          d="M13.75 11C13.75 12.5188 12.5188 13.75 11 13.75C9.48122 13.75 8.25 12.5188 8.25 11C8.25 9.48122 9.48122 8.25 11 8.25C12.5188 8.25 13.75 9.48122 13.75 11Z"
+          stroke="#AD7212"
+          stroke-width="1.8"
+        />
+      </symbol>
+      <symbol id="icon-house" viewBox="0 0 21 21" fill="none">
+        <path
+          d="M7.14999 19.6504V12.3587H13.4V19.6504M0.899994 9.23372L10.275 0.900391L19.65 9.23372V19.6504H0.899994V9.23372Z"
+          stroke="#FFC365"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="icon-upload" viewBox="0 0 19 21" fill="none">
+        <path
+          d="M9.23333 14.4421V0.900391M14.4417 6.10872L9.23333 0.900391L4.025 6.10872M0.900002 15.4837V19.6504H17.5667V15.4837"
+          stroke="#172B3E"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="icon-comment" viewBox="0 0 19 20" fill="none">
+        <path
+          d="M0.899994 0.900391H17.5667V13.4004H6.10833L0.899994 18.6087V0.900391Z"
+          stroke="#172B3E"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M4.899994 5.100391H13.23333M4.899994 8.225391H10.10833"
+          stroke="#172B3E"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </symbol>
     </svg>
 
     <header class="site-header">
@@ -88,10 +155,13 @@
           <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
         </a>
         <button class="site-header__burger">
-          <img
-            src="src/assets/icons/burger-menu.svg"
-            alt=""
-          />
+          <svg
+            viewBox="0 0 18 12"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <use href="#icon-burger" />
+          </svg>
         </button>
         <div class="site-header__panel">
           <nav class="site-header__navbar">
@@ -190,7 +260,7 @@
                 <div class="hero__property-card-media">
                   <img
                     class="hero__property-card-img"
-                    src="src/assets/placeholders/hero-small-house.jpg"
+                    src="src/assets/images/apartment-small.jpg"
                     alt=""
                   />
                   <span class="hero__photo-count">1 / 8 фотографий</span>
@@ -240,11 +310,14 @@
               </div>
             </li>
             <li class="card">
-              <img
+              <svg
                 class="hero__benefit-icon"
-                src="src/assets/icons/i-bolt.svg"
-                alt=""
-              />
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#icon-bolt" />
+              </svg>
               <div class="hero__benefit-body">
                 <h2 class="hero__benefit-title">
                   Объявление без лишнего
@@ -255,11 +328,14 @@
               </div>
             </li>
             <li class="card">
-              <img
+              <svg
                 class="hero__benefit-icon"
-                src="src/assets/icons/chart.svg"
-                alt=""
-              />
+                viewBox="0 0 21 18"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#icon-chart" />
+              </svg>
               <div class="hero__benefit-body">
                 <h2 class="hero__benefit-title">Все под контролем</h2>
                 <p class="hero__benefit-text">
@@ -304,7 +380,7 @@
           <div class="advantage__media">
             <img
               class="advantage__media-portrait"
-              src="src/assets/placeholders/advantage-portrait.png"
+              src="src/assets/images/portrait.png"
               alt=""
             />
             <div class="advantage__media-card">
@@ -330,11 +406,14 @@
           <ul class="advantage__cards">
             <li class="advantage__card">
               <div class="advantage__card-accent">
-                <img
+                <svg
                   class="advantage__card-icon"
-                  src="src/assets/icons/i-eye.svg"
-                  alt=""
-                />
+                  viewBox="0 0 22 22"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <use href="#icon-eye" />
+                </svg>
               </div>
               <h3 class="advantage__card-title">Объект на виду</h3>
               <p class="advantage__card-text">
@@ -426,7 +505,7 @@
                     <div class="contact-protection__listing-media">
                       <img
                         class="property-card__img"
-                        src="src/assets/placeholders/contact-protection-house.jpg"
+                        src="src/assets/images/apartment-interior.jpg"
                         alt=""
                       />
                       <span class="contact-protection__listing-badge">01 / 08</span>
@@ -615,7 +694,7 @@
                 <div class="object-story__screen">
                   <video
                     class="object-story__video"
-                    poster="src/assets/placeholders/reels.jpg"
+                    poster="src/assets/images/reels.jpg"
                     muted
                     playsinline
                     preload="metadata"
@@ -739,7 +818,7 @@
                   <video
                     class="video-player__video"
                     src="#"
-                    poster="src/assets/placeholders/reels.jpg"
+                    poster="src/assets/images/reels.jpg"
                   >
                     Ваш браузер не поддерживает проигрывание видео
                   </video>
@@ -770,7 +849,7 @@
                   <video
                     class="video-player__video"
                     src="#"
-                    poster="src/assets/placeholders/reels.jpg"
+                    poster="src/assets/images/reels.jpg"
                   >
                     Ваш браузер не поддерживает проигрывание видео
                   </video>
@@ -804,7 +883,7 @@
                   <video
                     class="video-player__video"
                     src="#"
-                    poster="src/assets/placeholders/reels.jpg"
+                    poster="src/assets/images/reels.jpg"
                   >
                     Ваш браузер не поддерживает проигрывание видео
                   </video>
@@ -986,7 +1065,7 @@
                   <div class="sb-story__media">
                     <img
                       class="sb-story__img"
-                      src="src/assets/placeholders/publish-apartment.jpg"
+                      src="src/assets/images/apartment-interior.jpg"
                       alt="Квартира с панорамными окнами"
                     />
                     <span class="sb-story__badge">01 / 08</span>
@@ -1080,7 +1159,7 @@
               <div class="category__tile-card">
                 <img
                   class="category__tile-img"
-                  src="src/assets/placeholders/category-apartment.jpg"
+                  src="src/assets/images/apartment-small.jpg"
                   alt=""
                 />
                 <span class="category__tile-title">Квартиры</span>
@@ -1107,7 +1186,7 @@
               <div class="category__tile-card">
                 <img
                   class="category__tile-img"
-                  src="src/assets/placeholders/category-house.jpg"
+                  src="src/assets/images/house.jpg"
                   alt=""
                 />
                 <span class="category__tile-title">Дома</span>
@@ -1132,7 +1211,7 @@
               <div class="category__tile-card">
                 <img
                   class="category__tile-img"
-                  src="src/assets/placeholders/category-sector.jpg"
+                  src="src/assets/images/sector.jpg"
                   alt=""
                 />
                 <span class="category__tile-title">Участки</span>
@@ -1159,7 +1238,7 @@
               <div class="category__tile-card">
                 <img
                   class="category__tile-img"
-                  src="src/assets/placeholders/category-commerce.jpg"
+                  src="src/assets/images/commertial.jpg"
                   alt=""
                 />
                 <span class="category__tile-title">Коммерция</span>
@@ -1224,12 +1303,12 @@
               <figure class="listing-preview__media">
                 <img
                   class="listing-preview__img listing-preview__img--next"
-                  src="src/assets/placeholders/card-example-image.jpg"
+                  src="src/assets/images/apartment-interior.jpg"
                   alt=""
                 />
                 <img
                   class="listing-preview__img listing-preview__img--current"
-                  src="src/assets/placeholders/card-example-image.jpg"
+                  src="src/assets/images/apartment-interior.jpg"
                   alt=""
                 />
               </figure>
@@ -1328,7 +1407,15 @@
             <li class="publish__card publish__card--active">
               <span class="publish__card-number">01</span>
               <span class="publish__card-icon" aria-hidden="true">
-                <img src="src/assets/icons/house.svg" alt="" />
+                <svg
+                  width="21"
+                  height="21"
+                  viewBox="0 0 21 21"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <use href="#icon-house" />
+                </svg>
               </span>
               <h3 class="publish__card-title">Расскажи об объекте</h3>
               <p class="publish__card-text">
@@ -1338,7 +1425,15 @@
             <li class="publish__card">
               <span class="publish__card-number">02</span>
               <span class="publish__card-icon" aria-hidden="true">
-                <img src="src/assets/icons/upload.svg" alt="" />
+                <svg
+                  width="19"
+                  height="21"
+                  viewBox="0 0 19 21"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <use href="#icon-upload" />
+                </svg>
               </span>
               <h3 class="publish__card-title">Добавь фотографии</h3>
               <p class="publish__card-text">
@@ -1348,7 +1443,15 @@
             <li class="publish__card">
               <span class="publish__card-number">03</span>
               <span class="publish__card-icon" aria-hidden="true">
-                <img src="src/assets/icons/comment.svg" alt="" />
+                <svg
+                  width="19"
+                  height="20"
+                  viewBox="0 0 19 20"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <use href="#icon-comment" />
+                </svg>
               </span>
               <h3 class="publish__card-title">Получай обращения</h3>
               <p class="publish__card-text">
@@ -1359,7 +1462,7 @@
           <div class="publish__visual">
             <img
               class="publish__visual-img"
-              src="src/assets/placeholders/publish-house.jpg"
+              src="src/assets/images/apartment.jpg"
               alt=""
             />
             <div class="publish__visual-card">
@@ -1508,7 +1611,7 @@
                   <div class="publish__preview-media">
                     <img
                       class="publish__preview-img"
-                      src="src/assets/placeholders/publish-apartment.jpg"
+                      src="src/assets/images/apartment-interior.jpg"
                       alt=""
                     />
                     <span class="publish__photo-badge">ФОТО 01 / 08</span>
@@ -1692,7 +1795,7 @@
                     <li class="dashboard__listing">
                       <img
                         class="dashboard__listing-thumb"
-                        src="src/assets/placeholders/category-apartment.jpg"
+                        src="src/assets/images/apartment-small.jpg"
                         alt=""
                       />
                       <div class="dashboard__listing-content">
@@ -1714,7 +1817,7 @@
                     <li class="dashboard__listing">
                       <img
                         class="dashboard__listing-thumb"
-                        src="src/assets/placeholders/category-house.jpg"
+                        src="src/assets/images/house.jpg"
                         alt=""
                       />
                       <div class="dashboard__listing-content">
@@ -1885,7 +1988,7 @@
           </div>
           <img
             class="final__img"
-            src="src/assets/placeholders/hero-house.jpg"
+            src="src/assets/images/apartment.jpg"
             alt=""
           />
           <footer class="footer">
