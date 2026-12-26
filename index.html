@@ -84,12 +84,11 @@
 
     <header class="site-header">
       <div class="site-header__inner">
-        <a class="site-header__hero-link" href="#hero">
+        <a href="#hero">
           <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
         </a>
         <button class="site-header__burger">
           <img
-            class="site-header__burger-icon"
             src="src/assets/icons/burger-menu.svg"
             alt=""
           />
@@ -130,19 +129,20 @@
     </header>
 
     <main>
-      <section id="hero" class="section section--hero hero">
+      <section id="hero" class="section hero">
         <div class="container">
           <div class="hero__main">
             <div class="hero__content">
               <div class="hero__copy">
-                <span class="text-orange hero__kicker"
-                  >НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
+                <span class="hero__kicker"
+                  >
+                  НЕДВИЖИМОСТЬ НА ТВОИХ УСЛОВИЯХ</span
                 >
                 <h1 class="hero__title">
                   <span class="hero__title-line"
                     >Покажи <br class="hero__title-break" />свой объект.</span
                   >
-                  <span class="text-orange hero__title-line">Не свой номер.</span>
+                  <span class="hero__title-line hero__title-line--accent">Не свой номер.</span>
                 </h1>
                 <span class="hero__desc"
                   >Покупатели видят объект. Твой личный номер — нет.</span
@@ -161,13 +161,11 @@
 
             <div class="hero__visual">
               <div class="hero__visual-card hero__visual-card--contact">
-                <span class="orange-dot"></span>
                 <span class="hero__visual-card-label">ЗАЩИЩЁННЫЙ КОНТАКТ</span>
               </div>
               <div class="hero__visual-card hero__visual-card--number">
                 <div class="hero__visual-card-icon">
                   <svg
-                    class="hero__visual-card-icon-svg"
                     viewBox="0 0 24 24"
                     aria-hidden="true"
                   >
@@ -182,7 +180,6 @@
               </div>
               <div class="hero__visual-card hero__visual-card--order">
                 <div class="hero__visual-card-head">
-                  <span class="green-dot"></span>
                   <span class="hero__visual-card-title">Новое обращение</span>
                 </div>
                 <div class="hero__visual-card-text">
@@ -200,7 +197,7 @@
                 </div>
                 <div class="hero__property-card-body">
                   <p
-                    class="text-muted hero__property-card-eyebrow"
+                    class="hero__property-card-eyebrow"
                   >
                     МОСКВА · КАРТОЧКА НЕДВИЖИМОСТИ
                   </p>
@@ -212,7 +209,7 @@
                       · 72 м²</span
                     >
                   </p>
-                  <p class="text-orange hero__listing-line">
+                  <p class="hero__listing-line">
                     <svg
                       class="hero__listing-icon"
                       viewBox="0 0 24 24"
@@ -227,7 +224,7 @@
           </div>
 
           <ul class="hero__benefits">
-            <li class="card hero__benefit">
+            <li class="card">
               <svg
                 class="hero__benefit-icon"
                 viewBox="0 0 24 24"
@@ -237,12 +234,12 @@
               </svg>
               <div class="hero__benefit-body">
                 <h2 class="hero__benefit-title">Контакт защищён</h2>
-                <p class="text-muted hero__benefit-text">
+                <p class="hero__benefit-text">
                   Личный номер не показывается публично
                 </p>
               </div>
             </li>
-            <li class="card hero__benefit">
+            <li class="card">
               <img
                 class="hero__benefit-icon"
                 src="src/assets/icons/i-bolt.svg"
@@ -252,12 +249,12 @@
                 <h2 class="hero__benefit-title">
                   Объявление без лишнего
                 </h2>
-                <p class="text-muted hero__benefit-text">
+                <p class="hero__benefit-text">
                   Фото, характеристики, цена и описание
                 </p>
               </div>
             </li>
-            <li class="card hero__benefit">
+            <li class="card">
               <img
                 class="hero__benefit-icon"
                 src="src/assets/icons/chart.svg"
@@ -265,7 +262,7 @@
               />
               <div class="hero__benefit-body">
                 <h2 class="hero__benefit-title">Все под контролем</h2>
-                <p class="text-muted hero__benefit-text">
+                <p class="hero__benefit-text">
                   Объекты и обращения в одном интерфейсе
                 </p>
               </div>
@@ -274,7 +271,7 @@
         </div>
       </section>
 
-      <section class="section section--brand-bridge brand-bridge">
+      <section class="section brand-bridge">
         <div class="container brand-bridge__inner">
           <div class="brand-bridge__media">
             <img class="brand-bridge__media-icon" src="src/assets/icons/logo-superbaza-original.svg" alt="">
@@ -292,10 +289,10 @@
         </div>
       </section>
 
-      <section id="advantage" class="section section--advantage advantage">
+      <section id="advantage" class="section advantage">
         <div class="container advantage__layout">
           <div class="advantage__text">
-            <span class="text-light-muted advantage__kicker">01 / В ЧЁМ РАЗНИЦА</span>
+            <span class="advantage__kicker">01 / В ЧЁМ РАЗНИЦА</span>
             <h2 class="advantage__title">
               Нужен интерес <span class="advantage__accent">к объекту.</span>
               <span class="advantage__title-tail">Не к номеру.</span>
@@ -325,7 +322,7 @@
                 >
               </span>
             </div>
-            <span class="advantage__media-text text-light-muted"
+            <span class="advantage__media-text"
               >ТВОЯ НЕДВИЖИМОСТЬ — ТВОИ РЕШЕНИЯ</span
             >
           </div>
@@ -340,7 +337,7 @@
                 />
               </div>
               <h3 class="advantage__card-title">Объект на виду</h3>
-              <p class="text-light-muted advantage__card-text">
+              <p class="advantage__card-text">
                 Покупатель изучает фотографии, характеристики и цену.
               </p>
             </li>
@@ -354,10 +351,10 @@
                   <use href="#icon-shield" />
                 </svg>
               </div>
-              <h3 class="advantage__card-title text-ink">
+              <h3 class="advantage__card-title">
                 Номер — не на виду
               </h3>
-              <p class="text-light-muted advantage__card-text">
+              <p class="advantage__card-text">
                 Контакт с собственником организован через платформу.
               </p>
             </li>
@@ -367,13 +364,12 @@
 
       <section
         id="contact-protection"
-        class="section section--contact-protection contact-protection"
+        class="section contact-protection"
         data-active-step="1"
       >
-        <div class="contact-protection__main">
-          <div class="container contact-protection__main-inner">
+        <div class="container contact-protection__main contact-protection__main-inner">
             <div class="contact-protection__head">
-              <span class="text-orange contact-protection__kicker">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
+              <span class="contact-protection__kicker">02 / ЗАЩИЩЁННЫЙ КОНТАКТ</span>
               <h2 class="contact-protection__title">
                 <span>Как видят объявление.</span>
                 <span class="contact-protection__title-accent">И чего не видят.</span>
@@ -491,7 +487,6 @@
                 </div>
               </div>
             </div>
-          </div>
         </div>
 
         <div class="contact-protection__flow">
@@ -543,7 +538,7 @@
         </div>
       </section>
 
-      <section class="section section--object-story object-story">
+      <section class="section object-story">
         <div class="container object-story__inner">
           <div class="object-story__topbar">
             <span class="object-story__topbar-brand">
@@ -557,17 +552,17 @@
 
           <div class="object-story__layout">
             <div class="object-story__content">
-              <span class="text-orange object-story__kicker"
+              <span class="object-story__kicker"
                 >SUPERBAZA / OBJECT STORY</span
               >
-              <span class="text-muted object-story__chapter"
+              <span class="object-story__chapter"
                 >01 / КИНОКАДР</span
               >
-              <h2 class="text-white object-story__title">
+              <h2 class="object-story__title">
                 Из видео —
                 <span class="object-story__title-accent">в карточку.</span>
               </h2>
-              <p class="text-muted object-story__lead">
+              <p class="object-story__lead">
                 Недвижимость становится объявлением. Личный номер остаётся
                 скрыт.
               </p>
@@ -614,9 +609,7 @@
             <div class="object-story__visual">
               <div class="object-story__panel">
                 <div class="object-story__panel-head">
-                  <span class="object-story__panel-title"
-                    >SUPERBAZA / OBJECT STORY</span
-                  >
+                  <span>SUPERBAZA / OBJECT STORY</span>
                   <span class="object-story__panel-meta">FILM / 00:07</span>
                 </div>
                 <div class="object-story__screen">
@@ -659,10 +652,10 @@
 
           <div class="object-story__journey">
             <span
-              class="text-orange object-story__journey-label"
+              class="object-story__journey-label"
               >01 / ОТ ВИДЕО К ДЕЙСТВИЮ</span
             >
-            <p class="text-white object-story__journey-text">
+            <p class="object-story__journey-text">
               Смотри, как выглядит путь покупателя
               <span class="object-story__journey-arrow" aria-hidden="true"
                 >↓</span
@@ -672,7 +665,7 @@
 
           <div class="card card--object-story object-story__cta">
             <div class="object-story__cta-body">
-              <span class="text-orange object-story__cta-kicker"
+              <span class="object-story__cta-kicker"
                 >ОБЪЕКТ / НА ВИДУ</span
               >
               <p class="object-story__cta-title">
@@ -695,11 +688,10 @@
         </div>
       </section>
 
-      <section id="reels" class="section section--reels reels">
+      <section id="reels" class="section reels">
         <div class="reels__topbar">
           <div class="container reels__topbar-inner">
             <span class="reels__topbar-item">
-              <span class="reels__topbar-dot" aria-hidden="true"></span>
               SUPERBAZA / КАК ЭТО РАБОТАЕТ
             </span>
             <span class="reels__topbar-item">
@@ -711,7 +703,7 @@
         <div class="container reels__inner">
           <div class="reels__layout">
             <div class="reels__intro">
-              <span class="text-light-muted reels__kicker"
+              <span class="reels__kicker"
                 >03 / КАК ЭТО РАБОТАЕТ</span
               >
               <h2 class="reels__title">
@@ -727,7 +719,7 @@
                 <span class="reels__markers-num">03</span>
                 <span class="reels__markers-name">SUPERBAZA</span>
               </p>
-              <p class="text-light-muted reels__hint">
+              <p class="reels__hint">
                 Сначала посмотрите переход из видео в карточку — затем выберите
                 подробный ролик
               </p>
@@ -737,8 +729,8 @@
             <li class="reels-gallery__item" data-position="active">
               <article class="video-card">
                 <div class="video-card__header">
-                  <span class="text-disabled video-card__meta">01 / ПУБЛИКАЦИЯ</span>
-                  <time class="text-orange video-card__meta" datetime="PT12S"
+                  <span class="video-card__meta">01 / ПУБЛИКАЦИЯ</span>
+                  <time class="video-card__meta" datetime="PT12S"
                     >00:12</time
                   >
                 </div>
@@ -753,14 +745,14 @@
                   </video>
                   <div class="video-player__hud">
                     <div class="video-player__hud-text">
-                      <span class="text-orange video-card__meta">LIVE / 01</span>
-                      <span class="text-white video-card__meta">ТИП ОБЪЕКТА</span>
+                      <span class="video-card__meta">LIVE / 01</span>
+                      <span class="video-card__meta">ТИП ОБЪЕКТА</span>
                     </div>
                     <div class="video-player__hud-underline"></div>
                   </div>
                 </div>
                 <div class="video-card__text">
-                  <span class="text-orange video-card__meta">СЦЕНАРИЙ 01</span>
+                  <span class="video-card__meta">СЦЕНАРИЙ 01</span>
                   <h3 class="video-card__title">Как добавить объявление</h3>
                 </div>
               </article>
@@ -768,8 +760,8 @@
             <li class="reels-gallery__item" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
-                  <span class="text-disabled video-card__meta">02 / ПРИВАТНОСТЬ</span>
-                  <time class="text-orange video-card__meta" datetime="PT12S"
+                  <span class="video-card__meta">02 / ПРИВАТНОСТЬ</span>
+                  <time class="video-card__meta" datetime="PT12S"
                     >00:12</time
                   >
                 </div>
@@ -784,14 +776,14 @@
                   </video>
                   <div class="video-player__hud">
                     <div class="video-player__hud-text">
-                      <span class="text-orange video-card__meta">LIVE / 01</span>
-                      <span class="text-white video-card__meta">ОБЪЯВЛЕНИЕ</span>
+                      <span class="video-card__meta">LIVE / 01</span>
+                      <span class="video-card__meta">ОБЪЯВЛЕНИЕ</span>
                     </div>
                     <div class="video-player__hud-underline"></div>
                   </div>
                 </div>
                 <div class="video-card__text">
-                  <span class="text-orange video-card__meta">СЦЕНАРИЙ 02</span>
+                  <span class="video-card__meta">СЦЕНАРИЙ 02</span>
                   <h3 class="video-card__title">Как защитить номер</h3>
                 </div>
               </article>
@@ -799,8 +791,8 @@
             <li class="reels-gallery__item" data-position="right">
               <article class="video-card">
                 <div class="video-card__header">
-                  <span class="text-disabled video-card__meta">03 / ВЕСЬ ПУТЬ</span>
-                  <time class="text-orange video-card__meta" datetime="PT18S"
+                  <span class="video-card__meta">03 / ВЕСЬ ПУТЬ</span>
+                  <time class="video-card__meta" datetime="PT18S"
                     >00:18</time
                   >
                 </div>
@@ -818,14 +810,14 @@
                   </video>
                   <div class="video-player__hud">
                     <div class="video-player__hud-text">
-                      <span class="text-orange video-card__meta">LIVE / 01</span>
-                      <span class="text-white video-card__meta">ОБЪЕКТ</span>
+                      <span class="video-card__meta">LIVE / 01</span>
+                      <span class="video-card__meta">ОБЪЕКТ</span>
                     </div>
                     <div class="video-player__hud-underline"></div>
                   </div>
                 </div>
                 <div class="video-card__text">
-                  <span class="text-orange video-card__meta">СЦЕНАРИЙ 03</span>
+                  <span class="video-card__meta">СЦЕНАРИЙ 03</span>
                   <h3 class="video-card__title">Всё за 18 секунд</h3>
                 </div>
               </article>
@@ -835,9 +827,7 @@
 
           <div class="reels__panel">
             <div class="reels__panel-head">
-              <span class="reels__panel-eyebrow"
-                >ИЗУЧИТЕ ВОЗМОЖНОСТИ SUPERBAZA</span
-              >
+              <span>ИЗУЧИТЕ ВОЗМОЖНОСТИ SUPERBAZA</span>
               <a
                 class="reels__panel-link"
                 href="https://super-baza.ru/login-user"
@@ -848,12 +838,11 @@
             <div class="reels__chapters">
               <div class="reels__console-head">
                 <div class="reels__console-eyebrow">
-                  <span class="reels__console-dot" aria-hidden="true"></span>
-                  <span class="text-orange reels__console-label"
+                  <span class="reels__console-label"
                     >SUPERBAZA / ВИДЕОИСТОРИЯ</span
                   >
                 </div>
-                <div class="text-muted reels__status">
+                <div class="reels__status">
                   <span class="reels__status-label">НА ПАУЗЕ</span>
                   <span class="reels__status-time">00:00 / 00:18</span>
                 </div>
@@ -867,7 +856,7 @@
                   <span class="reels__node-number">01</span>
                   <div class="reels__node-text">
                     <h4 class="reels__node-title">ОБЪЕКТ</h4>
-                    <p class="text-muted reels__node-small">
+                    <p class="reels__node-small">
                       Смотреть этап
                     </p>
                   </div>
@@ -876,7 +865,7 @@
                   <span class="reels__node-number">02</span>
                   <div class="reels__node-text">
                     <h4 class="reels__node-title">ЗАЩИТА</h4>
-                    <p class="text-muted reels__node-small">
+                    <p class="reels__node-small">
                       Смотреть этап
                     </p>
                   </div>
@@ -885,7 +874,7 @@
                   <span class="reels__node-number">03</span>
                   <div class="reels__node-text">
                     <h4 class="reels__node-title">ЗАПРОС</h4>
-                    <p class="text-muted reels__node-small">
+                    <p class="reels__node-small">
                       Смотреть этап
                     </p>
                   </div>
@@ -906,18 +895,18 @@
         </div>
       </section>
 
-      <section class="section section--interactive-story interactive-story">
+      <section class="section interactive-story">
         <div class="container interactive-story__inner">
           <header class="interactive-story__head">
             <span
-              class="text-orange interactive-story__kicker"
+              class="interactive-story__kicker"
               >SUPERBAZA / ИНТЕРАКТИВНАЯ ИСТОРИЯ</span
             >
-            <h2 class="text-white interactive-story__title">
+            <h2 class="interactive-story__title">
               Один объект.
               <span class="interactive-story__title-accent">Три момента.</span>
             </h2>
-            <p class="text-muted interactive-story__lead">
+            <p class="interactive-story__lead">
               Видеосценарий — в деталях. Прокручивай или выбери этап.
             </p>
           </header>
@@ -1040,7 +1029,6 @@
               <div class="sb-story__corner">
                 <span class="sb-story__corner-mark">
                   <svg
-                    class="sb-story__corner-icon"
                     width="20"
                     height="20"
                     aria-hidden="true"
@@ -1073,7 +1061,7 @@
         </div>
       </section>
 
-      <section id="category" class="section section--category category">
+      <section id="category" class="section category">
         <div class="container category__inner">
           <div class="category__head">
             <span class="category__kicker">04 / ДЛЯ ЛЮБОЙ НЕДВИЖИМОСТИ</span>
@@ -1208,12 +1196,12 @@
       </section>
       <section
         id="listing-preview"
-        class="section section--listing-preview listing-preview"
+        class="section listing-preview"
       >
         <div class="container">
           <div class="listing-preview__inner">
             <div class="listing-preview__top">
-              <span class="text-orange listing-preview__kicker"
+              <span class="listing-preview__kicker"
                 >05 / ОТ ФОТОГРАФИИ — К ИНТЕРЕСУ</span
               >
               <span class="listing-preview__label"
@@ -1293,7 +1281,7 @@
             <div class="listing-preview__scenes">
               <button
                 type="button"
-                class="listing-preview__scene listing-preview__scene--active"
+                class="listing-preview__scene"
                 data-scene="interior"
                 aria-selected="true"
               >
@@ -1320,11 +1308,11 @@
           </div>
         </div>
       </section>
-      <section class="section section--publish publish">
+      <section class="section publish">
         <div class="container publish__inner">
           <div class="publish__head">
             <div class="publish__intro">
-              <span class="publish__kicker text-light-muted"
+              <span class="publish__kicker"
                 >06 / ТРИ ПРОСТЫХ ШАГА</span
               >
               <h2 class="publish__title">
@@ -1338,7 +1326,7 @@
           </div>
           <ol class="publish__journey">
             <li class="publish__card publish__card--active">
-              <span class="publish__card-number text-orange">01</span>
+              <span class="publish__card-number">01</span>
               <span class="publish__card-icon" aria-hidden="true">
                 <img src="src/assets/icons/house.svg" alt="" />
               </span>
@@ -1348,7 +1336,7 @@
               </p>
             </li>
             <li class="publish__card">
-              <span class="publish__card-number text-orange">02</span>
+              <span class="publish__card-number">02</span>
               <span class="publish__card-icon" aria-hidden="true">
                 <img src="src/assets/icons/upload.svg" alt="" />
               </span>
@@ -1358,7 +1346,7 @@
               </p>
             </li>
             <li class="publish__card">
-              <span class="publish__card-number text-orange">03</span>
+              <span class="publish__card-number">03</span>
               <span class="publish__card-icon" aria-hidden="true">
                 <img src="src/assets/icons/comment.svg" alt="" />
               </span>
@@ -1562,11 +1550,11 @@
           </div>
         </div>
       </section>
-      <section class="section section--dashboard dashboard">
+      <section class="section dashboard">
         <div class="container">
           <div class="dashboard__head">
             <div class="dashboard__intro">
-              <span class="text-orange dashboard__kicker"
+              <span class="dashboard__kicker"
                 >07 / ЛИЧНЫЙ КАБИНЕТ</span
               >
               <h2 class="dashboard__title">
@@ -1579,7 +1567,7 @@
                 >
               </h2>
             </div>
-            <p class="text-muted dashboard__lead">
+            <p class="dashboard__lead">
               Объявления и обращения — в одном месте.
             </p>
           </div>
@@ -1591,7 +1579,7 @@
                   <span>Не просто публикация.</span>
                   <span>Удобная работа дальше.</span>
                 </h3>
-                <p class="text-muted dashboard__copy-text">
+                <p class="dashboard__copy-text">
                   Всё важное — на одном экране.
                 </p>
               </div>
@@ -1636,7 +1624,6 @@
                   >SUPERBAZA / РАБОЧЕЕ ПРОСТРАНСТВО</span
                 >
                 <span class="dashboard__preview-mark">
-                  <span class="dashboard__preview-dot"></span>
                   ПРЕДПРОСМОТР
                 </span>
               </div>
@@ -1680,7 +1667,6 @@
                   <div class="dashboard__panel-title-row">
                     <h4 class="dashboard__panel-title">Мои объявления</h4>
                     <span class="dashboard__online">
-                      <span class="dashboard__online-dot"></span>
                       На связи
                     </span>
                   </div>
@@ -1754,14 +1740,12 @@
                   <div class="dashboard__panel-title-row">
                     <h4 class="dashboard__panel-title">Обращения</h4>
                     <span class="dashboard__online">
-                      <span class="dashboard__online-dot"></span>
                       На связи
                     </span>
                   </div>
 
                   <ul class="dashboard__requests">
                     <li class="dashboard__request">
-                      <span class="dashboard__request-dot"></span>
                       <div class="dashboard__request-body">
                         <p class="dashboard__request-title">
                           Новое обращение
@@ -1776,7 +1760,6 @@
                 </div>
 
                 <aside class="dashboard__inbox">
-                  <span class="dashboard__inbox-dot"></span>
                   <div class="dashboard__inbox-body">
                     <div class="dashboard__inbox-head">
                       <span class="dashboard__inbox-title"
@@ -1794,10 +1777,10 @@
           </div>
         </div>
       </section>
-      <section id="questions" class="section section--questions questions">
+      <section id="questions" class="section questions">
         <div class="container questions__layout">
           <div class="questions__copy">
-            <span class="text-light-muted questions__kicker"
+            <span class="questions__kicker"
               >08 / ВОПРОСЫ И ОТВЕТЫ</span
             >
             <h2 class="questions__title">
@@ -1820,7 +1803,7 @@
                   <span class="questions-card__header-toggle-line"></span>
                 </span>
               </summary>
-              <p class="questions-card__answer text-light-muted">
+              <p class="questions-card__answer">
                 В концепции SUPERBAZA номер не публикуется открыто в карточке
                 объекта. Способ связи покупателя с собственником должен быть
                 организован через платформу.
@@ -1858,7 +1841,7 @@
           </div>
         </div>
       </section>
-      <section class="section section--brand-ribbon brand-ribbon">
+      <section class="section brand-ribbon">
         <div class="container brand-ribbon__inner">
           <span class="brand-ribbon__label"
             >МЕСТО, ГДЕ ПРОДАЮТ НЕДВИЖИМОСТЬ</span
@@ -1874,10 +1857,10 @@
           />
         </div>
       </section>
-      <section class="section section--final final">
+      <section class="section final">
         <div class="container final__inner">
           <div class="final__content">
-            <span class="text-orange final__kicker">ТВОЙ СЛЕДУЮЩИЙ ШАГ</span>
+            <span class="final__kicker">ТВОЙ СЛЕДУЮЩИЙ ШАГ</span>
             <h2 class="final__title">
               <span class="final__title-line">Хорошую недвижимость</span>
               <span class="final__title-line"
@@ -1885,11 +1868,11 @@
               >
             </h2>
             <h2
-              class="text-orange final__title-tail"
+              class="final__title-tail"
             >
               А твой номер — нет.
             </h2>
-            <p class="text-muted final__lead">
+            <p class="final__lead">
               Начни с объекта. Покажи его сильные стороны и получай обращения в
               удобном формате.
             </p>
@@ -1914,11 +1897,11 @@
               />
             </a>
             <nav class="footer__nav">
-              <a class="text-white footer__link" href="#advantage">Преимущества</a>
-              <a class="text-white footer__link" href="#contact-protection">Защита</a>
-              <a class="text-white footer__link" href="#questions">Вопросы</a>
+              <a class="footer__link" href="#advantage">Преимущества</a>
+              <a class="footer__link" href="#contact-protection">Защита</a>
+              <a class="footer__link" href="#questions">Вопросы</a>
             </nav>
-            <span class="text-muted footer__copyright">© SUPERBAZA</span>
+            <span class="footer__copyright">© SUPERBAZA</span>
           </footer>
         </div>
       </section>
