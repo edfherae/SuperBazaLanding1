@@ -1542,9 +1542,19 @@ select {
   .contact-protection__stage-foot-indicators {
     display: flex;
     align-items: center;
-    gap: 8px;
   }
   .contact-protection__indicator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    background-color: transparent;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+  }
+  .contact-protection__indicator::before {
+    content: "";
     width: 21px;
     height: 4px;
     background-color: #708494;
