@@ -1,3 +1,4 @@
+const main = document.querySelector("main");
 const burger = document.querySelector(".site-header__burger");
 const header = document.querySelector(".site-header");
 
@@ -8,8 +9,16 @@ window.addEventListener("scroll", handleScroll);
 const isMenuOpen = () => header.classList.contains("is-menu-open");
 const setMenu = (open) => {
   header.classList.toggle("is-menu-open", open);
+  burger.ariaLabel = open ? "Закрыть меню" : "Открыть меню";
+  burger.ariaExpanded = open ? "true" : "false";
+  if(!open  && burger instanceof HTMLElement) burger.focus();
   document.documentElement.classList.toggle("no-scroll", open);
+  if(main) main.inert = open;
 };
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && isMenuOpen()) setMenu(false);
+});
 
 const desktop = window.matchMedia("(min-width: 1200px)");
 desktop.addEventListener("change", (e) => {
@@ -27,9 +36,6 @@ header.addEventListener("click", (e) => {
   setMenu(false);
 });
 
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && isMenuOpen()) setMenu(false);
-});
 
 //---------- Contact protection ----------//
 
@@ -63,15 +69,23 @@ const stepsData = {
   },
 }
 
+const stepMessages = {
+  "1": "Шаг 1 из 3. Покупатель находит объект. Видит фото, цену, описание и важные характеристики.",
+  "2": "Шаг 2 из 3. Связывается через SUPERBAZA. Использует предусмотренную платформой связь, а не публичный номер.",
+  "3": "Шаг 3 из 3. Ты получаешь обращение. Обсуждаешь сделку, сохраняя личный контакт вне карточки."
+};
+
+
 const contactProtection = document.querySelector(".contact-protection");
 const contactProtectionSteps = document.querySelector(".contact-protection__steps");
 const contactFlowSteps = document.querySelector(".contact-protection__flow-steps");
 const contactProtectionIndicators = document.querySelector(".contact-protection__stage-foot-indicators");
+const contactProtectionStatus = document.querySelector(".contact-protection__stage-status");
 
-const setActiveStep = (step) => {
+const setActiveStep = (step, { announce = false } = {}) => {
   const data = stepsData[step];
   if(!data) return;
-  
+  if(contactProtection.dataset.activeStep === step) return;
   contactProtection.dataset.activeStep = step;
 
   const contactProtectionHeaderStep = document.querySelector(".contact-protection__stage-head-step");
@@ -92,6 +106,8 @@ const setActiveStep = (step) => {
     else 
       button.removeAttribute("aria-current");
   });
+
+  if(stepMessages[step] && announce) contactProtectionStatus.textContent = stepMessages[step];
 }
 
 contactProtectionSteps.addEventListener("click", (event) => {
@@ -99,23 +115,23 @@ contactProtectionSteps.addEventListener("click", (event) => {
   if(!(target instanceof Element)) return;
   const button = target.closest("button[data-step]");
   if(!(button instanceof HTMLButtonElement) || !contactProtectionSteps.contains(button)) return;
-  setActiveStep(button.dataset.step);
+  setActiveStep(button.dataset.step, { announce: true });
 });
 contactFlowSteps.addEventListener("click", (event) => {
   const target = event.target;
   if(!(target instanceof Element)) return;
   const button = target.closest("button[data-step]");
   if(!(button instanceof HTMLButtonElement) || !contactFlowSteps.contains(button)) return;
-  setActiveStep(button.dataset.step);
+  setActiveStep(button.dataset.step, { announce: true });
 });
 
 contactProtectionIndicators.addEventListener("click", (event) => {
   const target = event.target;
-  if((target instanceof HTMLButtonElement) && target.dataset.progressStep)
-    setActiveStep(target.dataset.progressStep);
+  if((target instanceof HTMLButtonElement) && target.dataset.step)
+    setActiveStep(target.dataset.step, { announce: true });
 })
 
-setActiveStep(contactProtection.dataset.activeStep);
+setActiveStep("1");
 
 //---------- Object story ----------//
 
@@ -229,6 +245,7 @@ const nextListingImage = document.querySelector(".listing-preview__img--next");
 const listingScenes = document.querySelector(".listing-preview__scenes");
 const listingLead = document.querySelector(".listing-preview__lead");
 const listingCardDesc = document.querySelector(".listing-preview__card-desc");
+const listingReducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 const listingScenesData = {
   "interior": {
@@ -251,14 +268,21 @@ const listingScenesData = {
 // Исправить поведение при быстром переключении сцен
 const updateListing = (scene) => {
   if(!scene) return;
-  if(!(nextListingImage instanceof HTMLImageElement) || !(currentListingImage instanceof HTMLImageElement)) return;
-  nextListingImage.src = listingScenesData[scene].img;
 
-  nextListingImage.classList.toggle("listing-preview__img--visible", true);
-  
+  if(!(nextListingImage instanceof HTMLImageElement) || !(currentListingImage instanceof HTMLImageElement)) return;
 
   listingLead.textContent = listingScenesData[scene].lead;
   listingCardDesc.textContent = listingScenesData[scene].cardDesc;
+
+  if(listingReducedMotionQuery.matches) {
+    currentListingImage.src = listingScenesData[scene].img;
+    nextListingImage.classList.remove("listing-preview__img--visible");
+    return;
+  }
+
+  nextListingImage.src = listingScenesData[scene].img;
+
+  nextListingImage.classList.toggle("listing-preview__img--visible", true);
 
   nextListingImage.addEventListener("transitionend", () => {
     currentListingImage.src = listingScenesData[scene].img;
@@ -271,12 +295,78 @@ const updateListing = (scene) => {
 listingScenes.addEventListener("click", e => {
   const target = e.target;
   if(!(target instanceof Element)) throw new Error("target is not an HTMLElement");
-  const button = target.closest(".listing-preview__scenes > button[data-scene]");
-  if(!button || !(button instanceof HTMLButtonElement)) return;
-  listingScenes.querySelector("button[aria-selected='true']")?.setAttribute("aria-selected", "false");
-  button.setAttribute("aria-selected", "true");
-  updateListing(button.dataset.scene);
+  const pressedTab = target.closest(".listing-preview__scenes > button[data-scene]");
+  if(!pressedTab || !(pressedTab instanceof HTMLButtonElement)) return;
+
+  const activeTab = listingScenes.querySelector("button[aria-selected='true']");
+  const tabPanel = document.querySelector("#listing-preview-tabpanel");
+  activeTab?.setAttribute("aria-selected", "false");
+  activeTab?.setAttribute("tabindex", -1);
+  pressedTab.setAttribute("aria-selected", "true");
+  pressedTab.setAttribute("tabindex", 0);
+  tabPanel.setAttribute("aria-labelledby", pressedTab.id);
+
+  updateListing(pressedTab.dataset.scene);
 })
+
+//---------- Listing preview tabs keyboard ----------//
+
+const listingPreviewTabs = Array.from(listingScenes.querySelectorAll('[role="tab"]'));
+const listingPreviewHorizontalQuery = window.matchMedia("(min-width: 465px)");
+
+const syncListingPreviewOrientation = () => {
+  listingScenes.setAttribute(
+    "aria-orientation",
+    listingPreviewHorizontalQuery.matches ? "horizontal" : "vertical"
+  );
+};
+
+syncListingPreviewOrientation();
+listingPreviewHorizontalQuery.addEventListener("change", syncListingPreviewOrientation);
+
+listingScenes.addEventListener("keydown", e => {
+  const target = e.target;
+  if(!(target instanceof Element)) return;
+
+  const currentTab = target.closest('[role="tab"]');
+  if(!(currentTab instanceof HTMLButtonElement)) return;
+
+  const currentIndex = listingPreviewTabs.indexOf(currentTab);
+  if(currentIndex === -1) return;
+
+  const isVertical = !listingPreviewHorizontalQuery.matches;
+  let nextIndex = null;
+
+  switch (e.key) {
+    case "ArrowRight":
+      if(!isVertical) nextIndex = (currentIndex + 1) % listingPreviewTabs.length;
+      break;
+    case "ArrowLeft":
+      if(!isVertical) nextIndex = (currentIndex - 1 + listingPreviewTabs.length) % listingPreviewTabs.length;
+      break;
+    case "ArrowDown":
+      if(isVertical) nextIndex = (currentIndex + 1) % listingPreviewTabs.length;
+      break;
+    case "ArrowUp":
+      if(isVertical) nextIndex = (currentIndex - 1 + listingPreviewTabs.length) % listingPreviewTabs.length;
+      break;
+    case "Home":
+      nextIndex = 0;
+      break;
+    case "End":
+      nextIndex = listingPreviewTabs.length - 1;
+      break;
+    default:
+      return;
+  }
+
+  if(nextIndex === null) return;
+  e.preventDefault();
+
+  const nextTab = listingPreviewTabs[nextIndex];
+  nextTab.focus();
+  if(nextTab.getAttribute("aria-selected") !== "true") nextTab.click();
+});
 
 //---------- Publish ----------//
 
@@ -349,25 +439,77 @@ publishForm.addEventListener("input", e => {
 //---------- Dashboard ----------//
 
 const dashboardWorkspace = document.querySelector(".dashboard__workspace");
-const dashboardTabsArray = dashboardWorkspace.querySelectorAll(".dashboard__tab");
+const dashboardTabs = Array.from(dashboardWorkspace.querySelectorAll('.dashboard__tabs [role="tab"]'));
+const dashboardPanels = Array.from(dashboardWorkspace.querySelectorAll('.dashboard__panel[role="tabpanel"]'));
 const dashboardTabDot = dashboardWorkspace.querySelector(".dashboard__tab-dot");
-const dashboardPanelsArray = dashboardWorkspace.querySelectorAll(".dashboard__panel");
-const dashboardInbox = document.querySelector(".dashboard__inbox");
+const dashboardInbox = dashboardWorkspace.querySelector(".dashboard__inbox");
+
+const selectDashboardTab = (tab) => {
+  if(!(tab instanceof HTMLButtonElement) || !dashboardTabs.includes(tab)) return;
+
+  const panelId = tab.getAttribute("aria-controls");
+
+  dashboardTabs.forEach(item => {
+    const isSelected = item === tab;
+    item.setAttribute("aria-selected", String(isSelected));
+    item.setAttribute("tabindex", isSelected ? "0" : "-1");
+    item.classList.toggle("dashboard__tab--active", isSelected);
+  });
+
+  dashboardPanels.forEach(panel => {
+    const isActive = panel.id === panelId;
+    panel.classList.toggle("dashboard__panel--active", isActive);
+  });
+
+  if(panelId === "dashboard-panel-requests") {
+    if(dashboardInbox instanceof HTMLElement) dashboardInbox.style.display = "none";
+    dashboardTabDot?.classList.remove("dashboard__tab-dot--active");
+  }
+};
+
 dashboardWorkspace.addEventListener("click", e => {
   const target = e.target;
-  if(target instanceof HTMLElement && !target.closest("button.dashboard__tab--active")) {
-    dashboardTabsArray.forEach(tab => {
-      if(!(tab instanceof HTMLButtonElement)) throw new Error("Tab is not a HTMLButtonElement");
-      if(!(dashboardInbox instanceof HTMLElement)) throw new Error("dashboardInbox is not a HTMLElement");
-      if(!tab.classList.contains("dashboard__tab--active")) {
-        dashboardInbox.style.display = "none";
-        dashboardTabDot.classList.remove("dashboard__tab-dot--active");
-      }
-      tab.classList.toggle("dashboard__tab--active");
-    });
-    dashboardPanelsArray.forEach(panel => {
-      if(!(panel instanceof HTMLElement)) throw new Error("Panel is not a HTMLElement");
-      panel.classList.toggle("dashboard__panel--active");
-    });
-  };
+  if(!(target instanceof Element)) return;
+
+  const tab = target.closest('.dashboard__tabs [role="tab"]');
+  if(!(tab instanceof HTMLButtonElement)) return;
+  if(tab.getAttribute("aria-selected") === "true") return;
+
+  selectDashboardTab(tab);
+});
+
+dashboardWorkspace.addEventListener("keydown", e => {
+  const target = e.target;
+  if(!(target instanceof Element)) return;
+
+  const currentTab = target.closest('.dashboard__tabs [role="tab"]');
+  if(!(currentTab instanceof HTMLButtonElement)) return;
+
+  const currentIndex = dashboardTabs.indexOf(currentTab);
+  if(currentIndex === -1) return;
+
+  let nextIndex = null;
+
+  switch(e.key) {
+    case "ArrowRight":
+      nextIndex = (currentIndex + 1) % dashboardTabs.length;
+      break;
+    case "ArrowLeft":
+      nextIndex = (currentIndex - 1 + dashboardTabs.length) % dashboardTabs.length;
+      break;
+    case "Home":
+      nextIndex = 0;
+      break;
+    case "End":
+      nextIndex = dashboardTabs.length - 1;
+      break;
+    default:
+      return;
+  }
+
+  e.preventDefault();
+
+  const nextTab = dashboardTabs[nextIndex];
+  nextTab.focus();
+  if(nextTab.getAttribute("aria-selected") !== "true") selectDashboardTab(nextTab);
 });

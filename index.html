@@ -151,10 +151,10 @@
 
     <header class="site-header">
       <div class="site-header__inner">
-        <a href="#hero" class="site-header__logo">
-          <img src="src/assets/icons/logo-superbaza-original.svg" alt="" />
+        <a href="#hero" class="site-header__logo" aria-label="SuperBaza - на главную">
+          <img src="src/assets/icons/logo-superbaza-original.svg" alt=""/>
         </a>
-        <button class="site-header__burger">
+        <button class="site-header__burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
           <svg
             viewBox="0 0 18 12"
             aria-hidden="true"
@@ -163,8 +163,8 @@
             <use href="#icon-burger" />
           </svg>
         </button>
-        <div class="site-header__panel">
-          <nav class="site-header__navbar">
+        <div id="site-menu" class="site-header__panel">
+          <nav class="site-header__navbar" aria-label="Основная навигация">
             <ul>
               <li class="site-header__navbar-link">
                 <a href="#advantage">Преимущества</a>
@@ -444,7 +444,7 @@
       <section
         id="contact-protection"
         class="section contact-protection"
-        data-active-step="1"
+        data-active-step
       >
         <div class="container contact-protection__main contact-protection__main-inner">
             <div class="contact-protection__head">
@@ -463,7 +463,8 @@
                 <li>
                   <button
                     class="contact-protection__step"
-                    data-step="1"
+                    data-step="1" 
+                    aria-label="Показать шаг 1"
                     aria-current="step"
                   >
                     <span class="contact-protection__step-index">01</span>
@@ -474,7 +475,10 @@
                   </button>
                 </li>
                 <li>
-                  <button class="contact-protection__step" data-step="2">
+                  <button 
+                  class="contact-protection__step" 
+                  data-step="2" 
+                  aria-label="Показать шаг 2">
                     <span class="contact-protection__step-index">02</span>
                     <span class="contact-protection__step-title">Связывается через SUPERBAZA</span>
                     <span class="contact-protection__step-text">
@@ -484,7 +488,10 @@
                   </button>
                 </li>
                 <li>
-                  <button class="contact-protection__step" data-step="3">
+                  <button 
+                  class="contact-protection__step" 
+                  data-step="3" 
+                  aria-label="Показать шаг 3">
                     <span class="contact-protection__step-index">03</span>
                     <span class="contact-protection__step-title">Ты получаешь обращение</span>
                     <span class="contact-protection__step-text">
@@ -552,18 +559,27 @@
                   <div class="contact-protection__stage-foot-indicators">
                     <button
                       class="contact-protection__indicator"
-                      data-progress-step="1"
+                      data-step="1" 
+                      aria-label="Показать шаг 1"
+                      aria-current="step"
                     ></button>
                     <button
                       class="contact-protection__indicator"
-                      data-progress-step="2"
+                      data-step="2" 
+                      aria-label="Показать шаг 2"
                     ></button>
                     <button
                       class="contact-protection__indicator"
-                      data-progress-step="3"
+                      data-step="3" 
+                      aria-label="Показать шаг 3"
                     ></button>
                   </div>
                 </div>
+                <p 
+                  class="contact-protection__stage-status visually-hidden" 
+                  role="status" 
+                  aria-live="polite" 
+                  ></p>
               </div>
             </div>
         </div>
@@ -581,8 +597,9 @@
                   <div class="contact-protection__flow-eyebrow">01 — ОБЪЕКТ</div>
                   <button
                     class="contact-protection__flow-icon"
-                    aria-current="step"
                     data-step="1"
+                    aria-label="Показать шаг 1"
+                    aria-current="step"
                   ></button>
                   <h4 class="contact-protection__flow-step-title">ОБЪЯВЛЕНИЕ</h4>
                   <p class="contact-protection__flow-text">Виден объект</p>
@@ -592,6 +609,7 @@
                   <button
                     class="contact-protection__flow-icon"
                     data-step="2"
+                    aria-label="Показать шаг 2"
                   ></button>
                   <h4 class="contact-protection__flow-step-title">SUPERBAZA</h4>
                   <p class="contact-protection__flow-text">Контакт под защитой</p>
@@ -601,6 +619,7 @@
                   <button
                     class="contact-protection__flow-icon"
                     data-step="3"
+                    aria-label="Показать шаг 3"
                   ></button>
                   <h4 class="contact-protection__flow-step-title">ОБРАЩЕНИЕ</h4>
                   <p class="contact-protection__flow-text">В личном кабинете</p>
@@ -1287,7 +1306,53 @@
                 >ПРИМЕР КАРТОЧКИ ОБЪЕКТА</span
               >
             </div>
-            <div class="listing-preview__body">
+            <div class="listing-preview__scenes" role="tablist" aria-label="Варианты карточки недвижимости">
+              <button
+                id="listing-scene-interior"
+                type="button"
+                role="tab"
+                tabindex="0"
+                class="listing-preview__scene"
+                data-scene="interior"
+                aria-selected="true"
+                aria-controls="listing-preview-tabpanel"
+              >
+                <span>01</span>
+                <span>Интерьер</span>
+              </button>
+              <button
+                id="listing-scene-architecture"
+                type="button"
+                role="tab"
+                tabindex="-1"
+                class="listing-preview__scene"
+                data-scene="architecture"
+                aria-selected="false"
+                aria-controls="listing-preview-tabpanel"
+              >
+                <span>02</span>
+                <span>Архитектура</span>
+              </button>
+              <button
+                id="listing-scene-house"
+                type="button"
+                role="tab"
+                tabindex="-1"
+                class="listing-preview__scene"
+                data-scene="house"
+                aria-selected="false"
+                aria-controls="listing-preview-tabpanel"
+              >
+                <span>03</span>
+                <span>Загородный дом</span>
+              </button>
+            </div>
+            <div
+              id="listing-preview-tabpanel"
+              class="listing-preview__body"
+              role="tabpanel"
+              aria-labelledby="listing-scene-interior"
+            >
               <div class="listing-preview__copy">
                 <span class="listing-preview__sup">КАК ВИДИТ ПОКУПАТЕЛЬ</span>
                 <h2 class="listing-preview__title">
@@ -1356,33 +1421,6 @@
                   </div>
                 </article>
               </div>
-            </div>
-            <div class="listing-preview__scenes">
-              <button
-                type="button"
-                class="listing-preview__scene"
-                data-scene="interior"
-                aria-selected="true"
-              >
-                <span>01</span>
-                <span>Интерьер</span>
-              </button>
-              <button 
-              type="button" 
-              class="listing-preview__scene" 
-              data-scene="architecture"
-              aria-selected="false">
-                <span>02</span>
-                <span>Архитектура</span>
-              </button>
-              <button 
-              type="button" 
-              class="listing-preview__scene" 
-              data-scene="house"
-              aria-selected="false">
-                <span>03</span>
-                <span>Загородный дом</span>
-              </button>
             </div>
           </div>
         </div>
@@ -1748,25 +1786,47 @@
                   >
                 </div>
 
-                <div class="dashboard__tabs">
+                <div
+                  class="dashboard__tabs"
+                  role="tablist"
+                  aria-label="Разделы личного кабинета"
+                >
                   <button
+                    id="dashboard-tab-listings"
                     class="dashboard__tab dashboard__tab--active"
                     type="button"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="dashboard-panel-listings"
+                    tabindex="0"
                   >
-                    <span
-                      >Объявления<span class="dashboard__tab-colon"
-                        >:</span
-                      ></span
-                    >
+                    <span>Объявления</span>
                     <span class="dashboard__tab-count">2</span>
                   </button>
-                  <button class="dashboard__tab" type="button">
+                  <button
+                    id="dashboard-tab-requests"
+                    class="dashboard__tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="dashboard-panel-requests"
+                    tabindex="-1"
+                  >
                     <span>Обращения</span>
-                    <span class="dashboard__tab-dot dashboard__tab-dot--active"></span>
+                    <span
+                      class="dashboard__tab-dot dashboard__tab-dot--active"
+                      aria-hidden="true"
+                    ></span>
                   </button>
                 </div>
 
-                <div class="dashboard__panel dashboard__panel--active">
+                <div
+                  id="dashboard-panel-listings"
+                  class="dashboard__panel dashboard__panel--active"
+                  role="tabpanel"
+                  aria-labelledby="dashboard-tab-listings"
+                  tabindex="0"
+                >
                   <div class="dashboard__panel-title-row">
                     <h4 class="dashboard__panel-title">Мои объявления</h4>
                     <span class="dashboard__online">
@@ -1839,7 +1899,13 @@
                   </ul>
                 </div>
 
-                <div class="dashboard__panel">
+                <div
+                  id="dashboard-panel-requests"
+                  class="dashboard__panel"
+                  role="tabpanel"
+                  aria-labelledby="dashboard-tab-requests"
+                  tabindex="0"
+                >
                   <div class="dashboard__panel-title-row">
                     <h4 class="dashboard__panel-title">Обращения</h4>
                     <span class="dashboard__online">
@@ -1897,9 +1963,9 @@
           <div class="questions__list">
             <details class="questions-card">
               <summary class="questions-card__header">
-                <h3 class="questions-card__title">
+                <span class="questions-card__title">
                   Мой личный номер будет виден в объявлении?
-                </h3>
+                </span>
 
                 <span class="questions-card__header-toggle">
                   <span class="questions-card__header-toggle-line"></span>
@@ -1914,7 +1980,7 @@
             </details>
             <details class="questions-card">
               <summary class="questions-card__header">
-                <h3 class="questions-card__title">Какие объекты можно разместить?</h3>
+                <span class="questions-card__title">Какие объекты можно разместить?</span>
                 <span class="questions-card__header-toggle">
                   <span class="questions-card__header-toggle-line"></span>
                   <span class="questions-card__header-toggle-line"></span>
@@ -1923,9 +1989,9 @@
             </details>
             <details class="questions-card">
               <summary class="questions-card__header">
-                <h3 class="questions-card__title">
+                <span class="questions-card__title">
                   Могу ли я изменить объявление после публикации?
-                </h3>
+                </span>
                 <span class="questions-card__header-toggle">
                   <span class="questions-card__header-toggle-line"></span>
                   <span class="questions-card__header-toggle-line"></span>
@@ -1934,7 +2000,7 @@
             </details>
             <details class="questions-card">
               <summary class="questions-card__header">
-                <h3 class="questions-card__title">Сколько стоит размещение?</h3>
+                <span class="questions-card__title">Сколько стоит размещение?</span>
                 <span class="questions-card__header-toggle">
                   <span class="questions-card__header-toggle-line"></span>
                   <span class="questions-card__header-toggle-line"></span>
@@ -1991,15 +2057,15 @@
             src="src/assets/images/apartment.jpg"
             alt=""
           />
-          <footer class="footer">
-            <a class="footer__icon-box" href="#hero">
+          <footer class="footer" role="contentinfo">
+            <a class="footer__icon-box" href="#hero" aria-label="SuperBaza - на главную">
               <img
                 class="footer__icon"
                 src="src/assets/icons/logo-superbaza-original.svg"
                 alt=""
               />
             </a>
-            <nav class="footer__nav">
+            <nav class="footer__nav" aria-label="Дополнительная навигация">
               <a class="footer__link" href="#advantage">Преимущества</a>
               <a class="footer__link" href="#contact-protection">Защита</a>
               <a class="footer__link" href="#questions">Вопросы</a>
