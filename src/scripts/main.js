@@ -265,31 +265,50 @@ const listingScenesData = {
   }
 }
 
-// Исправить поведение при быстром переключении сцен
-const updateListing = (scene) => {
-  if(!scene) return;
+let pendingListingScene = null;
+
+const finishListingFade = () => {
+  if(!pendingListingScene) return;
+  const data = listingScenesData[pendingListingScene];
+  pendingListingScene = null;
+  if(!data) return;
 
   if(!(nextListingImage instanceof HTMLImageElement) || !(currentListingImage instanceof HTMLImageElement)) return;
 
-  listingLead.textContent = listingScenesData[scene].lead;
-  listingCardDesc.textContent = listingScenesData[scene].cardDesc;
+  currentListingImage.src = data.img;
+  nextListingImage.style.transition = "none";
+  nextListingImage.classList.remove("listing-preview__img--visible");
+  void nextListingImage.offsetWidth;
+  nextListingImage.style.transition = "";
+};
+
+nextListingImage.addEventListener("transitionend", (event) => {
+  if(event.propertyName !== "opacity") return;
+  finishListingFade();
+});
+
+const updateListing = (scene) => {
+  const data = listingScenesData[scene];
+  if(!data) return;
+
+  if(!(nextListingImage instanceof HTMLImageElement) || !(currentListingImage instanceof HTMLImageElement)) return;
+
+  listingLead.textContent = data.lead;
+  listingCardDesc.textContent = data.cardDesc;
 
   if(listingReducedMotionQuery.matches) {
-    currentListingImage.src = listingScenesData[scene].img;
+    pendingListingScene = null;
     nextListingImage.classList.remove("listing-preview__img--visible");
+    currentListingImage.src = data.img;
     return;
   }
 
-  nextListingImage.src = listingScenesData[scene].img;
+  if(nextListingImage.classList.contains("listing-preview__img--visible")) finishListingFade();
 
-  nextListingImage.classList.toggle("listing-preview__img--visible", true);
-
-  nextListingImage.addEventListener("transitionend", () => {
-    currentListingImage.src = listingScenesData[scene].img;
-    nextListingImage.style.transition = "none";
-    nextListingImage.classList.toggle("listing-preview__img--visible", false);
-    nextListingImage.style.transition = "";
-  }, { once: true });
+  pendingListingScene = scene;
+  nextListingImage.src = data.img;
+  void nextListingImage.offsetWidth;
+  nextListingImage.classList.add("listing-preview__img--visible");
 }
 
 listingScenes.addEventListener("click", e => {
