@@ -4,8 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SUPERBAZA</title>
-    <link rel="icon" href="src/assets/icons/logo-superbaza-original.svg">
-
+    <link rel="icon" href="src/assets/icons/logo-superbaza-original.svg" />
+    <link 
+      rel="preload"
+      as="image"
+      href="src/assets/images/apartment.jpg"
+      fetchpriority="high" />
+    
     <link rel="stylesheet" href="src/css/styles.css" />
     <script src="src/scripts/main.js" defer></script>
   </head>
@@ -262,6 +267,8 @@
                     class="hero__property-card-img"
                     src="src/assets/images/apartment-small.jpg"
                     alt=""
+                    loading="eager"
+                    fetchpriority="high"
                   />
                   <span class="hero__photo-count">1 / 8 фотографий</span>
                 </div>
@@ -382,6 +389,8 @@
               class="advantage__media-portrait"
               src="src/assets/images/portrait.png"
               alt=""
+              loading="lazy"
+              decoding="async"
             />
             <div class="advantage__media-card">
               <span class="advantage__media-card-icon">
@@ -514,6 +523,8 @@
                         class="property-card__img"
                         src="src/assets/images/apartment-interior.jpg"
                         alt=""
+                        loading="lazy"
+                        decoding="async"
                       />
                       <span class="contact-protection__listing-badge">01 / 08</span>
                     </div>
@@ -716,8 +727,9 @@
                     poster="src/assets/images/reels.jpg"
                     muted
                     playsinline
-                    preload="metadata"
                     aria-hidden="true"
+                    preload="metadata"
+                    loading="lazy"
                   ></video>
                   <span class="object-story__badge"
                     >SUPERBAZA / VIDEO STORY</span
@@ -838,6 +850,8 @@
                     class="video-player__video"
                     src="#"
                     poster="src/assets/images/reels.jpg"
+                    preload="metadata"
+                    loading="lazy"
                   >
                     Ваш браузер не поддерживает проигрывание видео
                   </video>
@@ -869,6 +883,8 @@
                     class="video-player__video"
                     src="#"
                     poster="src/assets/images/reels.jpg"
+                    preload="metadata"
+                    loading="lazy"
                   >
                     Ваш браузер не поддерживает проигрывание видео
                   </video>
@@ -903,6 +919,8 @@
                     class="video-player__video"
                     src="#"
                     poster="src/assets/images/reels.jpg"
+                    preload="metadata"
+                    loading="lazy"
                   >
                     Ваш браузер не поддерживает проигрывание видео
                   </video>
@@ -1086,6 +1104,8 @@
                       class="sb-story__img"
                       src="src/assets/images/apartment-interior.jpg"
                       alt="Квартира с панорамными окнами"
+                      loading="lazy"
+                      decoding="async"
                     />
                     <span class="sb-story__badge">01 / 08</span>
                   </div>
@@ -1180,6 +1200,8 @@
                   class="category__tile-img"
                   src="src/assets/images/apartment-small.jpg"
                   alt=""
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span class="category__tile-title">Квартиры</span>
                 <span class="category__tile-arrow" aria-hidden="true">
@@ -1207,6 +1229,8 @@
                   class="category__tile-img"
                   src="src/assets/images/house.jpg"
                   alt=""
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span class="category__tile-title">Дома</span>
                 <span class="category__tile-arrow" aria-hidden="true">
@@ -1232,6 +1256,8 @@
                   class="category__tile-img"
                   src="src/assets/images/sector.jpg"
                   alt=""
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span class="category__tile-title">Участки</span>
                 <span class="category__tile-arrow" aria-hidden="true">
@@ -1259,6 +1285,8 @@
                   class="category__tile-img"
                   src="src/assets/images/commertial.jpg"
                   alt=""
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span class="category__tile-title">Коммерция</span>
                 <span class="category__tile-arrow" aria-hidden="true">
@@ -1370,11 +1398,15 @@
                   class="listing-preview__img listing-preview__img--next"
                   src="src/assets/images/apartment-interior.jpg"
                   alt=""
+                  loading="lazy"
+                  decoding="async"
                 />
                 <img
                   class="listing-preview__img listing-preview__img--current"
                   src="src/assets/images/apartment-interior.jpg"
                   alt=""
+                  loading="lazy"
+                  decoding="async"
                 />
               </figure>
               <div class="listing-preview__visual">
@@ -1502,6 +1534,8 @@
               class="publish__visual-img"
               src="src/assets/images/apartment.jpg"
               alt=""
+              loading="lazy"
+              decoding="async"
             />
             <div class="publish__visual-card">
               <span class="publish__visual-eyebrow"
@@ -1651,6 +1685,8 @@
                       class="publish__preview-img"
                       src="src/assets/images/apartment-interior.jpg"
                       alt=""
+                      loading="lazy"
+                      decoding="async"
                     />
                     <span class="publish__photo-badge">ФОТО 01 / 08</span>
                   </div>
@@ -1857,6 +1893,8 @@
                         class="dashboard__listing-thumb"
                         src="src/assets/images/apartment-small.jpg"
                         alt=""
+                        loading="lazy"
+                        decoding="async"
                       />
                       <div class="dashboard__listing-content">
                         <div class="dashboard__listing-head">
@@ -1879,6 +1917,8 @@
                         class="dashboard__listing-thumb"
                         src="src/assets/images/house.jpg"
                         alt=""
+                        loading="lazy"
+                        decoding="async"
                       />
                       <div class="dashboard__listing-content">
                         <div class="dashboard__listing-head">
@@ -2056,6 +2096,8 @@
             class="final__img"
             src="src/assets/images/apartment.jpg"
             alt=""
+            loading="lazy"
+            decoding="async"
           />
           <footer class="footer" role="contentinfo">
             <a class="footer__icon-box" href="#hero" aria-label="SuperBaza - на главную">
