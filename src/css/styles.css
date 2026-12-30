@@ -4976,12 +4976,8 @@ select {
   outline-offset: 2px;
 }
 .dashboard__tab:hover,
-.dashboard__tab--active,
 .dashboard__tab[aria-selected="true"] {
   color: var(--white);
-}
-.dashboard__tab--active,
-.dashboard__tab[aria-selected="true"] {
   font-weight: var(--fw-medium);
 }
 .dashboard__tab-count {
@@ -5327,7 +5323,6 @@ select {
     color: var(--light-muted);
   }
   .dashboard__tab:hover,
-  .dashboard__tab--active,
   .dashboard__tab[aria-selected="true"] {
     color: var(--ink);
   }
