@@ -292,6 +292,8 @@ const initListingPreview = () => {
   const scenes = section.querySelector(".listing-preview__scenes");
   const lead = section.querySelector(".listing-preview__lead");
   const cardDesc = section.querySelector(".listing-preview__card-desc");
+  const cardMeta = section.querySelector(".listing-preview__card-meta");
+  const cardPrice = section.querySelector(".listing-preview__card-price");
   const tabPanel = section.querySelector("#listing-preview-tabpanel");
   if(
     !(currentImage instanceof HTMLImageElement) ||
@@ -299,6 +301,8 @@ const initListingPreview = () => {
     !(scenes instanceof HTMLElement) ||
     !(lead instanceof HTMLElement) ||
     !(cardDesc instanceof HTMLElement) ||
+    !(cardMeta instanceof HTMLElement) ||
+    !(cardPrice instanceof HTMLElement) ||
     !(tabPanel instanceof HTMLElement)
   ) return;
   const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -306,18 +310,27 @@ const initListingPreview = () => {
   const scenesData = {
     "interior": {
       img: "src/assets/images/apartment-interior.jpg",
+      alt: "Светлая гостиная квартиры с панорамными окнами",
       lead: "Хорошие фотографии, ясная цена и честное описание помогают человеку представить свою жизнь в новом месте. А твой личный контакт остаётся вне публичной карточки.",
-      cardDesc: "Панорамные окна · светлая гостиная"
+      cardDesc: "Панорамные окна · светлая гостиная",
+      cardMeta: "Квартира · Москва · 72 м²",
+      cardPrice: "18 900 000 ₽"
     },
     "architecture": {
       img: "src/assets/images/apartment.jpg",
+      alt: "Фасад здания с панорамными окнами",
       lead: "Описание квартиры.",
-      cardDesc: "Панорамные окна · красивый фасад"
+      cardDesc: "Панорамные окна · красивый фасад",
+      cardMeta: "Квартира · Москва · 72 м²",
+      cardPrice: "18 900 000 ₽"
     },
     "house": {
       img: "src/assets/images/house.jpg",
+      alt: "Загородный дом",
       lead: "Описание дома.",
-      cardDesc: "Своя крепость · русская мечта"
+      cardDesc: "Своя крепость · русская мечта",
+      cardMeta: "Дом · Московская область · 180 м²",
+      cardPrice: "24 500 000 ₽"
     }
   };
   
@@ -330,6 +343,7 @@ const initListingPreview = () => {
     if(!data) return;
 
     currentImage.src = data.img;
+    currentImage.alt = data.alt;
     nextImage.style.transition = "none";
     nextImage.classList.remove("listing-preview__img--visible");
     void nextImage.offsetWidth;
@@ -347,11 +361,14 @@ const initListingPreview = () => {
 
     lead.textContent = data.lead;
     cardDesc.textContent = data.cardDesc;
+    cardMeta.textContent = data.cardMeta;
+    cardPrice.textContent = data.cardPrice;
 
     if(reducedMotionQuery.matches) {
       pendingScene = null;
       nextImage.classList.remove("listing-preview__img--visible");
       currentImage.src = data.img;
+      currentImage.alt = data.alt;
       return;
     }
 
@@ -422,17 +439,17 @@ const initPublish = () => {
   const syncPreview = ({img, title, location, price}) => {
     if(img) previewImg.src = img;
     if(title) previewTitle.textContent = title;
-    if(location) previewLocation.textContent = `${location} · Карточка объявления`;
-    if(price) previewPrice.textContent = `${price} ₽`;
+    if(location !== undefined) {
+      previewLocation.textContent = location
+        ? `${location} · Карточка объявления`
+        : "Местоположение не указано";
+    }
+    if(price !== undefined) {
+      previewPrice.textContent = price ? `${price} ₽` : "Цена не указана";
+    }
   };
 
-  const lastValues = {
-    location: "",
-    price: "",
-  };
-
-  const cityRegExp = /^(?:[а-яА-ЯЁё]{0,30}|)$/;
-  const priceRegExp = /^(?:[1-9]\d{0,11}|)$/;
+  const formatPrice = (digits) => digits.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 
   form.addEventListener("input", e => {
     const input = e.target;
@@ -445,17 +462,16 @@ const initPublish = () => {
       return;
     }  
     if (input.id === "publish-city") {
-      if(cityRegExp.test(input.value)) {
-        lastValues.location = input.value;
-        syncPreview({location: input.value});
-      } else input.value = lastValues.location;
+      syncPreview({location: input.value.trim()});
       return;
     }  
     if (input.id === "publish-price") {
-      if(priceRegExp.test(input.value)) {
-        lastValues.price = input.value;
-        syncPreview({price: input.value});
-      } else input.value = lastValues.price;
+      const digits = input.value
+        .replace(/\D/g, "")
+        .replace(/^0+(?=\d)/, "")
+        .slice(0, 12);
+      input.value = digits;
+      syncPreview({price: formatPrice(digits)});
       return;
     } 
   });
